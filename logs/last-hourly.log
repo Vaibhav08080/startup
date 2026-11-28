@@ -1,72 +1,36 @@
-[08:46:16] radar: 18 new funding-looking articles
-[08:46:16] radar: processing 30 of 34 now, rest in the next runs
-[08:46:16] radar [1/30] NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellati
-[08:46:17]    -> NeuralSat | pre-seed $3.2M | relevance 6/10 | new
-[08:46:17] radar [2/30] BioNTech founders Uğur Şahin and Özlem Türeci in talks to raise $1B seed for cancer start-
-[08:46:18]    -> Arife: already have it
-[08:46:18] radar [3/30] XEBO.ai Raises $10.5 Mn From Emirates Growth Fund To Expand Agentic AI Platform - BW Disru
-[08:46:20]    -> XEBO.ai: already have it
-[08:46:20] radar [4/30] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
-[08:46:21]    -> M: already have it
-[08:46:21] radar [5/30] Marlowe Raises $277 Million to Bolster Alternatives to Nvidia Chips - Bloomberg.com
-[08:46:22]    -> Marlowe: already have it
-[08:46:22] radar [6/30] Indian robot actuator startup Cosine raises $2.4m - Tech in Asia
-[08:46:24]    -> Cosine |  $2.4m | relevance 7/10 | new
-[08:46:24] radar [7/30] AI Funding News November 23 2026: Six Rounds Total $2.23 Billion, Led by Sierra - AI Fundi
-[08:46:24]    -> not a single-company raise, skip
-[08:46:24] radar [8/30] Adani Airports Raises $300 Million From 360 ONE Asset At $18 Billion Valuation - https://a
-[08:46:25]    -> Adani Airports | Equity $300 Million | relevance 2/10 | skipped
-[08:46:25] radar [9/30] Indian Space Startup SatSure Raises Rs 60 Crore From Government-Backed Space Fund - Silico
-[08:46:27]    -> SatSure: already have it
-[08:46:27] radar [10/30] Dunzo cofounder Kabeer Biswas’s AI startup M raises $9 million led by RTP Global - The Eco
-[08:46:28]    -> M: already have it
-[08:46:28] radar [11/30] Prosus to lead Rs 38 crore funding in Vegapay as fintech bets gather pace - The Economic T
-[08:46:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[08:46:44]    -> Vegapay: already have it
-[08:46:44] radar [12/30] Profitable hotel chain Bloom raises Rs 700 crore from Kedaara, eyes Southeast Asia next - 
-[08:46:46]    -> Bloom | Funding round Rs 700 crore | relevance 2/10 | skipped
-[08:46:46] radar [13/30] Electric tractor startup Autonxt eyes $15 million raise for expansion - The Economic Times
-[08:46:47]    -> Autonxt | raise $15 million | relevance 5/10 | skipped
-[08:46:47] radar [14/30] Vegapay Raises $10 Million in Series A Funding Led by Vertex Ventures and Prosus - Silicon
-[08:46:47]    -> Vegapay: already have it
-[08:46:47] radar [15/30] Green Aero Raises $14 Million in Series A Funding Led by Crane Ventures - Siliconindia
-[08:46:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[08:47:04]    -> Green Aero: already have it
-[08:47:04] radar [16/30] GIVA Raises Rs 90 Crore in Debt Funding from BlackSoil for Retail Expansion - Siliconindia
-[08:47:05]    -> GIVA: already have it
-[08:47:05] radar [17/30] GIVA Debt Financing: Jewellery Brand Raises ₹90 Crore From BlackSoil - Sahyadri Startups
-[08:47:07]    -> GIVA: already have it
-[08:47:07] radar [18/30] Matters.AI Raises Rs 110 Cr In Pre-Series A Led By Tanglin Ventures - Bharat Fast
-[08:47:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[08:47:23]    -> Matters.AI: already have it
-[08:47:23] radar [19/30] AI Data Center Startup Marlowe Raises $277M as Four 10% to 20% Layer Gains Top Out Near 2x
-[08:47:24]    -> Marlowe: already have it
-[08:47:24] radar [20/30] Nigerian cybersecurity startup Aeon raises $2m pre-seed funding - Galaxy Television
-[08:47:26]    -> Aeon: already have it
-[08:47:26] radar [21/30] Australian startups raise from Series C to seed across five sectors - Dynamic Business
-[08:47:27]    -> not a single-company raise, skip
-[08:47:27] radar [22/30] London defense AI startup Agon raises $70 million at a $450 million valuation - MLQ.ai
-[08:47:28]    -> Agon: already have it
-[08:47:28] radar [23/30] Sebastian Thrun’s Dulo Raises $130M Seed for Hardware Design AI - Wowtale
-[08:47:29]    -> Dulo | Seed $130M | relevance 8/10 | new
-[08:47:29] radar [24/30] London-based Boltz raises $110M Series A - Tech.eu
-[08:47:29] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[08:47:46]    -> Boltz | Series A $110M | relevance 0/10 | skipped
-[08:47:46] radar [25/30] Lakshya Aerotech Raises ₹2.5 Crore Seed for Physical AI - shattered.io
-[08:47:48]    -> Lakshya Aerotech: already have it
-[08:47:48] radar [26/30] Defense AI startup Agon raises $70 million, Bloomberg reports - Digg
-[08:47:49]    -> Agon: already have it
-[08:47:49] radar [27/30] Supertake raises $20M to let AI agents turn your market predictions into stock portfolios 
-[08:47:50]    -> Supertake | unknown $20M | relevance 8/10 | new
-[08:47:50] radar [28/30] Battery startup naturenix raises $3.02M Series A to scale fast-charging tech - Dealroom
-[08:47:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[08:48:07]    -> naturenix | Series A $3.02M | relevance 5/10 | skipped
-[08:48:07] radar [29/30] Orthopaedic Startup OSSO Raises Rs 2.5 Crore in Extended Seed Round - https://ascendants.i
-[08:48:08]    -> OSSO: already have it
-[08:48:08] radar [30/30] SUK-M Raises Pre-Seed Funding Led by Speciale Invest to Develop Indigenous Thorium Microre
-[08:48:10]    -> SUK-M: already have it
-[08:48:10] radar: 4 relevant companies added
-[08:48:15] radar crashed: database is locked
-[08:48:18] domain ok: Marlowe -> marlowe.ai (india: no)
-[08:48:23] contacts crashed: database is locked
-[08:48:23] outreach: outside send window
+[18:23:03] radar: 5 new funding-looking articles
+[18:23:03] radar [1/11] Indian startup SUK-M raises pre-seed funding to develop thorium-based nuclear reactor - In
+[18:23:04]    -> SUK-M: already have it
+[18:23:04] radar [2/11] Robotics startup Embo raises $110 million in seed funding to build world-model AI for robo
+[18:23:05]    -> Embo: already have it
+[18:23:05] radar [3/11] Crypto startups raise $5M+ in seed funding for trading, payments, and AI projects in late 
+[18:23:06]    -> not a single-company raise, skip
+[18:23:06] radar [4/11] AI Peptide Drug Lab Capable Raises $38M Seed to Automate Drug Discovery - Wowtale
+[18:23:07]    -> Capable | Seed $38M | relevance 8/10 | new
+[18:23:07] radar [5/11] Pai Defence Raises $5 Million in Pre-Seed Round - Wisevoter
+[18:23:09]    -> Pai Defence: already have it
+[18:23:09] radar [6/11] Orthopaedic Startup OSSO Raises Rs 2.5 Crore in Extended Seed Round - https://ascendants.i
+[18:23:10]    -> OSSO: already have it
+[18:23:10] radar [7/11] SUK-M Raises Pre-Seed Funding Led by Speciale Invest to Develop Indigenous Thorium Microre
+[18:23:11]    -> SUK-M: already have it
+[18:23:11] radar [8/11] Zavya Raises Rs 22.6 Crore in Pre-Series A Funding Led by Daksham Growth Ventures - Indian
+[18:23:12]    -> Zavya | Pre-Series A Rs 22.6 Crore | relevance 0/10 | skipped
+[18:23:12] radar [9/11] Coastal data startup RCOAST raises $945K pre-seed as revenue grows fivefold - Dealroom
+[18:23:13]    -> RCOAST | pre-seed $945K | relevance 6/10 | new
+[18:23:13] radar [10/11] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
+[18:23:14]    -> Vegapay: already have it
+[18:23:14] radar [11/11] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
+[18:23:16]    -> Agon: already have it
+[18:23:17] radar: 2 relevant companies added
+[18:23:22] radar crashed: database is locked
+[18:23:24] domain ok: Marlowe -> marlowe.ai (india: no)
+[18:23:29] contacts crashed: database is locked
+[18:23:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:23:54] rewrite Finnable: ['critic: Email is overly salesy and may come across as pushy.']
+[18:23:54] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:24:09] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[18:24:44] rewrite Finnable: ['critic: The email is overly salesy and may come across as generic.']
+[18:24:47] rewrite Finnable: ['team result 8,000 claimed as personal']
+[18:24:47] LLM 429 on openai/gpt-oss-120b, waiting 20s
+[18:25:12] rewrite Finnable: ['critic: The email is overly salesy and may come across as desperate or generic.']
+[18:25:17] outreach crashed: database is locked
