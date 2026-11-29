@@ -1,40 +1,45 @@
-[15:42:23] radar: 3 new funding-looking articles
-[15:42:23] radar [1/16] Full list of Israeli high-tech funding rounds in 2026 - calcalistech.com
-[15:42:24]    -> not a single-company raise, skip
-[15:42:24] radar [2/16] Saudi AI startup 009 raises $1.4 million to automate government and industrial workflows -
-[15:42:25]    -> 009: already have it
-[15:42:25] radar [3/16] Monzo alums' fraud startup Acorda raises £1.8M pre-seed - Dealroom
-[15:42:27]    -> Acorda | pre-seed £1.8M | relevance 8/10 | new
-[15:42:27] radar [4/16] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
-[15:42:28]    -> not a single-company raise, skip
-[15:42:28] radar [5/16] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
-[15:42:29]    -> Green Aero: already have it
-[15:42:29] radar [6/16] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
-[15:42:30]    -> Everful: already have it
-[15:42:30] radar [7/16] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
-[15:42:31]    -> Cosine Robots: already have it
-[15:42:31] radar [8/16] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
-[15:42:33]    -> Finnable: already have it
-[15:42:33] radar [9/16] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
-[15:42:34]    -> Cosine Robots: already have it
-[15:42:34] radar [10/16] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
-[15:42:35]    -> Ionic Wealth: already have it
-[15:42:35] radar [11/16] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
-[15:42:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:42:51]    -> nextesy: already have it
-[15:42:51] radar [12/16] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
-[15:42:53]    -> Lute: already have it
-[15:42:53] radar [13/16] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
-[15:42:54]    -> M: already have it
-[15:42:54] radar [14/16] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
-[15:42:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:43:11]    -> M: already have it
-[15:43:11] radar [15/16] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
-[15:43:12]    -> Vegapay: already have it
-[15:43:12] radar [16/16] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
-[15:43:14]    -> Agon: already have it
-[15:43:14] radar: 1 relevant companies added
-[15:43:19] radar crashed: database is locked
-[15:43:22] domain ok: Marlowe -> marlowe.ai (india: no)
-[15:43:27] contacts crashed: database is locked
-[15:43:28] outreach: outside send window
+[00:39:58] radar: 5 new funding-looking articles
+[00:39:58] radar [1/18] Profitable French startup Korben raises €10.2 million to give Europe control over its robo
+[00:39:59]    -> Korben | unknown €10.2 million | relevance 8/10 | new
+[00:39:59] radar [2/18] Egyptian Logistics Startup Trella Raises USD 22M Pre-Series C Led By Beltone VC & Verod-Ke
+[00:40:00]    -> Trella | Pre-Series C USD 22M | relevance 5/10 | skipped
+[00:40:00] radar [3/18] ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from indu
+[00:40:02]    -> ARK Capture Solutions | unknown over €5.4 million | relevance 5/10 | skipped
+[00:40:02] radar [4/18] Lakshya SmartGuard Systems Raises ₹2.5 Crore in Seed Funding - TechGraph
+[00:40:03]    -> Lakshya SmartGuard Systems: already have it
+[00:40:03] radar [5/18] XEBO.ai Raises $10.5 Million in Series A Funding Led by EGF - Siliconindia
+[00:40:04]    -> XEBO.ai: already have it
+[00:40:04] radar [6/18] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
+[00:40:06]    -> not a single-company raise, skip
+[00:40:06] radar [7/18] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
+[00:40:07]    -> Green Aero: already have it
+[00:40:07] radar [8/18] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
+[00:40:08]    -> Everful: already have it
+[00:40:08] radar [9/18] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
+[00:40:09]    -> Cosine Robots: already have it
+[00:40:09] radar [10/18] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
+[00:40:10]    -> Finnable: already have it
+[00:40:10] radar [11/18] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
+[00:40:11] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:40:27]    -> Cosine Robots: already have it
+[00:40:27] radar [12/18] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
+[00:40:28]    -> Ionic Wealth: already have it
+[00:40:28] radar [13/18] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
+[00:40:29]    -> nextesy: already have it
+[00:40:29] radar [14/18] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
+[00:40:30]    -> Lute: already have it
+[00:40:30] radar [15/18] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
+[00:40:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:40:47]    -> M: already have it
+[00:40:47] radar [16/18] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
+[00:40:49]    -> M: already have it
+[00:40:49] radar [17/18] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
+[00:40:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:41:05]    -> Vegapay: already have it
+[00:41:05] radar [18/18] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
+[00:41:06]    -> Agon: already have it
+[00:41:08] radar: 1 relevant companies added
+[00:41:13] radar crashed: database is locked
+[00:41:16] domain ok: Marlowe -> marlowe.ai (india: no)
+[00:41:21] contacts crashed: database is locked
+[00:41:21] outreach: outside send window
