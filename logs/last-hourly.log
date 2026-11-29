@@ -1,45 +1,35 @@
-[02:21:46] radar: 16 new funding-looking articles
-[02:21:46] radar [1/18] Zurich-based nextesy raises €9.48 million to put business administration on autopilot with
-[02:21:47]    -> nextesy: already have it
-[02:21:47] radar [2/18] Saudi startup 009 raises $1.4 million for AI that runs inside customers’ systems - Superpo
-[02:21:48]    -> 009: already have it
-[02:21:48] radar [3/18] UAE’s Sooner Raises USD 20M Seed to Help Homebuyers Cut Down Payments in Half - waya.media
-[02:21:49]    -> Sooner: already have it
-[02:21:49] radar [4/18] Brisbane’s Laronix Raises $5M for Bionic Voice - shattered.io
-[02:21:50]    -> Laronix | Raise $5M | relevance 7/10 | skipped
-[02:21:50] radar [5/18] NuSynth Technologies raises Rs. 36.5 crore in seed funding to reinvent chemical manufactur
-[02:21:51]    -> NuSynth Technologies | seed Rs. 36.5 crore | relevance 7/10 | new
-[02:21:51] radar [6/18] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
-[02:21:53]    -> M: already have it
-[02:21:53] radar [7/18] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
-[02:21:54]    -> M: already have it
-[02:21:54] radar [8/18] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
-[02:21:55]    -> Lute: already have it
-[02:21:55] radar [9/18] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
-[02:21:56]    -> nextesy: already have it
-[02:21:56] radar [10/18] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
-[02:21:57]    -> Ionic Wealth: already have it
-[02:21:57] radar [11/18] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
-[02:21:58]    -> Cosine Robots: already have it
-[02:21:58] radar [12/18] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
-[02:21:58] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:22:14]    -> Finnable: already have it
-[02:22:14] radar [13/18] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
-[02:22:16]    -> Cosine Robots: already have it
-[02:22:16] radar [14/18] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
-[02:22:17]    -> Everful: already have it
-[02:22:17] radar [15/18] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
-[02:22:18]    -> Green Aero: already have it
-[02:22:18] radar [16/18] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
-[02:22:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:22:35]    -> not a single-company raise, skip
-[02:22:35] radar [17/18] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
-[02:22:36]    -> Vegapay: already have it
-[02:22:36] radar [18/18] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
-[02:22:36] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:22:53]    -> Agon: already have it
-[02:22:54] radar: 1 relevant companies added
-[02:22:59] radar crashed: database is locked
-[02:23:01] domain ok: Marlowe -> marlowe.ai (india: no)
-[02:23:06] contacts crashed: database is locked
-[02:23:06] outreach: outside send window
+[07:28:55] radar: 1 new funding-looking articles
+[07:28:55] radar [1/14] Minicor Raises $3.8M Seed for AI Desktop Agents [2026] - shattered.io
+[07:28:56]    -> Minicor | Seed $3.8M | relevance 7/10 | new
+[07:28:56] radar [2/14] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
+[07:28:57]    -> not a single-company raise, skip
+[07:28:57] radar [3/14] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
+[07:28:58]    -> Green Aero: already have it
+[07:28:58] radar [4/14] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
+[07:28:59]    -> Everful: already have it
+[07:28:59] radar [5/14] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
+[07:29:00]    -> Cosine Robots: already have it
+[07:29:00] radar [6/14] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
+[07:29:01]    -> Finnable: already have it
+[07:29:01] radar [7/14] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
+[07:29:02]    -> Cosine Robots: already have it
+[07:29:02] radar [8/14] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
+[07:29:04]    -> Ionic Wealth: already have it
+[07:29:04] radar [9/14] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
+[07:29:05]    -> nextesy: already have it
+[07:29:05] radar [10/14] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
+[07:29:06]    -> Lute: already have it
+[07:29:06] radar [11/14] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
+[07:29:08]    -> M: already have it
+[07:29:08] radar [12/14] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
+[07:29:09]    -> M: already have it
+[07:29:09] radar [13/14] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
+[07:29:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:29:25]    -> Vegapay: already have it
+[07:29:25] radar [14/14] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
+[07:29:27]    -> Agon: already have it
+[07:29:28] radar: 1 relevant companies added
+[07:29:33] radar crashed: database is locked
+[07:29:35] domain ok: Marlowe -> marlowe.ai (india: no)
+[07:29:40] contacts crashed: database is locked
+[07:29:41] outreach: outside send window
