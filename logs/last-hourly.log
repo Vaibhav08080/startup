@@ -1,45 +1,67 @@
-[00:39:58] radar: 5 new funding-looking articles
-[00:39:58] radar [1/18] Profitable French startup Korben raises €10.2 million to give Europe control over its robo
-[00:39:59]    -> Korben | unknown €10.2 million | relevance 8/10 | new
-[00:39:59] radar [2/18] Egyptian Logistics Startup Trella Raises USD 22M Pre-Series C Led By Beltone VC & Verod-Ke
-[00:40:00]    -> Trella | Pre-Series C USD 22M | relevance 5/10 | skipped
-[00:40:00] radar [3/18] ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from indu
-[00:40:02]    -> ARK Capture Solutions | unknown over €5.4 million | relevance 5/10 | skipped
-[00:40:02] radar [4/18] Lakshya SmartGuard Systems Raises ₹2.5 Crore in Seed Funding - TechGraph
-[00:40:03]    -> Lakshya SmartGuard Systems: already have it
-[00:40:03] radar [5/18] XEBO.ai Raises $10.5 Million in Series A Funding Led by EGF - Siliconindia
-[00:40:04]    -> XEBO.ai: already have it
-[00:40:04] radar [6/18] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
-[00:40:06]    -> not a single-company raise, skip
-[00:40:06] radar [7/18] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
-[00:40:07]    -> Green Aero: already have it
-[00:40:07] radar [8/18] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
-[00:40:08]    -> Everful: already have it
-[00:40:08] radar [9/18] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
-[00:40:09]    -> Cosine Robots: already have it
-[00:40:09] radar [10/18] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
-[00:40:10]    -> Finnable: already have it
-[00:40:10] radar [11/18] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
-[00:40:11] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:40:27]    -> Cosine Robots: already have it
-[00:40:27] radar [12/18] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
-[00:40:28]    -> Ionic Wealth: already have it
-[00:40:28] radar [13/18] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
-[00:40:29]    -> nextesy: already have it
-[00:40:29] radar [14/18] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
-[00:40:30]    -> Lute: already have it
-[00:40:30] radar [15/18] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
-[00:40:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:40:47]    -> M: already have it
-[00:40:47] radar [16/18] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
-[00:40:49]    -> M: already have it
-[00:40:49] radar [17/18] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
-[00:40:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:41:05]    -> Vegapay: already have it
-[00:41:05] radar [18/18] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
-[00:41:06]    -> Agon: already have it
-[00:41:08] radar: 1 relevant companies added
-[00:41:13] radar crashed: database is locked
-[00:41:16] domain ok: Marlowe -> marlowe.ai (india: no)
-[00:41:21] contacts crashed: database is locked
-[00:41:21] outreach: outside send window
+[07:23:44] radar: 12 new funding-looking articles
+[07:23:44] radar [1/27] Astrobase Space Technologies raises $75 million in Series A funding - Business Standard
+[07:23:45]    -> Astrobase Space Technologies | Series A $75 million | relevance 7/10 | new
+[07:23:45] radar [2/27] Protegey Raises Pre-Seed Funding to Build a Shared Fraud Intelligence Network for African 
+[07:23:46]    -> Protegey | Pre-Seed None | relevance 7/10 | new
+[07:23:46] radar [3/27] Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform - Forbes Middle East
+[07:23:47]    -> Sooner: already have it
+[07:23:47] radar [4/27] Brazilian startup Zippy raises $490K to improve child safety online - LatamList
+[07:23:48]    -> Zippy | seed $490K | relevance 7/10 | skipped
+[07:23:48] radar [5/27] Dodai Extends Series A to $16 Million as Tokyo Gas and a Singapore Family Office Back Ethi
+[07:23:49]    -> Dodai | Series A $16 Million | relevance 6/10 | new
+[07:23:49] radar [6/27] Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in
+[07:23:50]    -> Astrobase | Series A $75 million | relevance 9/10 | new
+[07:23:50] radar [7/27] Dunzo co-founder Kabeer Biswas’s AI startup M reportedly raises $9 million - CXO Digitalpu
+[07:23:52]    -> M: already have it
+[07:23:52] radar [8/27] Juuuno Group Raises $2 Mn To Expand Consumer Technology And Marketing AI Businesses - BW D
+[07:23:53]    -> Juuuno Group |  $2 Mn | relevance 7/10 | new
+[07:23:53] radar [9/27] Ripik.ai raises $14 mn to take its factory vision AI into robotics - Business Standard
+[07:23:54]    -> Ripik.ai | None $14 mn | relevance 8/10 | new
+[07:23:54] radar [10/27] India’s Astrobase raises $75M to build SpaceX-style reusable rockets - TechCrunch
+[07:23:55]    -> Astrobase: already have it
+[07:23:55] radar [11/27] XEBO.ai Raises $10.5M Series A to Expand Agentic AI and Analytics - Unite.AI
+[07:23:57]    -> XEBO.ai: already have it
+[07:23:57] radar [12/27] Indian Chip Startup Bharat Semi Raises $24M to Build AI Sensors That “See and Think” - Tec
+[07:23:59]    -> Bharat Semi | Series A $24M | relevance 7/10 | new
+[07:23:59] radar [13/27] XEBO.ai Raises $10.5 Million in Series A Funding Led by EGF - Siliconindia
+[07:24:00]    -> XEBO.ai: already have it
+[07:24:00] radar [14/27] Lakshya SmartGuard Systems Raises ₹2.5 Crore in Seed Funding - TechGraph
+[07:24:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:24:16]    -> Lakshya SmartGuard Systems: already have it
+[07:24:16] radar [15/27] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
+[07:24:18]    -> not a single-company raise, skip
+[07:24:18] radar [16/27] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
+[07:24:18] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:24:34]    -> Green Aero: already have it
+[07:24:34] radar [17/27] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
+[07:24:36]    -> Everful: already have it
+[07:24:36] radar [18/27] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
+[07:24:37]    -> Cosine Robots: already have it
+[07:24:37] radar [19/27] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
+[07:24:37] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:24:53]    -> Finnable: already have it
+[07:24:53] radar [20/27] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
+[07:24:55]    -> Cosine Robots: already have it
+[07:24:55] radar [21/27] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
+[07:24:56]    -> Ionic Wealth: already have it
+[07:24:56] radar [22/27] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
+[07:24:56] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:25:12]    -> nextesy: already have it
+[07:25:12] radar [23/27] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
+[07:25:14]    -> Lute: already have it
+[07:25:14] radar [24/27] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
+[07:25:16]    -> M: already have it
+[07:25:16] radar [25/27] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
+[07:25:16] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:25:32]    -> M: already have it
+[07:25:32] radar [26/27] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
+[07:25:33]    -> Vegapay: already have it
+[07:25:33] radar [27/27] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
+[07:25:35]    -> Agon: already have it
+[07:25:36] radar: 7 relevant companies added
+[07:25:41] radar crashed: database is locked
+[07:25:44] domain ok: Astrobase -> astrobase.in (india: yes)
+[07:25:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:26:09] intel fail Astrobase: database is locked
+[07:26:14] contacts crashed: database is locked
+[07:26:15] outreach: outside send window
