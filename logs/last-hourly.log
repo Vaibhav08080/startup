@@ -1,80 +1,76 @@
-[16:57:55] radar: 14 new funding-looking articles
-[16:57:55] radar [1/29] Astrobase Space Technologies Raises $75 Mn In Series A Funding - BW Disrupt
-[16:57:57]    -> Astrobase Space Technologies: already have it
-[16:57:57] radar [2/29] Egyptian logistics startup Trella raises $22m pre-Series C funding round - - Disrupt Afric
-[16:57:57]    -> Trella: already have it
-[16:57:57] radar [3/29] SUK-M raises pre-seed funding led by Speciale Invest, Navam Capital to develop indigenous 
-[16:58:00]    -> SUK-M: already have it
-[16:58:00] radar [4/29] Egyptian climate-tech startup NoorNation raises $1.05m seed round - - Disrupt Africa
-[16:58:02]    -> NoorNation: already have it
-[16:58:02] radar [5/29] Nigerian E-Mobility Startup MAX Secures Nithio Funding, Raises Series B3 Round to $29 Mill
-[16:58:03]    -> MAX | Series B3 $29 Million | relevance 6/10 | skipped
-[16:58:03] radar [6/29] Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital - BW Disrupt
-[16:58:04]    -> Ripik.ai: already have it
-[16:58:04] radar [7/29] Astrobase Raises $75 Million in Series A Funding Led by Peak XV - Analytics India Magazine
-[16:58:05]    -> Astrobase: already have it
-[16:58:05] radar [8/29] India's Astrobase raises $75 million for a Raptor-style reusable rocket - MLQ.ai
-[16:58:06]    -> Astrobase: already have it
-[16:58:06] radar [9/29] Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners - 
-[16:58:08]    -> Astrobase: already have it
-[16:58:08] radar [10/29] Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors
-[16:58:11]    -> Ripik.ai: already have it
-[16:58:11] radar [11/29] Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr
-[16:58:13] LLM 429 on openai/gpt-oss-120b, waiting 19s
-[16:58:33]    -> not a single-company raise, skip
-[16:58:33] radar [12/29] CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets
-[16:58:37]    -> Astrobase Space Technologies: already have it
-[16:58:37] radar [13/29] Physical AI startup Ripik.ai raises $14M led by Gaja Capital
-[16:58:38]    -> Ripik.ai: already have it
-[16:58:38] radar [14/29] Astrobase Space Technologies raises $75M in Series A led by Peak XV
-[16:58:39] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:58:55]    -> Astrobase Space Technologies: already have it
-[16:58:55] radar [15/29] XEBO.ai Raises $10.5 Million in Series A Funding Led by EGF - Siliconindia
-[16:58:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:59:12]    -> XEBO.ai: already have it
-[16:59:12] radar [16/29] Lakshya SmartGuard Systems Raises ₹2.5 Crore in Seed Funding - TechGraph
-[16:59:13]    -> Lakshya SmartGuard Systems: already have it
-[16:59:13] radar [17/29] Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 
-[16:59:14]    -> not a single-company raise, skip
-[16:59:14] radar [18/29] Green Aero Raises $14 Million Series A to Develop Indigenous Jet Engines and Autonomous Ai
-[16:59:14] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:59:30]    -> Green Aero: already have it
-[16:59:30] radar [19/29] Everful Raises Series A to Automate Factory Sourcing - Wisevoter
-[16:59:32]    -> Everful: already have it
-[16:59:32] radar [20/29] Cosine Robots Raises Rs 22.4 Cr Led By Avaana Capital To Scale Actuators - Bharat Fast
-[16:59:33]    -> Cosine Robots: already have it
-[16:59:33] radar [21/29] Finnable Raises Rs 405 Crore in Series C Funding - Siliconindia
-[16:59:33] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:59:49]    -> Finnable: already have it
-[16:59:49] radar [22/29] Two-year-old deeptech startup Cosine Robots raises Rs 22.36 crore to build robot actuators
-[16:59:52]    -> Cosine Robots: already have it
-[16:59:52] radar [23/29] From Rs 3,800 crore to Rs 16,000 crore in 18 months: Angel One-backed Ionic Wealth raises 
-[16:59:54]    -> Ionic Wealth: already have it
-[16:59:54] radar [24/29] Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for 
-[16:59:55]    -> nextesy: already have it
-[16:59:55] radar [25/29] Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider
-[16:59:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[17:00:11]    -> Lute: already have it
-[17:00:11] radar [26/29] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
-[17:00:13]    -> M: already have it
-[17:00:13] radar [27/29] Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round - BW Dis
-[17:00:14]    -> M: already have it
-[17:00:14] radar [28/29] Prosus Leads ₹38.4 Crore Series A in Fintech Startup Vegapay - Elets BFSI
-[17:00:14] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[17:00:31]    -> Vegapay: already have it
-[17:00:31] radar [29/29] Defence startup Agon raises $70M, with UK's SovAI and NSSIF investing - Tech.eu
-[17:00:33]    -> Agon: already have it
-[17:00:33] radar: 0 relevant companies added
-[17:00:38] radar crashed: database is locked
-[17:00:42] domain ok: Astrobase -> astrobase.in (india: yes)
-[17:00:53] intel fail Astrobase: database is locked
-[17:00:58] contacts crashed: database is locked
-[17:01:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[17:01:21] rewrite Finnable: ['critic: sounds desperate, salesy or generic']
-[17:01:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[17:01:41] rewrite Finnable: ['critic: Email is overly salesy and generic']
-[17:01:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[17:02:01] rewrite Finnable: ['critic: The email contains a salesy tone.']
-[17:02:02] LLM 429 on openai/gpt-oss-120b, waiting 23s
-[17:02:29] rewrite Finnable: ['team result 8,000 claimed as personal']
-[17:02:34] outreach crashed: database is locked
+[07:19:31] radar: 20 new funding-looking articles
+[07:19:31] radar: processing 30 of 44 now, rest in the next runs
+[07:19:31] radar [1/30] Chinese agent-OS startup Cosmic Dawn raises seed at $300M valuation - Dealroom
+[07:19:32]    -> Cosmic Dawn | seed None | relevance 8/10 | skipped
+[07:19:32] radar [2/30] Astrobase raises $75 mn series A funding led by Peak XV - ET Entrepreneur
+[07:19:34]    -> Astrobase: already have it
+[07:19:34] radar [3/30] Rydberg-atom startup Atomni raises tens of millions of yuan seed-stage - Dealroom
+[07:19:35]    -> Atomni | seed tens of millions of yuan | relevance 3/10 | skipped
+[07:19:35] radar [4/30] Astrobase raises $75 Mn in Series A led by Peak XV - Entrackr
+[07:19:36]    -> Astrobase: already have it
+[07:19:36] radar [5/30] Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in
+[07:19:37]    -> Astrobase: already have it
+[07:19:37] radar [6/30] Egyptian AI Startup Chipverse Secures Pre-Seed Funding to Expand GPU Infrastructure and La
+[07:19:38]    -> Chipverse: already have it
+[07:19:38] radar [7/30] Maple raises $5.3M to build AI products that protect your data, even from itself - TechCru
+[07:19:39]    -> Maple | unknown $5.3M | relevance 7/10 | new
+[07:19:39] radar [8/30] AI privacy demand pushes Virginia startup Hardshell to early $5M seed - Technical.ly
+[07:19:40]    -> Hardshell | seed $5M | relevance 8/10 | new
+[07:19:40] radar [9/30] Australian Startup Funding: 8 Raise $111.2M in a Week - shattered.io
+[07:19:41]    -> not a single-company raise, skip
+[07:19:41] radar [10/30] Astrobase Raises $75 Million in Series A Led by Peak XV Partners - https://ascendants.in/
+[07:19:43]    -> Astrobase: already have it
+[07:19:43] radar [11/30] Sydney AI start-up secures $2.7m in seed funding - The Australian
+[07:19:44]    -> not a single-company raise, skip
+[07:19:44] radar [12/30] Warsaw startup Lute raises $20 million to teach robots by touch - MLQ.ai
+[07:19:45]    -> Lute: already have it
+[07:19:45] radar [13/30] Bengaluru-Based Astrobase Raises $75 Million Series A To Build Reusable Rockets - OfficeCh
+[07:19:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:20:01]    -> Astrobase: already have it
+[07:20:01] radar [14/30] Ripik.ai raises $14 mn series B funding led by Gaja Capital - ET Entrepreneur
+[07:20:02]    -> Ripik.ai: already have it
+[07:20:02] radar [15/30] Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital - https://ascendants.in/
+[07:20:03]    -> Ripik.ai: already have it
+[07:20:03] radar [16/30] Indian startup Astrobase raises $75 million to develop reusable rockets - NEWS.am TECH
+[07:20:05]    -> Astrobase: already have it
+[07:20:05] radar [17/30] US takes aim at India’s mobile sops; Astrobase raises funds - The Economic Times
+[07:20:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:20:21]    -> Astrobase: already have it
+[07:20:21] radar [18/30] SIDBI Anchors Capria Ventures’ ₹800 Cr Fund
+[07:20:24]    -> not a single-company raise, skip
+[07:20:24] radar [19/30] BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals
+[07:20:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:20:42]    -> not a single-company raise, skip
+[07:20:42] radar [20/30] US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 
+[07:20:42] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:20:59]    -> not a single-company raise, skip
+[07:20:59] radar [21/30] Astrobase Space Technologies raises $75M in Series A led by Peak XV
+[07:21:01]    -> Astrobase Space Technologies: already have it
+[07:21:01] radar [22/30] Physical AI startup Ripik.ai raises $14M led by Gaja Capital
+[07:21:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:21:17]    -> Ripik.ai: already have it
+[07:21:17] radar [23/30] CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets
+[07:21:21]    -> Astrobase: already have it
+[07:21:21] radar [24/30] Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr
+[07:21:21] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:21:38]    -> not a single-company raise, skip
+[07:21:38] radar [25/30] Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors
+[07:21:42]    -> Ripik.ai: already have it
+[07:21:42] radar [26/30] Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners - 
+[07:21:42] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:21:58]    -> Astrobase: already have it
+[07:21:58] radar [27/30] India's Astrobase raises $75 million for a Raptor-style reusable rocket - MLQ.ai
+[07:22:00]    -> Astrobase: already have it
+[07:22:00] radar [28/30] Astrobase Raises $75 Million in Series A Funding Led by Peak XV - Analytics India Magazine
+[07:22:01]    -> Astrobase: already have it
+[07:22:01] radar [29/30] Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital - BW Disrupt
+[07:22:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:22:18]    -> Ripik.ai: already have it
+[07:22:18] radar [30/30] XEBO.ai Raises $10.5 Million in Series A Funding Led by EGF - Siliconindia
+[07:22:19]    -> XEBO.ai: already have it
+[07:22:20] radar: 2 relevant companies added
+[07:22:25] radar crashed: database is locked
+[07:22:28] domain ok: Astrobase -> astrobase.in (india: yes)
+[07:22:37] intel fail Astrobase: database is locked
+[07:22:42] contacts crashed: database is locked
+[07:22:43] outreach: outside send window
