@@ -1,74 +1,85 @@
-[00:35:36] radar: 50 new funding-looking articles
-[00:35:36] radar: processing 30 of 86 now, rest in the next runs
-[00:35:36] radar [1/30] Australian finance software startup raises $2.7M seed round - Dealroom
-[00:35:37]    -> not a single-company raise, skip
-[00:35:37] radar [2/30] Bengaluru's Soket AI Raises $27 Mn In Seed Round Led By IndiaAI Mission - BW Disrupt
-[00:35:39]    -> Soket AI: already have it
-[00:35:39] radar [3/30] Indian travel startup Away AI raises $1.1m in seed round - Tech in Asia
-[00:35:40]    -> Away AI | seed $1.1m | relevance 7/10 | new
-[00:35:40] radar [4/30] Soket AI raises $27 million in seed round - Deccan Herald
-[00:35:41]    -> Soket AI: already have it
-[00:35:41] radar [5/30] Soket AI raises $27 Mn seed round - Entrackr
-[00:35:42]    -> Soket AI: already have it
-[00:35:42] radar [6/30] NeuralGarage Raises $3 Mn In Series A Funding Led By Navam Capital, Exfinity Ventures - BW
-[00:35:44]    -> NeuralGarage | Series A $3 Mn | relevance 8/10 | new
-[00:35:44] radar [7/30] FURRMATE Raises Rs 1 Crore in Pre-Seed Funding to Expand Plant-Based Pet Nutrition Busines
-[00:35:45]    -> FURRMATE | Pre-Seed Rs 1 Crore | relevance 2/10 | skipped
-[00:35:45] radar [8/30] Algerian HR startup Talenteo raises funding to expand across Francophone Africa - Condia
-[00:35:46]    -> Talenteo | None None | relevance 6/10 | new
-[00:35:46] radar [9/30] NeuralGarage Raises $3 Mn in Series A Funding to Expand AI Video Models Across Global Stud
-[00:35:47]    -> NeuralGarage: already have it
-[00:35:47] radar [10/30] IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier
-[00:35:49]    -> Soket AI: already have it
-[00:35:49] radar [11/30] Israeli startups raise $940 million in November, bringing 2026 total to nearly $15 billion
-[00:35:49]    -> not a single-company raise, skip
-[00:35:49] radar [12/30] Verra Space Raises $3M Pre-Seed for Physics AI - Payload Space
-[00:35:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:36:06]    -> Verra Space | Pre-Seed $3M | relevance 6/10 | new
-[00:36:06] radar [13/30] Slovenian Sunrise Robotics Raises €34.5M Series A Led by Atomico - The Recursive
-[00:36:07]    -> Sunrise Robotics | Series A €34.5M | relevance 7/10 | new
-[00:36:07] radar [14/30] Egypt’s NoorNation Raises $1.05 Million in Seed Funding - CairoScene
-[00:36:08]    -> NoorNation: already have it
-[00:36:08] radar [15/30] Startup Petual raises $25 million for its AI tools that aim to lighten the burden of Sarba
-[00:36:09]    -> Petual | None $25 million | relevance 7/10 | new
-[00:36:09] radar [16/30] Indian Rocket Engine Startup Astrobase Raises $75M Series A - Wowtale
-[00:36:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:36:26]    -> Astrobase: already have it
-[00:36:26] radar [17/30] Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App - The Fintech Times
-[00:36:27]    -> Multipolitan | Pre-Seed $2m | relevance 7/10 | new
-[00:36:27] radar [18/30] Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Run
-[00:36:28]    -> Rival Security | Seed $10M | relevance 8/10 | new
-[00:36:28] radar [19/30] Trella raises $22mln pre-Series C to fuel expansion - My Startup World
-[00:36:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:36:44]    -> Trella: already have it
-[00:36:44] radar [20/30] Financial Software Startup Raises $2.7M Seed Round - Wisevoter
-[00:36:45]    -> Wisevoter | Seed $2.7M | relevance 7/10 | new
-[00:36:45] radar [21/30] Cenotian Raises $48 Million in Pre-Seed Round - Wisevoter
-[00:36:47]    -> Cenotian | Pre-Seed $48 Million | relevance 5/10 | skipped
-[00:36:47] radar [22/30] Sunrise Robotics Raises $40 Million in Series A - Wisevoter
-[00:36:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:37:02]    -> Sunrise Robotics: already have it
-[00:37:02] radar [23/30] San Francisco Startup Raises $25M for Audit Software - Wisevoter
-[00:37:04]    -> Wisevoter: already have it
-[00:37:04] radar [24/30] Nuvacore Raises Over $200 Million in Series A - Wisevoter
-[00:37:05]    -> Nuvacore | Series A Over $200 Million | relevance 5/10 | skipped
-[00:37:05] radar [25/30] Indian AI startup Ripik.ai raises $14m to expand factory platform - Tech in Asia
-[00:37:07]    -> Ripik.ai: already have it
-[00:37:07] radar [26/30] Away AI raises $1.1M seed to unlock India's offline travel inventory - Dealroom
-[00:37:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:37:23]    -> Away AI: already have it
-[00:37:23] radar [27/30] Soket AI Raises $6 Million in Equity, Reaches $27 Million in Total Backing as It Unveils E
-[00:37:24]    -> Soket AI: already have it
-[00:37:24] radar [28/30] Soket AI lands $27 million financing from India AI mission, Bajaj and others to scale AI r
-[00:37:27]    -> Soket AI: already have it
-[00:37:27] radar [29/30] India: Home loan startup Ambak raises $15m funding led by Z47, Quona - DealStreetAsia
-[00:37:28]    -> Ambak | Series A $15m | relevance 7/10 | new
-[00:37:28] radar [30/30] NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production - Analyt
-[00:37:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[00:37:44]    -> NeuralGarage: already have it
-[00:37:49] radar: 10 relevant companies added
-[00:37:54] radar crashed: database is locked
-[00:37:57] domain ok: Astrobase -> astrobase.in (india: yes)
-[00:38:09] intel fail Astrobase: database is locked
-[00:38:14] contacts crashed: database is locked
-[00:38:15] outreach: outside send window
+[21:05:34] radar: 42 new funding-looking articles
+[21:05:34] radar: processing 30 of 99 now, rest in the next runs
+[21:05:34] radar [1/30] VedaNova raises $200K in pre-seed round at $3 Mn valuation - Entrackr
+[21:05:35]    -> VedaNova | pre-seed $200K | relevance 5/10 | skipped
+[21:05:35] radar [2/30] VedaNova Raises $200,000 in Pre-Seed Funding at $3 Million Valuation - Indian Startup Time
+[21:05:36]    -> VedaNova: already have it
+[21:05:36] radar [3/30] Danish KineDB raises pre-seed funding to develop database infrastructure for offline and c
+[21:05:38]    -> KineDB | pre-seed None | relevance 8/10 | skipped
+[21:05:38] radar [4/30] WarpWare Raises $3.5M+ Seed - Payload Space
+[21:05:39]    -> WarpWare | Seed $3.5M | relevance 3/10 | skipped
+[21:05:39] radar [5/30] Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital - Entrackr
+[21:05:40]    -> Baaz | Series B $5 Mn | relevance 6/10 | new
+[21:05:40] radar [6/30] Ex-Canva trio raise $13.3M seed for AI pricing startup Wield - Dealroom
+[21:05:42]    -> Wield | seed $13.3M | relevance 8/10 | new
+[21:05:42] radar [7/30] Slovenia's Sunrise Robotics raises $40 mln in Series A funding - SeeNews
+[21:05:42]    -> Sunrise Robotics: already have it
+[21:05:42] radar [8/30] Dots raises $7 million to solve the laptop headaches of global companies - CTech
+[21:05:44]    -> Dots | unknown $7 million | relevance 7/10 | new
+[21:05:44] radar [9/30] Saudi AdTech Nitx Raises $4M Seed Led by Rua Growth Fund and Next Ventures - أراجيك - Arag
+[21:05:45]    -> Nitx | Seed $4M | relevance 6/10 | skipped
+[21:05:45] radar [10/30] Travel startup Away AI raises $1.1 million in seed round led by IndiaQuotient - The Econom
+[21:05:47]    -> Away AI: already have it
+[21:05:47] radar [11/30] Drone Navigation Startup Raises €3.2M Seed Round - Wisevoter
+[21:05:49]    -> not a single-company raise, skip
+[21:05:49] radar [12/30] Ixana raises $16 mn funding to scale wireless chips for AI wearables - ET Entrepreneur
+[21:05:50]    -> Ixana |  $16 mn | relevance 7/10 | new
+[21:05:50] radar [13/30] SoketAI raises $27M in seed round led by govt’s IndiaAI Mission - YourStory.com
+[21:05:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:06:07]    -> SoketAI | seed $27M | relevance 8/10 | new
+[21:06:07] radar [14/30] India: Home loan startup Ambak raises $15m funding led by Z47, Quona - DealStreetAsia
+[21:06:08]    -> Ambak: already have it
+[21:06:08] radar [15/30] Soket AI raises $27 mn seed funding led by IndiaAI Mission - ET Entrepreneur
+[21:06:09]    -> Soket AI: already have it
+[21:06:09] radar [16/30] ElevenLabs Targets $33 Billion Valuation in Fresh Funding Round: Report - Analytics India 
+[21:06:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:06:27]    -> ElevenLabs | Series C $200 million | relevance 9/10 | skipped
+[21:06:27] radar [17/30] NeuralGarage raises $3 mn in series A round led by Navam Capital, Exfinity Ventures - ET E
+[21:06:28]    -> NeuralGarage: already have it
+[21:06:28] radar [18/30] Ripik.ai raises $14 mn series B funding led by Gaja Capital - ET Entrepreneur
+[21:06:29]    -> Ripik.ai: already have it
+[21:06:29] radar [19/30] NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios - Inc42
+[21:06:31]    -> NeuralGarage: already have it
+[21:06:31] radar [20/30] Alike raises $5.5 million to coordinate AI coding agents - TechGig
+[21:06:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:06:47]    -> Alike | unknown $5.5 million | relevance 9/10 | new
+[21:06:47] radar [21/30] Ambak Raises $15 Mn In Funding Round Co-Led By Z47, Quona Capital - BW Disrupt
+[21:06:50]    -> Ambak: already have it
+[21:06:50] radar [22/30] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
+[21:06:52]    -> M: already have it
+[21:06:52] radar [23/30] India's Soket AI raises USD 27 million to develop AI foundation models, releases 26-billio
+[21:06:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:07:08]    -> Soket AI: already have it
+[21:07:08] radar [24/30] Flight booking startup Away AI raises $1.1M - PhocusWire
+[21:07:10]    -> Away AI: already have it
+[21:07:10] radar [25/30] AI startup NeuralGarage raises $3 million led by Navam Capital - The Economic Times
+[21:07:13]    -> NeuralGarage: already have it
+[21:07:13] radar [26/30] Soket AI Raises $27 Million in Seed Funding With IndiaAI Support - Siliconindia
+[21:07:14]    -> Soket AI: already have it
+[21:07:14] radar [27/30] Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new
+[21:07:14] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:07:31]    -> Nuvacore: already have it
+[21:07:31] radar [28/30] Digital lender Finnable raises Rs 405 crore to expand lending portfolio - The Economic Tim
+[21:07:32]    -> Finnable: already have it
+[21:07:32] radar [29/30] Ambak Raises $15 Million to Expand Home Loan Distribution Business - Siliconindia
+[21:07:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:07:49]    -> Ambak: already have it
+[21:07:49] radar [30/30] Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A 
+[21:07:50]    -> Soket AI: already have it
+[21:07:55] radar: 6 relevant companies added
+[21:08:00] radar crashed: database is locked
+[21:08:03] domain ok: Astrobase -> astrobase.in (india: yes)
+[21:08:12] intel fail Astrobase: database is locked
+[21:08:17] contacts crashed: database is locked
+[21:08:17] outreach: outside send window
+📊 **startup-hunter** 
+companies: {'contacted': 3, 'enriched': 2, 'new': 42, 'no_contacts': 18, 'skipped': 65}
+contacts: {'dry': 3, 'queued': 3}
+Traceback (most recent call last):
+  File "/home/runner/work/startup/startup/run.py", line 115, in <module>
+    {
+  File "/home/runner/work/startup/startup/run.py", line 105, in hourly
+    kv_set("summary_day", today)
+  File "/home/runner/work/startup/startup/hunter/core.py", line 82, in kv_set
+    con.execute("INSERT INTO kv(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", (k, str(v)))
+sqlite3.OperationalError: database is locked
