@@ -1,79 +1,79 @@
-[21:05:34] radar: 42 new funding-looking articles
-[21:05:34] radar: processing 30 of 99 now, rest in the next runs
-[21:05:34] radar [1/30] VedaNova raises $200K in pre-seed round at $3 Mn valuation - Entrackr
-[21:05:35]    -> VedaNova | pre-seed $200K | relevance 5/10 | skipped
-[21:05:35] radar [2/30] VedaNova Raises $200,000 in Pre-Seed Funding at $3 Million Valuation - Indian Startup Time
-[21:05:36]    -> VedaNova: already have it
-[21:05:36] radar [3/30] Danish KineDB raises pre-seed funding to develop database infrastructure for offline and c
-[21:05:38]    -> KineDB | pre-seed None | relevance 8/10 | skipped
-[21:05:38] radar [4/30] WarpWare Raises $3.5M+ Seed - Payload Space
-[21:05:39]    -> WarpWare | Seed $3.5M | relevance 3/10 | skipped
-[21:05:39] radar [5/30] Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital - Entrackr
-[21:05:40]    -> Baaz | Series B $5 Mn | relevance 6/10 | new
-[21:05:40] radar [6/30] Ex-Canva trio raise $13.3M seed for AI pricing startup Wield - Dealroom
-[21:05:42]    -> Wield | seed $13.3M | relevance 8/10 | new
-[21:05:42] radar [7/30] Slovenia's Sunrise Robotics raises $40 mln in Series A funding - SeeNews
-[21:05:42]    -> Sunrise Robotics: already have it
-[21:05:42] radar [8/30] Dots raises $7 million to solve the laptop headaches of global companies - CTech
-[21:05:44]    -> Dots | unknown $7 million | relevance 7/10 | new
-[21:05:44] radar [9/30] Saudi AdTech Nitx Raises $4M Seed Led by Rua Growth Fund and Next Ventures - أراجيك - Arag
-[21:05:45]    -> Nitx | Seed $4M | relevance 6/10 | skipped
-[21:05:45] radar [10/30] Travel startup Away AI raises $1.1 million in seed round led by IndiaQuotient - The Econom
-[21:05:47]    -> Away AI: already have it
-[21:05:47] radar [11/30] Drone Navigation Startup Raises €3.2M Seed Round - Wisevoter
-[21:05:49]    -> not a single-company raise, skip
-[21:05:49] radar [12/30] Ixana raises $16 mn funding to scale wireless chips for AI wearables - ET Entrepreneur
-[21:05:50]    -> Ixana |  $16 mn | relevance 7/10 | new
-[21:05:50] radar [13/30] SoketAI raises $27M in seed round led by govt’s IndiaAI Mission - YourStory.com
-[21:05:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:06:07]    -> SoketAI | seed $27M | relevance 8/10 | new
-[21:06:07] radar [14/30] India: Home loan startup Ambak raises $15m funding led by Z47, Quona - DealStreetAsia
-[21:06:08]    -> Ambak: already have it
-[21:06:08] radar [15/30] Soket AI raises $27 mn seed funding led by IndiaAI Mission - ET Entrepreneur
-[21:06:09]    -> Soket AI: already have it
-[21:06:09] radar [16/30] ElevenLabs Targets $33 Billion Valuation in Fresh Funding Round: Report - Analytics India 
-[21:06:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:06:27]    -> ElevenLabs | Series C $200 million | relevance 9/10 | skipped
-[21:06:27] radar [17/30] NeuralGarage raises $3 mn in series A round led by Navam Capital, Exfinity Ventures - ET E
-[21:06:28]    -> NeuralGarage: already have it
-[21:06:28] radar [18/30] Ripik.ai raises $14 mn series B funding led by Gaja Capital - ET Entrepreneur
-[21:06:29]    -> Ripik.ai: already have it
-[21:06:29] radar [19/30] NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios - Inc42
-[21:06:31]    -> NeuralGarage: already have it
-[21:06:31] radar [20/30] Alike raises $5.5 million to coordinate AI coding agents - TechGig
-[21:06:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:06:47]    -> Alike | unknown $5.5 million | relevance 9/10 | new
-[21:06:47] radar [21/30] Ambak Raises $15 Mn In Funding Round Co-Led By Z47, Quona Capital - BW Disrupt
-[21:06:50]    -> Ambak: already have it
-[21:06:50] radar [22/30] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
-[21:06:52]    -> M: already have it
-[21:06:52] radar [23/30] India's Soket AI raises USD 27 million to develop AI foundation models, releases 26-billio
-[21:06:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:07:08]    -> Soket AI: already have it
-[21:07:08] radar [24/30] Flight booking startup Away AI raises $1.1M - PhocusWire
-[21:07:10]    -> Away AI: already have it
-[21:07:10] radar [25/30] AI startup NeuralGarage raises $3 million led by Navam Capital - The Economic Times
-[21:07:13]    -> NeuralGarage: already have it
-[21:07:13] radar [26/30] Soket AI Raises $27 Million in Seed Funding With IndiaAI Support - Siliconindia
-[21:07:14]    -> Soket AI: already have it
-[21:07:14] radar [27/30] Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new
-[21:07:14] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:07:31]    -> Nuvacore: already have it
-[21:07:31] radar [28/30] Digital lender Finnable raises Rs 405 crore to expand lending portfolio - The Economic Tim
-[21:07:32]    -> Finnable: already have it
-[21:07:32] radar [29/30] Ambak Raises $15 Million to Expand Home Loan Distribution Business - Siliconindia
-[21:07:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:07:49]    -> Ambak: already have it
-[21:07:49] radar [30/30] Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A 
-[21:07:50]    -> Soket AI: already have it
-[21:07:55] radar: 6 relevant companies added
-[21:08:00] radar crashed: database is locked
-[21:08:03] domain ok: Astrobase -> astrobase.in (india: yes)
-[21:08:12] intel fail Astrobase: database is locked
-[21:08:17] contacts crashed: database is locked
-[21:08:17] outreach: outside send window
+[23:33:08] radar: 38 new funding-looking articles
+[23:33:08] radar: processing 30 of 117 now, rest in the next runs
+[23:33:08] radar [1/30] Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed - TechCrunch
+[23:33:09]    -> Discovery Loop | seed $1.2B | relevance 0/10 | skipped
+[23:33:09] radar [2/30] Jeff Dean-led AI startup Discovery Loop raises $1.2 billion in seed round - The Economic T
+[23:33:10]    -> Discovery Loop: already have it
+[23:33:10] radar [3/30] Isomorph Raises $3.5 Million Seed Funding Led By RTP Global, Goes Live With 10 Enterprises
+[23:33:12]    -> Isomorph | Seed $3.5 Million | relevance 7/10 | new
+[23:33:12] radar [4/30] Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in see
+[23:33:13]    -> Discovery Loop: already have it
+[23:33:13] radar [5/30] Jeff Dean’s Startup Discovery Loop Raises Massive $1.2 Billion Seed Round - OfficeChai
+[23:33:14]    -> Discovery Loop: already have it
+[23:33:14] radar [6/30] Ex-Google chief scientist’s AI startup raises $1.2b seed - Tech in Asia
+[23:33:16]    -> not a single-company raise, skip
+[23:33:16] radar [7/30] Fusion startup Anubal raises $2.69M seed, a top-decile India round - Dealroom
+[23:33:17]    -> Anubal | seed $2.69M | relevance 6/10 | new
+[23:33:17] radar [8/30] IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier
+[23:33:18]    -> Soket AI: already have it
+[23:33:18] radar [9/30] {Funding Alert} Gaming Startup MetaMob Raises $5.7 Mn in Seed Funding Led by MIXI Global I
+[23:33:19]    -> MetaMob | Seed $5.7 Mn | relevance 7/10 | new
+[23:33:19] radar [10/30] Bulgarian Firm Tiger Technology Completed Its €9.2M Series A with a Second Closing - The R
+[23:33:21]    -> Tiger Technology | Series A €9.2M | relevance 5/10 | skipped
+[23:33:21] radar [11/30] Google’s ex-chief scientist raises billion dollars in just seed round - CNBC TV18
+[23:33:22]    -> not a single-company raise, skip
+[23:33:22] radar [12/30] Ex-Google chief scientist Jeff Dean’s AI startup Discovery Loop raises $1.2 billion in see
+[23:33:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:33:38]    -> Discovery Loop: already have it
+[23:33:38] radar [13/30] Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers - MedCity
+[23:33:40]    -> not a single-company raise, skip
+[23:33:40] radar [14/30] Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in see
+[23:33:43]    -> Discovery Loop: already have it
+[23:33:43] radar [15/30] Crypto infrastructure startup Twilight raises $5.3M pre-seed backed by Sequoia: CoinDesk -
+[23:33:44]    -> Twilight | pre-seed $5.3M | relevance 8/10 | new
+[23:33:44] radar [16/30] K+Brown Raises Seed Funding For Melanin-First K-Beauty Ahead Of Space NK Launch - Beauty I
+[23:33:45]    -> K+Brown | Seed  | relevance 2/10 | skipped
+[23:33:45] radar [17/30] Khosla Ventures files to raise more than $6B across three new funds - TechCrunch
+[23:33:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:34:02]    -> not a single-company raise, skip
+[23:34:02] radar [18/30] Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in see
+[23:34:03]    -> Discovery Loop: already have it
+[23:34:03] radar [19/30] Irish co-founded robotic cell start-up Sunrise raises $40m in Series A - Silicon Republic
+[23:34:04]    -> Sunrise | Series A $40m | relevance 5/10 | skipped
+[23:34:04] radar [20/30] Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Research - Analytics In
+[23:34:05]    -> Discovery Loop: already have it
+[23:34:05] radar [21/30] FarMart raises $35 million months after turning Ebitda profitable - Business Standard
+[23:34:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:34:22]    -> FarMart | None $35 million | relevance 2/10 | skipped
+[23:34:22] radar [22/30] FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome - TechCrun
+[23:34:23]    -> FoodMarble |  $8.9M | relevance 8/10 | new
+[23:34:23] radar [23/30] FarMart raises $35 million in funding led by IFDK, Orios Capital and BIO - Moneycontrol.co
+[23:34:25]    -> FarMart: already have it
+[23:34:25] radar [24/30] FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BI
+[23:34:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:34:41]    -> FarMart: already have it
+[23:34:41] radar [25/30] IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier
+[23:34:53]    -> Soket AI: already have it
+[23:34:53] radar [26/30] AI Startup Simplismart Set To Raise $42 Mn At $243 Mn Valuation - Bharat Fast
+[23:34:54]    -> Simplismart |  $42 Mn | relevance 8/10 | new
+[23:34:54] radar [27/30] Agrifood Platform FarMart Raises $35 Mn In Series C Round - Bharat Fast
+[23:34:55]    -> FarMart: already have it
+[23:34:55] radar [28/30] Laser Fusion Startup Anubal Fusion Raises Rs 25 Cr Led By Rainmatter - Bharat Fast
+[23:34:57]    -> Anubal Fusion | Funding Rs 25 Cr | relevance 8/10 | new
+[23:34:57] radar [29/30] Kusha Kapila’s Underneat Clocks ₹80 Cr Revenue In FY26, Posts ₹1.3 Cr Profit
+[23:35:01]    -> not a single-company raise, skip
+[23:35:01] radar [30/30] AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts
+[23:35:02] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:35:19]    -> Isomorph: already have it
+[23:35:20] radar: 7 relevant companies added
+[23:35:25] radar crashed: database is locked
+[23:35:27] domain ok: Astrobase -> astrobase.in (india: yes)
+[23:35:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:35:53] intel fail Astrobase: database is locked
+[23:35:58] contacts crashed: database is locked
+[23:35:58] outreach: outside send window
 📊 **startup-hunter** 
-companies: {'contacted': 3, 'enriched': 2, 'new': 42, 'no_contacts': 18, 'skipped': 65}
+companies: {'contacted': 3, 'enriched': 2, 'new': 49, 'no_contacts': 18, 'skipped': 70}
 contacts: {'dry': 3, 'queued': 3}
 Traceback (most recent call last):
   File "/home/runner/work/startup/startup/run.py", line 115, in <module>
