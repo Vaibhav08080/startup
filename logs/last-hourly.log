@@ -1,83 +1,79 @@
-[15:07:20] radar: 22 new funding-looking articles
-[15:07:20] radar: processing 30 of 111 now, rest in the next runs
-[15:07:20] radar [1/30] Onde raises seed round from 500 Global - LatamList
-[15:07:21]    -> Onde | seed None | relevance 2/10 | skipped
-[15:07:21] radar [2/30] Ex-Google chief scientist’s AI startup raises $1.2 billion in seed funding - National Tech
-[15:07:23]    -> not a single-company raise, skip
-[15:07:23] radar [3/30] Casting Startup Rangeview Raises $43M Series A - Tectonic Defense
-[15:07:25]    -> Rangeview | Series A $43M | relevance 5/10 | skipped
-[15:07:25] radar [4/30] JusToken raises $10M in Series A round - LatamList
-[15:07:26]    -> JusToken | Series A $10M | relevance 0/10 | skipped
-[15:07:26] radar [5/30] trii raises $9M Series A to expand across Latin America - LatamList
-[15:07:27]    -> trii | Series A $9M | relevance 0/10 | skipped
-[15:07:27] radar [6/30] Just months old, Israeli AI startup Ora raises $75 million in two funding rounds - CTech
-[15:07:28]    -> Ora | multiple rounds $75 million | relevance 8/10 | new
-[15:07:28] radar [7/30] AI Detection Startup Pangram Raises $50M Series A Led by a16z - Wowtale
-[15:07:29]    -> Pangram | Series A $50M | relevance 8/10 | new
-[15:07:29] radar [8/30] EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing fo
-[15:07:30]    -> Briqs | None €1.5 million | relevance 6/10 | new
-[15:07:30] radar [9/30] Derive (Unlisted): AI Finance Start-Up Raises $2.7 Million Seed Round - Kalkine
-[15:07:32]    -> Derive | Seed $2.7 million | relevance 8/10 | new
-[15:07:32] radar [10/30] Egypt’s NoorNation Raises $1.05M Seed as Client Linah Farms Turns Investor - أراجيك - Arag
-[15:07:33]    -> NoorNation: already have it
-[15:07:33] radar [11/30] AI detection startup Pangram lands $50M Series A - The Business Journals
-[15:07:34]    -> Pangram: already have it
-[15:07:34] radar [12/30] Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital - ET Entrepreneur
-[15:07:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:07:51]    -> not a single-company raise, skip
-[15:07:51] radar [13/30] Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors - Inc42
-[15:07:52]    -> Ripik.ai: already have it
-[15:07:52] radar [14/30] Alike raises $5.5 million to coordinate AI coding agents - TechGig
-[15:07:53]    -> Alike: already have it
-[15:07:53] radar [15/30] Secret Alchemist Raises $6 Mn In Funding Round Led By Unilever Ventures, DSG Consumer Part
-[15:07:54]    -> Secret Alchemist | Funding Round $6 Mn | relevance 2/10 | skipped
-[15:07:54] radar [16/30] Physical AI startup Ripik.ai raises $14 million from Gaja Capital, Accel, others - The Eco
-[15:07:54] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:08:11]    -> Ripik.ai: already have it
-[15:08:11] radar [17/30] Mobility startup Baaz raises $5 million from BIG Capital, others in first close of new rou
-[15:08:12]    -> Baaz: already have it
-[15:08:12] radar [18/30] AI-powered travel booking platform Away AI raises $1.1 million to expand its services - Ne
-[15:08:12] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:08:29]    -> Away AI: already have it
-[15:08:29] radar [19/30] Soket AI Raises $27 Million to Build AI Models in India - TradeFlock
-[15:08:30]    -> Soket AI: already have it
-[15:08:30] radar [20/30] ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report
-[15:08:33]    -> not a single-company raise, skip
-[15:08:33] radar [21/30] Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issu
-[15:08:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:08:50]    -> not a single-company raise, skip
-[15:08:50] radar [22/30] T. Rowe Price raises $880M for late-stage startups
-[15:08:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:09:06]    -> not a single-company raise, skip
-[15:09:06] radar [23/30] Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue
-[15:09:08]    -> not a single-company raise, skip
-[15:09:08] radar [24/30] FarMart raises $35M in Series C led by overseas impact funds
-[15:09:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:09:26]    -> FarMart: already have it
-[15:09:26] radar [25/30] India's Rs 15,000 Cr consulting market has a missing middle: Redseer
-[15:09:27]    -> not a single-company raise, skip
-[15:09:27] radar [26/30] SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale
-[15:09:29] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:09:46]    -> not a single-company raise, skip
-[15:09:46] radar [27/30] FarMart Nets $35 Mn To Scale AI Stack
-[15:09:49]    -> FarMart: already have it
-[15:09:49] radar [28/30] Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026
-[15:09:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:10:07]    -> not a single-company raise, skip
-[15:10:07] radar [29/30] Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D
-[15:10:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:10:25]    -> Anubal Fusion: already have it
-[15:10:25] radar [30/30] Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn
-[15:10:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:10:43]    -> MetaMob: already have it
-[15:10:45] radar: 4 relevant companies added
-[15:10:50] radar crashed: database is locked
-[15:10:53] domain ok: Astrobase -> astrobase.in (india: yes)
-[15:11:05] intel fail Astrobase: database is locked
-[15:11:10] contacts crashed: database is locked
-[15:11:17] rewrite Finnable: ['team result 8,000 claimed as personal']
-[15:11:17] LLM 429 on openai/gpt-oss-120b, waiting 16s
-[15:11:38] rewrite Finnable: ['critic: Email is salesy and may come across as desperate or generic']
-[15:11:38] LLM 429 on openai/gpt-oss-120b, waiting 18s
-[15:11:57] LLM 429 on openai/gpt-oss-120b, waiting 30s
-[15:12:37] outreach crashed: database is locked
+[00:28:12] radar: 13 new funding-looking articles
+[00:28:12] radar: processing 30 of 109 now, rest in the next runs
+[00:28:12] radar [1/30] Isomorph raises $3.5M in seed round led by RTP Global - YourStory.com
+[00:28:13]    -> Isomorph: already have it
+[00:28:13] radar [2/30] Jeff Dean’s AI Startup Discovery Loop Raises $1.2 Billion Seed Round - Tekedia
+[00:28:15]    -> Discovery Loop: already have it
+[00:28:15] radar [3/30] Rangeview’s Cameron Schiller thinks America's manufacturing is broken. His startup just ra
+[00:28:17]    -> Rangeview: already have it
+[00:28:17] radar [4/30] Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in see
+[00:28:18]    -> Discovery Loop: already have it
+[00:28:18] radar [5/30] Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App - The Fintech Times
+[00:28:19]    -> Multipolitan: already have it
+[00:28:19] radar [6/30] LoftyInc Raises More Than $60 Million To Help African Startups Reach Series A - Pulse 2.0
+[00:28:20]    -> LoftyInc | None $60 million | relevance 2/10 | skipped
+[00:28:20] radar [7/30] Fewer Companies Are Receiving Funding, and the ones that do are raising Larger Seed Rounds
+[00:28:21]    -> not a single-company raise, skip
+[00:28:21] radar [8/30] AI Startup Raises $7 Million in Seed Round - Wisevoter
+[00:28:22]    -> Wisevoter: already have it
+[00:28:22] radar [9/30] After Unacademy, Gaurav Munjal Launches New Venture; AI Startup Magic Inc Raises $11 Milli
+[00:28:23]    -> Magic Inc | unknown $11M | relevance 9/10 | new
+[00:28:23] radar [10/30] IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier
+[00:28:24]    -> Soket AI: already have it
+[00:28:24] radar [11/30] Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation
+[00:28:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:28:42]    -> Magic Inc: already have it
+[00:28:42] radar [12/30] Isomorph raises $3.5M in seed round led by RTP Global
+[00:28:44]    -> Isomorph: already have it
+[00:28:44] radar [13/30] Zetwerk to acquire OGO Energy India for Rs 8 Cr
+[00:28:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:29:02]    -> not a single-company raise, skip
+[00:29:02] radar [14/30] T. Rowe Price raises $880M for late-stage startups
+[00:29:03]    -> not a single-company raise, skip
+[00:29:03] radar [15/30] Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issu
+[00:29:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:29:20]    -> Razorpay | fresh issue Rs 2,700 crore | relevance 9/10 | new
+[00:29:20] radar [16/30] ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report
+[00:29:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:29:39]    -> not a single-company raise, skip
+[00:29:39] radar [17/30] Soket AI Raises $27 Million to Build AI Models in India - TradeFlock
+[00:29:40]    -> Soket AI: already have it
+[00:29:40] radar [18/30] AI-powered travel booking platform Away AI raises $1.1 million to expand its services - Ne
+[00:29:41]    -> Away AI: already have it
+[00:29:41] radar [19/30] Mobility startup Baaz raises $5 million from BIG Capital, others in first close of new rou
+[00:29:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:29:58]    -> Baaz: already have it
+[00:29:58] radar [20/30] Physical AI startup Ripik.ai raises $14 million from Gaja Capital, Accel, others - The Eco
+[00:29:59]    -> Ripik.ai: already have it
+[00:29:59] radar [21/30] Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue
+[00:29:59] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:30:16]    -> not a single-company raise, skip
+[00:30:16] radar [22/30] FarMart raises $35M in Series C led by overseas impact funds
+[00:30:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:30:34]    -> FarMart: already have it
+[00:30:34] radar [23/30] India's Rs 15,000 Cr consulting market has a missing middle: Redseer
+[00:30:36]    -> not a single-company raise, skip
+[00:30:36] radar [24/30] SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale
+[00:30:38] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:30:57]    -> not a single-company raise, skip
+[00:30:57] radar [25/30] FarMart Nets $35 Mn To Scale AI Stack
+[00:31:04]    -> FarMart: already have it
+[00:31:04] radar [26/30] Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026
+[00:31:07]    -> not a single-company raise, skip
+[00:31:07] radar [27/30] Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D
+[00:31:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:31:26]    -> Anubal Fusion: already have it
+[00:31:26] radar [28/30] Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn
+[00:31:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:31:45]    -> MetaMob: already have it
+[00:31:45] radar [29/30] AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts
+[00:31:49]    -> Isomorph: already have it
+[00:31:49] radar [30/30] Kusha Kapila’s Underneat Clocks ₹80 Cr Revenue In FY26, Posts ₹1.3 Cr Profit
+[00:31:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:32:08]    -> not a single-company raise, skip
+[00:32:12] radar: 2 relevant companies added
+[00:32:17] radar crashed: database is locked
+[00:32:20] domain ok: Astrobase -> astrobase.in (india: yes)
+[00:32:31] intel fail Astrobase: database is locked
+[00:32:36] contacts crashed: database is locked
+[00:32:36] outreach: outside send window
