@@ -1,81 +1,117 @@
-[07:14:10] radar: 4 new funding-looking articles
-[07:14:10] radar: processing 30 of 98 now, rest in the next runs
-[07:14:10] radar [1/30] Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M 
-[07:14:11]    -> Talenteo: already have it
-[07:14:11] radar [2/30] Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program -
-[07:14:12]    -> Gaidly | pre-seed None | relevance 7/10 | new
-[07:14:12] radar [3/30] Slovenia's Sunrise Robotics Raises $40M in Series A Funding to Expand AI-Powered Factory A
-[07:14:14]    -> Sunrise Robotics: already have it
-[07:14:14] radar [4/30] Soket AI raises $27m seed funding led by IndiaAI Mission - DealStreetAsia
-[07:14:15]    -> Soket AI: already have it
-[07:14:15] radar [5/30] ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report
-[07:14:18]    -> not a single-company raise, skip
-[07:14:18] radar [6/30] Soket AI Raises $27 Million to Build AI Models in India - TradeFlock
-[07:14:19]    -> Soket AI: already have it
-[07:14:19] radar [7/30] AI-powered travel booking platform Away AI raises $1.1 million to expand its services - Ne
-[07:14:20]    -> Away AI: already have it
-[07:14:20] radar [8/30] Mobility startup Baaz raises $5 million from BIG Capital, others in first close of new rou
-[07:14:22]    -> Baaz: already have it
-[07:14:22] radar [9/30] Physical AI startup Ripik.ai raises $14 million from Gaja Capital, Accel, others - The Eco
-[07:14:23]    -> Ripik.ai: already have it
-[07:14:23] radar [10/30] Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue
-[07:14:24] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:14:40]    -> not a single-company raise, skip
-[07:14:40] radar [11/30] FarMart raises $35M in Series C led by overseas impact funds
-[07:14:42]    -> FarMart: already have it
-[07:14:42] radar [12/30] India's Rs 15,000 Cr consulting market has a missing middle: Redseer
-[07:14:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:14:59]    -> not a single-company raise, skip
-[07:14:59] radar [13/30] SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale
-[07:15:02]    -> not a single-company raise, skip
-[07:15:02] radar [14/30] FarMart Nets $35 Mn To Scale AI Stack
-[07:15:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:15:20]    -> FarMart: already have it
-[07:15:20] radar [15/30] Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026
-[07:15:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:15:38]    -> not a single-company raise, skip
-[07:15:38] radar [16/30] Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D
-[07:15:41]    -> Anubal Fusion: already have it
-[07:15:41] radar [17/30] Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn
-[07:15:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:15:59]    -> MetaMob: already have it
-[07:15:59] radar [18/30] AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts
-[07:16:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:16:18]    -> Isomorph: already have it
-[07:16:18] radar [19/30] Kusha Kapila’s Underneat Clocks ₹80 Cr Revenue In FY26, Posts ₹1.3 Cr Profit
-[07:16:21]    -> not a single-company raise, skip
-[07:16:21] radar [20/30] ICICI Foundation commits Rs 500 Cr to IISc for cancer treatment and research
-[07:16:21] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:16:37]    -> not a single-company raise, skip
-[07:16:37] radar [21/30] Physicswallah to acquire 30% stake in College Vidya for Rs 60 Cr, 51% in TeamLease Edtech 
-[07:16:39]    -> not a single-company raise, skip
-[07:16:39] radar [22/30] Actress Samantha Ruth Prabhu's perfume brand Secret Alchemist raises $6M in funding
-[07:16:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:16:57]    -> Secret Alchemist: already have it
-[07:16:57] radar [23/30] VC funding rebounds in November with 10% YoY growth
-[07:16:58]    -> not a single-company raise, skip
-[07:16:58] radar [24/30] Akasa Air to raise funds from two global investors
-[07:16:59] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:17:15]    -> Akasa Air | investment undisclosed | relevance 2/10 | skipped
-[07:17:15] radar [25/30] Inflexor Ventures secures commitment from AIIB for its Rs 1,250 Cr Fund III
-[07:17:16] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:17:32]    -> not a single-company raise, skip
-[07:17:32] radar [26/30] HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund
-[07:17:33]    -> HandyPanda | seed Rs 7.5 crore | relevance 8/10 | new
-[07:17:33] radar [27/30] PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr
-[07:17:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:17:50]    -> not a single-company raise, skip
-[07:17:50] radar [28/30] Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru
-[07:17:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:18:09]    -> Baaz: already have it
-[07:18:09] radar [29/30] Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr
-[07:18:12]    -> not a single-company raise, skip
-[07:18:12] radar [30/30] D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution
-[07:18:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:18:30]    -> Secret Alchemist: already have it
-[07:18:31] radar: 2 relevant companies added
-[07:18:36] radar crashed: database is locked
-[07:18:39] domain ok: Astrobase -> astrobase.in (india: yes)
-[07:18:51] intel fail Astrobase: database is locked
-[07:18:56] contacts crashed: database is locked
-[07:18:56] outreach: outside send window
+[16:03:20] radar: 7 new funding-looking articles
+[16:03:20] radar: processing 30 of 79 now, rest in the next runs
+[16:03:20] radar [1/30] Fragrance startup Blur India raises seed round from The Chennai Angels - Dealroom
+[16:03:22]    -> Blur India | seed None | relevance 2/10 | skipped
+[16:03:22] radar [2/30] Centre leads Soket AI’s $27 million seed round amid sovereign AI push - Livemint
+[16:03:23]    -> Soket AI: already have it
+[16:03:23] radar [3/30] Blunom Raises $2M Pre-Seed to Help Enterprises Take Back Control of AI - Yahoo Finance
+[16:03:24]    -> Blunom | Pre-Seed $2M | relevance 8/10 | new
+[16:03:24] radar [4/30] Soket AI raises $27 mn seed funding led by IndiaAI Mission - ET Entrepreneur
+[16:03:25]    -> Soket AI: already have it
+[16:03:25] radar [5/30] FarMart raises $35 million in funding led by IFDK, Orios Capital and BIO - Moneycontrol.co
+[16:03:26]    -> FarMart: already have it
+[16:03:26] radar [6/30] QUA Raises Rs 7 Cr In Funding Round; Reports Rs 20 Cr Annualised Revenue - BW Disrupt
+[16:03:28]    -> QUA |  Rs 7 Cr | relevance 0/10 | skipped
+[16:03:28] radar [7/30] Anubal Fusion Raises Rs 25 Crore to Advance Laser-Driven Nuclear Fusion Technology - India
+[16:03:29]    -> Anubal Fusion: already have it
+[16:03:29] radar [8/30] PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr
+[16:03:32]    -> not a single-company raise, skip
+[16:03:32] radar [9/30] Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru
+[16:03:36]    -> Baaz: already have it
+[16:03:36] radar [10/30] Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr
+[16:03:38] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:03:55]    -> not a single-company raise, skip
+[16:03:55] radar [11/30] D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution
+[16:03:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:04:13]    -> Secret Alchemist: already have it
+[16:04:13] radar [12/30] Top News Today: Ixana Raises USD 16M, AI Reshapes India's Campus Hiring - Analytics Insigh
+[16:04:15]    -> Ixana: already have it
+[16:04:15] radar [13/30] Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A 
+[16:04:16]    -> Soket AI: already have it
+[16:04:16] radar [14/30] Ambak Raises $15 Million to Expand Home Loan Distribution Business - Siliconindia
+[16:04:16] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:04:32]    -> Ambak: already have it
+[16:04:32] radar [15/30] Digital lender Finnable raises Rs 405 crore to expand lending portfolio - The Economic Tim
+[16:04:34]    -> Finnable: already have it
+[16:04:34] radar [16/30] Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new
+[16:04:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:04:50]    -> Nuvacore: already have it
+[16:04:50] radar [17/30] Soket AI Raises $27 Million in Seed Funding With IndiaAI Support - Siliconindia
+[16:04:51]    -> Soket AI: already have it
+[16:04:51] radar [18/30] AI startup NeuralGarage raises $3 million led by Navam Capital - The Economic Times
+[16:04:52]    -> NeuralGarage: already have it
+[16:04:52] radar [19/30] Flight booking startup Away AI raises $1.1M - PhocusWire
+[16:04:53]    -> Away AI: already have it
+[16:04:53] radar [20/30] India's Soket AI raises USD 27 million to develop AI foundation models, releases 26-billio
+[16:04:53] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:05:09]    -> Soket AI: already have it
+[16:05:09] radar [21/30] Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP 
+[16:05:10]    -> M: already have it
+[16:05:10] radar [22/30] Ambak Raises $15 Mn In Funding Round Co-Led By Z47, Quona Capital - BW Disrupt
+[16:05:11]    -> Ambak: already have it
+[16:05:11] radar [23/30] AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst
+[16:05:12] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:05:28]    -> Aries Global | nondilutive growth financing $500M | relevance 7/10 | skipped
+[16:05:28] radar [24/30] Khosla Ventures files to raise more than $6B across three new funds
+[16:05:30]    -> not a single-company raise, skip
+[16:05:30] radar [25/30] SoketAI raises $27M in seed round led by govt’s IndiaAI Mission
+[16:05:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:05:47]    -> Soket AI: already have it
+[16:05:47] radar [26/30] Startup India Fund of Funds 2.0 to be anchor investor in Capria Ventures Rs 800 Cr Fund II
+[16:05:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:06:04]    -> Capria Ventures | Anchor commitment Rs 800 crore | relevance 2/10 | skipped
+[16:06:04] radar [27/30] Ixana raises $16M to power the next generation of AI wearables
+[16:06:05]    -> Ixana: already have it
+[16:06:05] radar [28/30] Ambak raises $15M in Series A led by Z47 and Quona Capital
+[16:06:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:06:23]    -> Ambak: already have it
+[16:06:23] radar [29/30] BlackRock buys 0.67% stake in Shadowfax for Rs 123 crore
+[16:06:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:06:40]    -> Shadowfax | stake purchase Rs 123 crore | relevance 7/10 | new
+[16:06:40] radar [30/30] Freyr Energy secures $10M from Mirova
+[16:06:41]    -> Freyr Energy | term loan $10M | relevance 4/10 | skipped
+[16:06:43] radar: 2 relevant companies added
+[16:06:44] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:07:00] domain ok: Astrobase -> astrobase.in (india: yes)
+[16:07:05] contacts: Astrobase (astrobase.in) -> []
+[16:07:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:07:22] domain ok: Alike -> alike.ai (india: unknown)
+[16:07:24] contacts: Alike (alike.ai) -> []
+[16:07:37] domain rejected: Magic Inc -> magicinc.ai (site unreachable)
+[16:07:37] contacts: no domain for Magic Inc
+[16:07:40] domain ok: Razorpay -> razorpay.com (india: yes)
+[16:07:55] contacts: Razorpay (razorpay.com) -> []
+[16:07:57] domain ok: Marlowe -> marlowe.ai (india: no)
+[16:07:57] contacts: Marlowe skipped, no India presence
+[16:07:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:08:14] domain ok: Dulo -> dulo.com (india: no)
+[16:08:14] contacts: Dulo skipped, no India presence
+[16:08:16] domain ok: Supertake -> supertake.com (india: no)
+[16:08:16] contacts: Supertake skipped, no India presence
+[16:08:29] domain rejected: Capable -> capable.ai (site unreachable)
+[16:08:29] contacts: no domain for Capable
+[16:08:30] domain rejected: Acorda -> acorda.com (site unreachable)
+[16:08:31] domain ok: Acorda -> acorda.io (india: no)
+[16:08:31] contacts: Acorda skipped, no India presence
+[16:08:33] domain rejected: Korben -> korben.com (site unreachable)
+[16:08:34] domain rejected: Korben -> korben.ai (The news describes Korben as an AI‑powered control system for robot fleets in Europe, while the korben.ai site markets a hackable personal automation framework with no mention of robotics, robot control, or European fleet management. The content and focus differ, indicating they are not the same startup, and the site provides no evidence of an Indian office, .in domain, or India‑focused offerings.)
+[16:08:34] domain rejected: Korben -> korben.io (site unreachable)
+[16:08:35] domain rejected: Korben -> korben.tech (site unreachable)
+[16:08:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:08:51] domain ok: Korben -> getkorben.com (india: no)
+[16:08:51] contacts: Korben skipped, no India presence
+[16:08:53] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:09:13] rewrite Finnable: ['critic: sounds salesy or generic']
+[16:09:18] rewrite Finnable: ['critic: (d) sounds desperate, salesy or generic']
+[16:09:18] LLM 429 on openai/gpt-oss-120b, waiting 17s
+[16:09:35] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[16:10:09] rewrite Finnable: ['team result 8,000 claimed as personal']
+[16:10:13] rewrite Finnable: ['critic: (c) asserts sub‑second credit decisions not in THEIR FACTS', 'critic: (d) sounds salesy']
+[16:10:13] send fail amit@finnable.com: no clean draft for Finnable after 4 tries: ['critic: (c) asserts sub‑second credit decisions not in THEIR FACTS', 'critic: (d) sounds salesy']
+[16:14:08] rewrite Humyn Labs: ['60']
+[16:14:12] rewrite Humyn Labs: ['team result 8,000 claimed as personal']
+[16:14:12] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:14:31] rewrite Humyn Labs: ['60', 'team result 2-3 claimed as personal']
+[16:14:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:14:49] rewrite Humyn Labs: ['team result 8,000 claimed as personal']
+[16:14:49] send fail manish@humynlabs.ai: no clean draft for Humyn Labs after 4 tries: ['team result 8,000 claimed as personal']
