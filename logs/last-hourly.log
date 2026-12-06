@@ -1,76 +1,77 @@
-[15:43:48] radar: 7 new funding-looking articles
-[15:43:48] radar: processing 30 of 57 now, rest in the next runs
-[15:43:48] radar [1/30] Anime software startup TOONIQ raises pre-seed from East Ventures - Dealroom
-[15:43:49]    -> TOONIQ | pre-seed  | relevance 7/10 | skipped
-[15:43:49] radar [2/30] NeuralGarage Raises $3 Mn In Series A Funding Led By Navam Capital, Exfinity Ventures - Tr
-[15:43:50]    -> NeuralGarage: already have it
-[15:43:50] radar [3/30] Baaz Raises $5 Million in Series B First Close Led by BIG Capital - Indian Startup Times
-[15:43:51]    -> Baaz: already have it
-[15:43:51] radar [4/30] Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new
-[15:43:52]    -> Nuvacore: already have it
-[15:43:52] radar [5/30] Gaurav Munjal's New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation - Dailyhun
-[15:43:53]    -> Magic | Series A $11 Mn | relevance 8/10 | new
-[15:43:53] radar [6/30] Kunstig Aero Raises $270,000 for AI Airspace Safety - Wisevoter
-[15:43:54]    -> Kunstig Aero | seed $270,000 | relevance 7/10 | new
-[15:43:54] radar [7/30] Seven IPOs to hit primary market next week to raise Rs 6,000 Cr
-[15:43:55]    -> not a single-company raise, skip
-[15:43:55] radar [8/30] InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion
-[15:43:59]    -> not a single-company raise, skip
-[15:43:59] radar [9/30] NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios
-[15:44:03]    -> NeuralGarage: already have it
-[15:44:03] radar [10/30] Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities
-[15:44:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:44:21]    -> Ambak: already have it
-[15:44:21] radar [11/30] Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model
-[15:44:24]    -> Soket AI: already have it
-[15:44:24] radar [12/30] Korvio Coin Crypto Fraud: ED Attaches Assets Worth ₹63.79 Cr
-[15:44:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:44:42]    -> not a single-company raise, skip
-[15:44:42] radar [13/30] Mobile Retailers’ Body Raises Alarm Over Smartphone Price Hikes, Used Chips
-[15:44:43]    -> not a single-company raise, skip
-[15:44:43] radar [14/30] Fame, Fortune & Fresh Bets: The Stars Who Backed Indian Startups In 2026
-[15:44:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:45:01]    -> not a single-company raise, skip
-[15:45:01] radar [15/30] Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables
-[15:45:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:45:20]    -> Ixana: already have it
-[15:45:20] radar [16/30] BlackRock Buys Shadowfax Shares Worth ₹123.4 Cr Via Bulk Deal
-[15:45:22]    -> not a single-company raise, skip
-[15:45:22] radar [17/30] Fabhotels Parent Travelstack Turns Profitable In FY26; Reports ₹43 Cr Profit
-[15:45:24] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:45:40]    -> not a single-company raise, skip
-[15:45:40] radar [18/30] NeuralGarage Raises $3 Million in Series A Funding - Passionate In Marketing
-[15:45:41]    -> not a single-company raise, skip
-[15:45:41] radar [19/30] Astrobase's $75 Million Raise, Rocket's Shutdown and Startup News - TICE News
-[15:45:42]    -> not a single-company raise, skip
-[15:45:42] radar [20/30] Ambak Raises $15 Million From Z47 and Quona Capital to Expand Beyond Home Loans - https://
-[15:45:42] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:45:59]    -> Ambak: already have it
-[15:45:59] radar [21/30] NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production - Analyt
-[15:46:00]    -> NeuralGarage: already have it
-[15:46:00] radar [22/30] US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 
-[15:46:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:46:17]    -> not a single-company raise, skip
-[15:46:17] radar [23/30] BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals
-[15:46:19]    -> not a single-company raise, skip
-[15:46:19] radar [24/30] SIDBI Anchors Capria Ventures’ ₹800 Cr Fund
-[15:46:21] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:46:37]    -> not a single-company raise, skip
-[15:46:37] radar [25/30] US takes aim at India’s mobile sops; Astrobase raises funds - The Economic Times
-[15:46:39]    -> Astrobase: already have it
-[15:46:39] radar [26/30] Indian startup Astrobase raises $75 million to develop reusable rockets - NEWS.am TECH
-[15:46:40]    -> Astrobase: already have it
-[15:46:40] radar [27/30] Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital - https://ascendants.in/
-[15:46:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:46:57]    -> Ripik.ai: already have it
-[15:46:57] radar [28/30] Ripik.ai raises $14 mn series B funding led by Gaja Capital - ET Entrepreneur
-[15:46:58]    -> Ripik.ai: already have it
-[15:46:58] radar [29/30] Bengaluru-Based Astrobase Raises $75 Million Series A To Build Reusable Rockets - OfficeCh
-[15:46:59]    -> Astrobase: already have it
-[15:46:59] radar [30/30] Warsaw startup Lute raises $20 million to teach robots by touch - MLQ.ai
-[15:47:01]    -> Lute: already have it
-[15:47:03] radar: 2 relevant companies added
-[15:47:08] radar crashed: database is locked
-[15:47:10] domain ok: Etched -> etched.com (india: no)
-[15:47:15] contacts crashed: database is locked
-[15:47:15] outreach: outside send window
+[00:42:58] radar: 2 new funding-looking articles
+[00:42:58] radar: processing 30 of 53 now, rest in the next runs
+[00:42:58] radar [1/30] Isomorph Raises $3.5 Million to Govern Employee-Built AI Applications - CXO Digitalpulse
+[00:42:59]    -> Isomorph: already have it
+[00:42:59] radar [2/30] Cognition raises $3 billion at $78 billion valuation for AI coding agents - Daily Voice Of
+[00:43:00]    -> Cognition: already have it
+[00:43:00] radar [3/30] Seven IPOs to hit primary market next week to raise Rs 6,000 Cr
+[00:43:01]    -> not a single-company raise, skip
+[00:43:01] radar [4/30] InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion
+[00:43:04]    -> not a single-company raise, skip
+[00:43:04] radar [5/30] NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios
+[00:43:07]    -> NeuralGarage: already have it
+[00:43:07] radar [6/30] Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities
+[00:43:10]    -> Ambak: already have it
+[00:43:10] radar [7/30] Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model
+[00:43:14]    -> Soket AI: already have it
+[00:43:14] radar [8/30] Korvio Coin Crypto Fraud: ED Attaches Assets Worth ₹63.79 Cr
+[00:43:15] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:43:32]    -> not a single-company raise, skip
+[00:43:32] radar [9/30] Mobile Retailers’ Body Raises Alarm Over Smartphone Price Hikes, Used Chips
+[00:43:33] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:43:49]    -> not a single-company raise, skip
+[00:43:49] radar [10/30] Fame, Fortune & Fresh Bets: The Stars Who Backed Indian Startups In 2026
+[00:43:52]    -> not a single-company raise, skip
+[00:43:52] radar [11/30] Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables
+[00:43:53] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:44:10]    -> Ixana: already have it
+[00:44:10] radar [12/30] BlackRock Buys Shadowfax Shares Worth ₹123.4 Cr Via Bulk Deal
+[00:44:13]    -> not a single-company raise, skip
+[00:44:13] radar [13/30] Fabhotels Parent Travelstack Turns Profitable In FY26; Reports ₹43 Cr Profit
+[00:44:14] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:44:31]    -> not a single-company raise, skip
+[00:44:31] radar [14/30] NeuralGarage Raises $3 Million in Series A Funding - Passionate In Marketing
+[00:44:32]    -> NeuralGarage: already have it
+[00:44:32] radar [15/30] Astrobase's $75 Million Raise, Rocket's Shutdown and Startup News - TICE News
+[00:44:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:44:48]    -> not a single-company raise, skip
+[00:44:48] radar [16/30] Ambak Raises $15 Million From Z47 and Quona Capital to Expand Beyond Home Loans - https://
+[00:44:49]    -> Ambak: already have it
+[00:44:49] radar [17/30] NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production - Analyt
+[00:44:51]    -> NeuralGarage: already have it
+[00:44:51] radar [18/30] US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 
+[00:44:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:45:08]    -> not a single-company raise, skip
+[00:45:08] radar [19/30] BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals
+[00:45:10] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:45:27]    -> not a single-company raise, skip
+[00:45:27] radar [20/30] SIDBI Anchors Capria Ventures’ ₹800 Cr Fund
+[00:45:30]    -> not a single-company raise, skip
+[00:45:30] radar [21/30] US takes aim at India’s mobile sops; Astrobase raises funds - The Economic Times
+[00:45:31]    -> not a single-company raise, skip
+[00:45:31] radar [22/30] Indian startup Astrobase raises $75 million to develop reusable rockets - NEWS.am TECH
+[00:45:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:45:48]    -> Astrobase: already have it
+[00:45:48] radar [23/30] Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital - https://ascendants.in/
+[00:45:49]    -> Ripik.ai: already have it
+[00:45:49] radar [24/30] Ripik.ai raises $14 mn series B funding led by Gaja Capital - ET Entrepreneur
+[00:45:50]    -> Ripik.ai: already have it
+[00:45:50] radar [25/30] Bengaluru-Based Astrobase Raises $75 Million Series A To Build Reusable Rockets - OfficeCh
+[00:45:51]    -> Astrobase: already have it
+[00:45:51] radar [26/30] Warsaw startup Lute raises $20 million to teach robots by touch - MLQ.ai
+[00:45:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:46:07]    -> Lute: already have it
+[00:46:07] radar [27/30] Sydney AI start-up secures $2.7m in seed funding - The Australian
+[00:46:09]    -> not a single-company raise, skip
+[00:46:09] radar [28/30] Astrobase Raises $75 Million in Series A Led by Peak XV Partners - https://ascendants.in/
+[00:46:10]    -> Astrobase: already have it
+[00:46:10] radar [29/30] Australian Startup Funding: 8 Raise $111.2M in a Week - shattered.io
+[00:46:10] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:46:27]    -> not a single-company raise, skip
+[00:46:27] radar [30/30] Astrobase Space Technologies raises $75M in Series A led by Peak XV
+[00:46:30]    -> Astrobase Space Technologies: already have it
+[00:46:30] radar: 0 relevant companies added
+[00:46:35] radar crashed: database is locked
+[00:46:38] domain ok: Etched -> etched.com (india: no)
+[00:46:43] contacts crashed: database is locked
+[00:46:43] outreach: outside send window
