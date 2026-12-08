@@ -1,98 +1,81 @@
-[07:20:48] radar: 30 new funding-looking articles
-[07:20:48] radar: processing 30 of 86 now, rest in the next runs
-[07:20:48] radar [1/30] Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital - Entrackr
-[07:20:49]    -> Hesper AI | pre-seed $1.5 Mn | relevance 8/10 | new
-[07:20:49] radar [2/30] The Sweet Change raises Rs 7.5 crore in Pre-Series A funding round - Indian Startup Times
-[07:20:50]    -> The Sweet Change | Pre-Series A Rs 7.5 crore | relevance 2/10 | skipped
-[07:20:50] radar [3/30] Algerian startup Talenteo raises more than $1 million in seed round - jawlah.co
-[07:20:52]    -> Talenteo: already have it
-[07:20:52] radar [4/30] Four months after founding, Israeli cyber startup Kora raises $20 million Seed with b - CT
-[07:20:53]    -> Kora | Seed $20 million | relevance 7/10 | new
-[07:20:53] radar [5/30] Hesper AI raises $1.5 million in pre-seed funding round led by Afore Capital - Indian Star
-[07:20:54]    -> Hesper AI: already have it
-[07:20:54] radar [6/30] Exclusive: Signal Intelligence Startup Sky Spy Raises $6.7M - Tectonic Defense
-[07:20:55]    -> Sky Spy: already have it
-[07:20:55] radar [7/30] UAE’s Retailhub raises $1.2 million in seed funding - Wamda
-[07:20:56]    -> Retailhub | seed $1.2 million | relevance 3/10 | skipped
-[07:20:56] radar [8/30] Exclusive: Color launches voice AI assistant with $12.5M seed - Axios
-[07:20:58]    -> Color | seed $12.5M | relevance 8/10 | new
-[07:20:58] radar [9/30] Arondite Raises $30M in Series A Funding to Expand AI Defense Platform Across Europe - AI 
-[07:20:58]    -> Arondite: already have it
-[07:20:58] radar [10/30] Nigerian Cybersecurity Startup Aeon Raises Pre-Seed Funding to US$2mn - The Kenyan Wallstr
-[07:20:59]    -> Aeon: already have it
-[07:20:59] radar [11/30] Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in see
-[07:21:00]    -> Discovery Loop: already have it
-[07:21:00] radar [12/30] Sunrise Robotics raises €36.62 million to tackle Europe’s industrial labour shortage with 
-[07:21:01]    -> Sunrise Robotics: already have it
-[07:21:01] radar [13/30] Lenskart backs AI customer engagement startup Comify in maiden funding round - Indian Star
-[07:21:03]    -> Comify | seed None | relevance 8/10 | new
-[07:21:03] radar [14/30] Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new
-[07:21:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:21:19]    -> Nuvacore: already have it
-[07:21:19] radar [15/30] Trackk raises $8 million in series A round led by Z47 - ET Entrepreneur
-[07:21:21]    -> Trackk: already have it
-[07:21:21] radar [16/30] FarMart Raises $35 Mn In Series C Round Led By IFDK, Orios Capital And BIO - BW Disrupt
-[07:21:22]    -> FarMart: already have it
-[07:21:22] radar [17/30] Trackk Raises $8 Million in Series A Funding Led by Z47 - CIOL
-[07:21:23]    -> Trackk: already have it
-[07:21:23] radar [18/30] Two friends started renting tractors to farmers. Now the startup has raised Rs 320 cr - In
-[07:21:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:21:40]    -> junk name 'unknown', skip
-[07:21:40] radar [19/30] 13 Years After Its Founding, Cancer Diagnostics Firm PathnSitu Raises Rs 105 Crore in Firs
-[07:21:41]    -> PathnSitu: already have it
-[07:21:41] radar [20/30] FarMart bags $35 million to scale AI capabilities, strengthen farmer network - The Economi
-[07:21:42]    -> FarMart: already have it
-[07:21:42] radar [21/30] Former Delhivery CFO Ajith Pai joins Modern Kitchens as CEO; firm raises $5 million - The 
-[07:21:43]    -> Modern Kitchens | Series A $5 million | relevance 6/10 | new
-[07:21:43] radar [22/30] Astrobase Raises $75 Million to Develop Reusable Rocket Technology in India - NewsAffinity
-[07:21:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:22:00]    -> Astrobase: already have it
-[07:22:00] radar [23/30] ARKLE Energy Nets ₹20 Cr To Expand Battery Production
-[07:22:03]    -> ARKLE Energy | seed ₹20 Cr ($2.2 Mn) | relevance 6/10 | new
-[07:22:03] radar [24/30] Mela Ventures Announces First Close Of Fund II At ₹440 Cr
-[07:22:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:22:21]    -> not a single-company raise, skip
-[07:22:21] radar [25/30] Cortex To Invest ₹60,000 Cr To Build AI Data Centres In Maharashtra
-[07:22:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:22:41]    -> Cortex Datacenters | investment ₹60,000 Cr | relevance 9/10 | new
-[07:22:41] radar [26/30] Licious’ FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr
-[07:22:44]    -> not a single-company raise, skip
-[07:22:44] radar [27/30] HealthKois Marks First Close Of $250 Mn Healthcare Fund At $80 Mn
-[07:22:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:23:02]    -> HealthKois: already have it
-[07:23:02] radar [28/30] AU Small Finance Bank secures $100M financing from AIIB for climate investments
-[07:23:04]    -> AU Small Finance Bank | Financing $100M | relevance 3/10 | skipped
-[07:23:04] radar [29/30] Mela Ventures raises Rs 440 Cr as first close of Fund II
-[07:23:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:23:21]    -> Mela Ventures | Fund II first close Rs 440 crore | relevance 2/10 | skipped
-[07:23:21] radar [30/30] Shravin Bharti Mittal-founded Unbound raises $200M in Fund III
-[07:23:24]    -> Unbound | Fund III $200M | relevance 2/10 | skipped
-[07:23:25] radar: 7 relevant companies added
-[07:23:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:23:43] domain ok: Etched -> etched.com (india: no)
-[07:23:43] contacts: Etched skipped, no India presence
-[07:23:46] domain ok: Isomorph AI -> isomorph.ai (india: no)
-[07:23:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:24:06] contacts: Isomorph AI (isomorph.ai) -> []
-[07:24:07] domain rejected: Trackk -> trackk.com (site unreachable)
-[07:24:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:24:24] domain rejected: Trackk -> trackk.ai (The website trackk.ai describes a snowboard motion‑sensor product and a coaching app, which is unrelated to the AI‑powered investing platform mentioned in the news. There is no indication of fintech services, Indian location, INR pricing, or a .in domain, suggesting it is a different company.)
-[07:24:26] domain ok: Trackk -> trackk.in (india: yes)
-[07:24:40] contacts: Trackk (trackk.in) -> ['vedant@trackk.in', 'siddharth@trackk.in']
-[07:24:41] contacts: no domain for Cortex Datacenters
-[07:24:46] domain ok: Ripik.ai -> ripik.ai (india: no)
-[07:24:46] contacts: Ripik.ai skipped, no India presence
-[07:24:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:25:03] domain ok: Hardshell -> hardshell.ai (india: no)
-[07:25:03] contacts: Hardshell skipped, no India presence
-[07:25:07] domain ok: NeuralGarage -> neuralgarage.com (india: yes)
-[07:25:21] contacts: NeuralGarage (neuralgarage.com) -> []
-[07:25:24] domain ok: Rival Security -> rivalsecurity.io (india: no)
-[07:25:24] contacts: Rival Security skipped, no India presence
-[07:25:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:25:41] domain ok: Wield -> wield.com (india: no)
-[07:25:41] contacts: Wield skipped, no India presence
-[07:25:44] domain ok: SoketAI -> soket.ai (india: yes)
-[07:25:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[07:26:04] contacts: SoketAI (soket.ai) -> []
-[07:26:04] outreach: outside send window
+[18:35:45] radar: 30 new funding-looking articles
+[18:35:45] radar: processing 30 of 86 now, rest in the next runs
+[18:35:45] radar [1/30] ARKLE Energy Raises Rs 20 Cr In Gruhas-Led Seed Round, Prepares For DRDO Battery Deploymen
+[18:35:46]    -> ARKLE Energy: already have it
+[18:35:46] radar [2/30] Craev Foods Raises Rs 10 Cr Seed Funding From OG Capital - BWDisrupt
+[18:35:48]    -> Craev Foods | Seed Rs 10 Cr | relevance 3/10 | skipped
+[18:35:48] radar [3/30] Craev Foods Raises ₹10 Crore Seed Funding from OG Capital to Expand R&D and Manufacturing 
+[18:35:51]    -> Craev Foods: already have it
+[18:35:51] radar [4/30] Saudi startup ori raises seven-figure seed to open private markets - Dealroom
+[18:35:52]    -> ori | seed seven-figure | relevance 7/10 | skipped
+[18:35:52] radar [5/30] ARKLE Energy Raises ₹20 Crore Seed Funding Led by Gruhas to Scale Vanadium Flow Battery Te
+[18:35:53]    -> ARKLE Energy: already have it
+[18:35:53] radar [6/30] UAE Retailtech Startup Retailhub Raises $1.2 Million in Seed Funding - CairoScene
+[18:35:54]    -> Retailhub: already have it
+[18:35:54] radar [7/30] Stablecoin infrastructure startup OZAV raises R$18 million pre-seed led by SaaSholic: Star
+[18:35:55]    -> OZAV | pre-seed R$18 million | relevance 8/10 | new
+[18:35:55] radar [8/30] Brain health biotech raises $1.3 million pre-seed - Startup Daily
+[18:35:56]    -> Brain health biotech | pre-seed $1.3 million | relevance 3/10 | skipped
+[18:35:56] radar [9/30] Exclusive: Color launches voice AI assistant with $12.5M seed - Axios
+[18:35:57]    -> Color: already have it
+[18:35:57] radar [10/30] French quantum start-up Quobly extends Series A by €25m to €140m - Silicon Republic
+[18:35:58]    -> Quobly | Series A €25m | relevance 7/10 | new
+[18:35:58] radar [11/30] Isomorph raises $3.5 million in seed funding round led by RTP Global - ET Entrepreneur
+[18:36:00]    -> Isomorph: already have it
+[18:36:00] radar [12/30] ARKLE Energy raises ₹20 crore in seed funding round led by Nikhil Kamath’s Gruha, pi Ventu
+[18:36:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:36:16]    -> ARKLE Energy: already have it
+[18:36:16] radar [13/30] Navi raises additional $100 mn from Elevation Capital, Prosus; total institutional funding
+[18:36:19]    -> Navi | Additional funding $100 million | relevance 8/10 | new
+[18:36:19] radar [14/30] Navi raises $100 mn in Series B round led by Elevation Capital, Prosus - Business Standard
+[18:36:20]    -> Navi: already have it
+[18:36:20] radar [15/30] Curefoods Raises Rs 125 Crore from BlackSoil to Expand Krispy Kreme Stores - https://ascen
+[18:36:20] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:36:36]    -> Curefoods | Funding Rs 125 Crore | relevance 2/10 | skipped
+[18:36:36] radar [16/30] Lenskart backs AI startup Comify in maiden funding round: Ramneek Khurana joins the board 
+[18:36:37]    -> Comify: already have it
+[18:36:37] radar [17/30] Exclusive: HCLTech plans to set up $500 million fund for AI, deeptech startups: sources - 
+[18:36:38]    -> not a single-company raise, skip
+[18:36:38] radar [18/30] FarMart bags $35 million to scale AI capabilities, strengthen farmer network - The Economi
+[18:36:40]    -> FarMart: already have it
+[18:36:40] radar [19/30] ARKLE Energy Raises ₹20 Crore for Flow Battery Expansion - TICE News
+[18:36:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:36:57]    -> ARKLE Energy: already have it
+[18:36:57] radar [20/30] Ladakh Launches ₹100 Cr Startup Fund To Support Local Entrepreneurship Ecosystem
+[18:37:00]    -> not a single-company raise, skip
+[18:37:00] radar [21/30] Venture Catalysts Enters Listed Equities Space With Launch Of ₹300 Cr Fund
+[18:37:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:37:19]    -> not a single-company raise, skip
+[18:37:19] radar [22/30] slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank
+[18:37:21]    -> slice | Funding round $100 Mn | relevance 8/10 | new
+[18:37:21] radar [23/30] Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus
+[18:37:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:37:39]    -> Navi: already have it
+[18:37:39] radar [24/30] Shravin Bharti Mittal’s Unbound Closes $200 Mn Fund III For AI, Fintech Bets
+[18:37:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:37:56]    -> not a single-company raise, skip
+[18:37:56] radar [25/30] Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest
+[18:38:00]    -> FirstClub | Series C $100 Mn | relevance 7/10 | new
+[18:38:00] radar [26/30] Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually
+[18:38:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:38:18]    -> not a single-company raise, skip
+[18:38:18] radar [27/30] Curefoods raises Rs 125 Cr in debt from BlackSoil Capital
+[18:38:18] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:38:34]    -> Curefoods: already have it
+[18:38:34] radar [28/30] Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus
+[18:38:50]    -> Navi: already have it
+[18:38:50] radar [29/30] Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing sma
+[18:38:52]    -> not a single-company raise, skip
+[18:38:52] radar [30/30] slice raises $100M led by Goodwater Capital and Neo Group
+[18:38:55]    -> slice: already have it
+[18:38:56] radar: 5 relevant companies added
+[18:39:01] radar crashed: database is locked
+[18:39:10] domain ok: Twilight -> twilight.tech (india: no)
+[18:39:15] contacts crashed: database is locked
+[18:39:21] rewrite Trackk: ['team result 8,000 claimed as personal']
+[18:39:21] LLM 429 on openai/gpt-oss-120b, waiting 19s
+[18:39:45] rewrite Trackk: ['130']
+[18:39:45] LLM 429 on openai/gpt-oss-120b, waiting 19s
+[18:40:04] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[18:40:37] rewrite Trackk: ['130']
+[18:40:49] outreach crashed: database is locked
