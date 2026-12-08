@@ -1,76 +1,98 @@
-[16:54:12] radar: 26 new funding-looking articles
-[16:54:12] radar: processing 30 of 80 now, rest in the next runs
-[16:54:12] radar [1/30] UK defence AI startup Arondite raises $30M Series A led by HV - The Next Web
-[16:54:13]    -> Arondite | Series A $30M | relevance 7/10 | new
-[16:54:13] radar [2/30] AI Browser Startup Aside Raises $6M Seed Round Led by Y Combinator - Wowtale
-[16:54:15]    -> Aside | Seed $6M | relevance 8/10 | new
-[16:54:15] radar [3/30] Trackk Raises $8 Mn In Series A Funding Led By Z47 - BW Disrupt
-[16:54:16]    -> Trackk: already have it
-[16:54:16] radar [4/30] Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors - Dealroom
-[16:54:17]    -> Sky Spy | seed $6.7M | relevance 7/10 | skipped
-[16:54:17] radar [5/30] American-Estonian Sky Spy Raises €5.8M Seed to Scale Signals Intelligence Systems Tested i
-[16:54:18]    -> Sky Spy: already have it
-[16:54:18] radar [6/30] This Finnish female founder, who left the lab for a startup, raises €10M to repair knee ca
-[16:54:20]    -> not a single-company raise, skip
-[16:54:20] radar [7/30] LoftyInc Capital Secures $60M To Help African Startups Bridge The Seed-to-Series A Gap - T
-[16:54:21]    -> LoftyInc Capital | Fundraising $60M | relevance 2/10 | skipped
-[16:54:21] radar [8/30] Coram AI secures USD 66 million in total funding for security software - TechGig
-[16:54:24]    -> Coram AI: already have it
-[16:54:24] radar [9/30] Trackk raises $8 million in series A round led by Z47 - ET Entrepreneur
-[16:54:25]    -> Trackk: already have it
-[16:54:25] radar [10/30] India’s AI funding moves from models to markets - The Financial Express
-[16:54:26]    -> not a single-company raise, skip
-[16:54:26] radar [11/30] Cancer diagnostics startup PathnSitu raises Rs 105 Cr from HealthQuad - Entrackr
-[16:54:27]    -> PathnSitu | unknown Rs 105 Cr | relevance 4/10 | skipped
-[16:54:27] radar [12/30] India’s AI funding moves from models to markets - www.financialexpress.com
-[16:54:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:54:44]    -> not a single-company raise, skip
-[16:54:44] radar [13/30] Two friends started renting tractors to farmers. Now the startup has raised Rs 320 cr - In
-[16:54:45]    -> not a single-company raise, skip
-[16:54:45] radar [14/30] IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier
-[16:54:47]    -> Soket AI: already have it
-[16:54:47] radar [15/30] Vietnam startup AI Hay raises over $26M in total funding - VnExpress International
-[16:54:48]    -> AI Hay | None None | relevance 0/10 | skipped
-[16:54:48] radar [16/30] Coram AI Raises $66 Million in Funding - Wisevoter
-[16:54:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:55:04]    -> Coram AI: already have it
-[16:55:04] radar [17/30] Sauce VC Closes Fourth Seed Fund At ₹660 Cr
-[16:55:08]    -> not a single-company raise, skip
-[16:55:08] radar [18/30] YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund
-[16:55:10] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:55:30]    -> not a single-company raise, skip
-[16:55:30] radar [19/30] Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network
-[16:55:34]    -> Moving Tech Innovations | Funding round ₹27 Cr | relevance 8/10 | new
-[16:55:34] radar [20/30] Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally
-[16:55:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:55:54]    -> PathnSitu Biotechnologies | Institutional round ₹105 Cr (about $11.3 Mn) | relevance 7/10 | new
-[16:55:54] radar [21/30] HCLTech Plans $500 Mn Fund For AI, Deeptech Startups: Report
-[16:55:57]    -> not a single-company raise, skip
-[16:55:57] radar [22/30] India's AI story will be built by founders, backed by a ‘village of partners’
-[16:55:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:56:15]    -> not a single-company raise, skip
-[16:56:15] radar [23/30] YourNest Venture Capital launches fund IV with corpus of Rs 1,500 Cr
-[16:56:18]    -> not a single-company raise, skip
-[16:56:18] radar [24/30] Healthcare focused VC firm HealthKois raises $80M as first close for Fund III
-[16:56:18] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:56:35]    -> HealthKois | Fund III first close $80 million | relevance 2/10 | skipped
-[16:56:35] radar [25/30] Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation
-[16:56:37]    -> Moving Tech Innovations: already have it
-[16:56:37] radar [26/30] PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III
-[16:56:38] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:56:55]    -> PathnSitu Biotechnologies: already have it
-[16:56:55] radar [27/30] Gen Z investing platform Trackk raises $8M in Series A led by Z47
-[16:56:57]    -> Trackk: already have it
-[16:56:57] radar [28/30] Cognition raises $3 billion at $78 billion valuation for AI coding agents - Daily Voice Of
-[16:56:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:57:13]    -> Cognition: already have it
-[16:57:13] radar [29/30] Isomorph Raises $3.5 Million to Govern Employee-Built AI Applications - CXO Digitalpulse
-[16:57:16]    -> Isomorph: already have it
-[16:57:16] radar [30/30] Seven IPOs to hit primary market next week to raise Rs 6,000 Cr
-[16:57:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:57:33]    -> not a single-company raise, skip
-[16:57:34] radar: 4 relevant companies added
-[16:57:39] radar crashed: database is locked
-[16:57:42] domain ok: Etched -> etched.com (india: no)
-[16:57:47] contacts crashed: database is locked
-[16:57:52] outreach crashed: database is locked
+[07:20:48] radar: 30 new funding-looking articles
+[07:20:48] radar: processing 30 of 86 now, rest in the next runs
+[07:20:48] radar [1/30] Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital - Entrackr
+[07:20:49]    -> Hesper AI | pre-seed $1.5 Mn | relevance 8/10 | new
+[07:20:49] radar [2/30] The Sweet Change raises Rs 7.5 crore in Pre-Series A funding round - Indian Startup Times
+[07:20:50]    -> The Sweet Change | Pre-Series A Rs 7.5 crore | relevance 2/10 | skipped
+[07:20:50] radar [3/30] Algerian startup Talenteo raises more than $1 million in seed round - jawlah.co
+[07:20:52]    -> Talenteo: already have it
+[07:20:52] radar [4/30] Four months after founding, Israeli cyber startup Kora raises $20 million Seed with b - CT
+[07:20:53]    -> Kora | Seed $20 million | relevance 7/10 | new
+[07:20:53] radar [5/30] Hesper AI raises $1.5 million in pre-seed funding round led by Afore Capital - Indian Star
+[07:20:54]    -> Hesper AI: already have it
+[07:20:54] radar [6/30] Exclusive: Signal Intelligence Startup Sky Spy Raises $6.7M - Tectonic Defense
+[07:20:55]    -> Sky Spy: already have it
+[07:20:55] radar [7/30] UAE’s Retailhub raises $1.2 million in seed funding - Wamda
+[07:20:56]    -> Retailhub | seed $1.2 million | relevance 3/10 | skipped
+[07:20:56] radar [8/30] Exclusive: Color launches voice AI assistant with $12.5M seed - Axios
+[07:20:58]    -> Color | seed $12.5M | relevance 8/10 | new
+[07:20:58] radar [9/30] Arondite Raises $30M in Series A Funding to Expand AI Defense Platform Across Europe - AI 
+[07:20:58]    -> Arondite: already have it
+[07:20:58] radar [10/30] Nigerian Cybersecurity Startup Aeon Raises Pre-Seed Funding to US$2mn - The Kenyan Wallstr
+[07:20:59]    -> Aeon: already have it
+[07:20:59] radar [11/30] Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in see
+[07:21:00]    -> Discovery Loop: already have it
+[07:21:00] radar [12/30] Sunrise Robotics raises €36.62 million to tackle Europe’s industrial labour shortage with 
+[07:21:01]    -> Sunrise Robotics: already have it
+[07:21:01] radar [13/30] Lenskart backs AI customer engagement startup Comify in maiden funding round - Indian Star
+[07:21:03]    -> Comify | seed None | relevance 8/10 | new
+[07:21:03] radar [14/30] Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new
+[07:21:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:21:19]    -> Nuvacore: already have it
+[07:21:19] radar [15/30] Trackk raises $8 million in series A round led by Z47 - ET Entrepreneur
+[07:21:21]    -> Trackk: already have it
+[07:21:21] radar [16/30] FarMart Raises $35 Mn In Series C Round Led By IFDK, Orios Capital And BIO - BW Disrupt
+[07:21:22]    -> FarMart: already have it
+[07:21:22] radar [17/30] Trackk Raises $8 Million in Series A Funding Led by Z47 - CIOL
+[07:21:23]    -> Trackk: already have it
+[07:21:23] radar [18/30] Two friends started renting tractors to farmers. Now the startup has raised Rs 320 cr - In
+[07:21:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:21:40]    -> junk name 'unknown', skip
+[07:21:40] radar [19/30] 13 Years After Its Founding, Cancer Diagnostics Firm PathnSitu Raises Rs 105 Crore in Firs
+[07:21:41]    -> PathnSitu: already have it
+[07:21:41] radar [20/30] FarMart bags $35 million to scale AI capabilities, strengthen farmer network - The Economi
+[07:21:42]    -> FarMart: already have it
+[07:21:42] radar [21/30] Former Delhivery CFO Ajith Pai joins Modern Kitchens as CEO; firm raises $5 million - The 
+[07:21:43]    -> Modern Kitchens | Series A $5 million | relevance 6/10 | new
+[07:21:43] radar [22/30] Astrobase Raises $75 Million to Develop Reusable Rocket Technology in India - NewsAffinity
+[07:21:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:22:00]    -> Astrobase: already have it
+[07:22:00] radar [23/30] ARKLE Energy Nets ₹20 Cr To Expand Battery Production
+[07:22:03]    -> ARKLE Energy | seed ₹20 Cr ($2.2 Mn) | relevance 6/10 | new
+[07:22:03] radar [24/30] Mela Ventures Announces First Close Of Fund II At ₹440 Cr
+[07:22:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:22:21]    -> not a single-company raise, skip
+[07:22:21] radar [25/30] Cortex To Invest ₹60,000 Cr To Build AI Data Centres In Maharashtra
+[07:22:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:22:41]    -> Cortex Datacenters | investment ₹60,000 Cr | relevance 9/10 | new
+[07:22:41] radar [26/30] Licious’ FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr
+[07:22:44]    -> not a single-company raise, skip
+[07:22:44] radar [27/30] HealthKois Marks First Close Of $250 Mn Healthcare Fund At $80 Mn
+[07:22:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:23:02]    -> HealthKois: already have it
+[07:23:02] radar [28/30] AU Small Finance Bank secures $100M financing from AIIB for climate investments
+[07:23:04]    -> AU Small Finance Bank | Financing $100M | relevance 3/10 | skipped
+[07:23:04] radar [29/30] Mela Ventures raises Rs 440 Cr as first close of Fund II
+[07:23:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:23:21]    -> Mela Ventures | Fund II first close Rs 440 crore | relevance 2/10 | skipped
+[07:23:21] radar [30/30] Shravin Bharti Mittal-founded Unbound raises $200M in Fund III
+[07:23:24]    -> Unbound | Fund III $200M | relevance 2/10 | skipped
+[07:23:25] radar: 7 relevant companies added
+[07:23:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:23:43] domain ok: Etched -> etched.com (india: no)
+[07:23:43] contacts: Etched skipped, no India presence
+[07:23:46] domain ok: Isomorph AI -> isomorph.ai (india: no)
+[07:23:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:24:06] contacts: Isomorph AI (isomorph.ai) -> []
+[07:24:07] domain rejected: Trackk -> trackk.com (site unreachable)
+[07:24:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:24:24] domain rejected: Trackk -> trackk.ai (The website trackk.ai describes a snowboard motion‑sensor product and a coaching app, which is unrelated to the AI‑powered investing platform mentioned in the news. There is no indication of fintech services, Indian location, INR pricing, or a .in domain, suggesting it is a different company.)
+[07:24:26] domain ok: Trackk -> trackk.in (india: yes)
+[07:24:40] contacts: Trackk (trackk.in) -> ['vedant@trackk.in', 'siddharth@trackk.in']
+[07:24:41] contacts: no domain for Cortex Datacenters
+[07:24:46] domain ok: Ripik.ai -> ripik.ai (india: no)
+[07:24:46] contacts: Ripik.ai skipped, no India presence
+[07:24:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:25:03] domain ok: Hardshell -> hardshell.ai (india: no)
+[07:25:03] contacts: Hardshell skipped, no India presence
+[07:25:07] domain ok: NeuralGarage -> neuralgarage.com (india: yes)
+[07:25:21] contacts: NeuralGarage (neuralgarage.com) -> []
+[07:25:24] domain ok: Rival Security -> rivalsecurity.io (india: no)
+[07:25:24] contacts: Rival Security skipped, no India presence
+[07:25:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:25:41] domain ok: Wield -> wield.com (india: no)
+[07:25:41] contacts: Wield skipped, no India presence
+[07:25:44] domain ok: SoketAI -> soket.ai (india: yes)
+[07:25:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:26:04] contacts: SoketAI (soket.ai) -> []
+[07:26:04] outreach: outside send window
