@@ -1,80 +1,81 @@
-[05:32:07] radar: 0 new funding-looking articles
-[05:32:07] radar: processing 30 of 61 now, rest in the next runs
-[05:32:07] radar [1/30] slice raises $100M led by Goodwater Capital and Neo Group
-[05:32:09]    -> slice: already have it
-[05:32:09] radar [2/30] Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing sma
-[05:32:11]    -> not a single-company raise, skip
-[05:32:11] radar [3/30] Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus
-[05:32:13]    -> Navi: already have it
-[05:32:13] radar [4/30] Curefoods raises Rs 125 Cr in debt from BlackSoil Capital
-[05:32:15]    -> Curefoods: already have it
-[05:32:15] radar [5/30] Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually
-[05:32:17]    -> not a single-company raise, skip
-[05:32:17] radar [6/30] PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III
-[05:32:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:32:34]    -> PathnSitu Biotechnologies: already have it
-[05:32:34] radar [7/30] Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation
-[05:32:36]    -> Moving Tech Innovations: already have it
-[05:32:36] radar [8/30] Gen Z investing platform Trackk raises $8M in Series A led by Z47
-[05:32:37] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:32:54]    -> Trackk: already have it
-[05:32:54] radar [9/30] Cognition raises $3 billion at $78 billion valuation for AI coding agents - Daily Voice Of
-[05:32:55]    -> Cognition: already have it
-[05:32:55] radar [10/30] Isomorph Raises $3.5 Million to Govern Employee-Built AI Applications - CXO Digitalpulse
-[05:32:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:33:12]    -> Isomorph: already have it
-[05:33:12] radar [11/30] Seven IPOs to hit primary market next week to raise Rs 6,000 Cr
-[05:33:13]    -> not a single-company raise, skip
-[05:33:13] radar [12/30] InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion
-[05:33:15] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:33:32]    -> not a single-company raise, skip
-[05:33:32] radar [13/30] NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios
-[05:33:35]    -> NeuralGarage: already have it
-[05:33:35] radar [14/30] Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities
-[05:33:36] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:33:53]    -> Ambak: already have it
-[05:33:53] radar [15/30] Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model
-[05:33:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:34:11]    -> Soket AI: already have it
-[05:34:11] radar [16/30] Korvio Coin Crypto Fraud: ED Attaches Assets Worth ₹63.79 Cr
-[05:34:15]    -> not a single-company raise, skip
-[05:34:15] radar [17/30] Mobile Retailers’ Body Raises Alarm Over Smartphone Price Hikes, Used Chips
-[05:34:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:34:32]    -> not a single-company raise, skip
-[05:34:32] radar [18/30] Fame, Fortune & Fresh Bets: The Stars Who Backed Indian Startups In 2026
-[05:34:36]    -> not a single-company raise, skip
-[05:34:36] radar [19/30] Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables
-[05:34:37] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:34:54]    -> Ixana: already have it
-[05:34:54] radar [20/30] BlackRock Buys Shadowfax Shares Worth ₹123.4 Cr Via Bulk Deal
-[05:34:56] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:35:13]    -> not a single-company raise, skip
-[05:35:13] radar [21/30] Fabhotels Parent Travelstack Turns Profitable In FY26; Reports ₹43 Cr Profit
-[05:35:15]    -> not a single-company raise, skip
-[05:35:15] radar [22/30] NeuralGarage Raises $3 Million in Series A Funding - Passionate In Marketing
-[05:35:17]    -> NeuralGarage: already have it
-[05:35:17] radar [23/30] Astrobase's $75 Million Raise, Rocket's Shutdown and Startup News - TICE News
-[05:35:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:35:33]    -> not a single-company raise, skip
-[05:35:33] radar [24/30] Ambak Raises $15 Million From Z47 and Quona Capital to Expand Beyond Home Loans - https://
-[05:35:34]    -> Ambak: already have it
-[05:35:34] radar [25/30] NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production - Analyt
-[05:35:36]    -> NeuralGarage: already have it
-[05:35:36] radar [26/30] US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 
-[05:35:38]    -> not a single-company raise, skip
-[05:35:38] radar [27/30] BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals
-[05:35:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:35:57]    -> not a single-company raise, skip
-[05:35:57] radar [28/30] SIDBI Anchors Capria Ventures’ ₹800 Cr Fund
-[05:35:58] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:36:16]    -> not a single-company raise, skip
-[05:36:16] radar [29/30] US takes aim at India’s mobile sops; Astrobase raises funds - The Economic Times
-[05:36:17]    -> Astrobase: already have it
-[05:36:17] radar [30/30] Indian startup Astrobase raises $75 million to develop reusable rockets - NEWS.am TECH
-[05:36:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[05:36:33]    -> Astrobase: already have it
-[05:36:33] radar: 0 relevant companies added
-[05:36:38] radar crashed: database is locked
-[05:36:51] domain ok: Twilight -> twilight.tech (india: no)
-[05:36:56] contacts crashed: database is locked
-[05:36:57] outreach: outside send window
+[16:35:23] radar: 31 new funding-looking articles
+[16:35:23] radar: processing 30 of 92 now, rest in the next runs
+[16:35:23] radar [1/30] Serbian-Founded AI Startup Hoid Raises €6.7M Seed Led by Inovo.vc - The Recursive
+[16:35:24]    -> Hoid | Seed €6.7M | relevance 7/10 | skipped
+[16:35:24] radar [2/30] Battery Startup ARKLE Energy Raises ₹200 Million in Seed Funding - Mercomindia.com
+[16:35:25]    -> ARKLE Energy: already have it
+[16:35:25] radar [3/30] EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions - Inc42
+[16:35:27]    -> EarthEn | Seed $4.2 Mn | relevance 4/10 | skipped
+[16:35:27] radar [4/30] ARKLE Energy raises Rs 20 Cr in seed round led by Gruhas - Entrackr
+[16:35:28]    -> ARKLE Energy: already have it
+[16:35:28] radar [5/30] EarthEn Energy raises $4.2 Mn in seed round led by Transition VC - Entrackr
+[16:35:29]    -> EarthEn Energy | seed $4.2 Mn | relevance 3/10 | skipped
+[16:35:29] radar [6/30] Cybersecurity startup Formal raises $35 million Series A for AI security proxy - TechGig
+[16:35:31]    -> Formal | Series A $35 million | relevance 8/10 | new
+[16:35:31] radar [7/30] EarthEn Energy Raises USD 4.2 Mn Seed Funding Led By Transition VC - BWDisrupt
+[16:35:33]    -> EarthEn Energy: already have it
+[16:35:33] radar [8/30] Optics startup PlanX raises pre-Series A to push into 3D glass-substrate inspection - Deal
+[16:35:34]    -> PlanX | pre-Series A None | relevance 3/10 | skipped
+[16:35:34] radar [9/30] Suryakumar Yadav buys stake in The Sweet Change as startup raises ₹7.5 crore: ‘I felt an i
+[16:35:36]    -> The Sweet Change: already have it
+[16:35:36] radar [10/30] Apptor raises $7 million to build AI agents that decide how brands interact with every cus
+[16:35:37]    -> Apptor | None $7 million | relevance 8/10 | new
+[16:35:37] radar [11/30] IIT Bombay Startup Raises Seed Funding to Predict Semiconductor Chip Failures Using Physic
+[16:35:39]    -> not a single-company raise, skip
+[16:35:39] radar [12/30] Egyptian startup Tuner raises $1.5 million in pre-Seed round - jawlah.co
+[16:35:40]    -> Tuner | pre-Seed $1.5 million | relevance 5/10 | skipped
+[16:35:40] radar [13/30] EarthEn Energy raises ₹35 crore to turn industrial waste heat into usable energy - CNBC TV
+[16:35:41]    -> EarthEn Energy: already have it
+[16:35:41] radar [14/30] Ceres Raises $65 Million Series A For An AI Chip That Computes With Light - Forbes Middle 
+[16:35:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:35:57]    -> Ceres | Series A $65 Million | relevance 8/10 | new
+[16:35:57] radar [15/30] Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M - TechCrunch
+[16:35:59]    -> Bites | unknown $6M | relevance 6/10 | new
+[16:35:59] radar [16/30] Israeli cybersecurity startups raise $5.1 billion in 2026 as AI reshapes industry - Ynetne
+[16:36:00]    -> not a single-company raise, skip
+[16:36:00] radar [17/30] Basil Raises Rs 60 Crore in Series A Funding Led by Vertex Ventures - https://ascendants.i
+[16:36:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:36:16]    -> Basil | Series A Rs 60 Crore | relevance 2/10 | skipped
+[16:36:16] radar [18/30] Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation - Inc42
+[16:36:17]    -> Magic: already have it
+[16:36:17] radar [19/30] Basil raises ₹60 crore series A led by Vertex Ventures SEA & India - ET Entrepreneur
+[16:36:19]    -> Basil: already have it
+[16:36:19] radar [20/30] Aikido Raises $370M to Secure the AI Era - varindia
+[16:36:20]    -> Aikido |  $370M | relevance 7/10 | new
+[16:36:20] radar [21/30] Trackk raises $8 million from Z47, Lightspeed, Info Edge Ventures and others - The Economi
+[16:36:20] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:36:36]    -> Trackk: already have it
+[16:36:36] radar [22/30] Slice Bank Raises $100 Million In Funding Round Led By Goodwater Capital, Neo Group - Sahy
+[16:36:37]    -> Slice Bank | Funding Round $100 Million | relevance 7/10 | new
+[16:36:37] radar [23/30] Curefoods Raises Rs 125 Crore from BlackSoil to Expand Krispy Kreme Stores - https://ascen
+[16:36:38]    -> Curefoods: already have it
+[16:36:38] radar [24/30] Ecozen Raises Over $10 Million Debt to Build 4 GW Solar Manufacturing Facility - https://a
+[16:36:38] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:36:54]    -> Ecozen | debt $10 million | relevance 8/10 | new
+[16:36:54] radar [25/30] Isomorph raises $3.5 million to give employee-built AI apps some house rules - Digg
+[16:36:55]    -> Isomorph: already have it
+[16:36:55] radar [26/30] PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr
+[16:36:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:37:13]    -> not a single-company raise, skip
+[16:37:13] radar [27/30] EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions
+[16:37:17]    -> EarthEn Energy: already have it
+[16:37:17] radar [28/30] PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27
+[16:37:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:37:35]    -> not a single-company raise, skip
+[16:37:35] radar [29/30] The Mega Funding Feast, 2026’s New Fund Launches & More
+[16:37:40]    -> Navi: already have it
+[16:37:40] radar [30/30] D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories
+[16:37:42] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:37:59]    -> Basil: already have it
+[16:38:00] radar: 7 relevant companies added
+[16:38:05] radar crashed: database is locked
+[16:38:10] domain ok: Twilight -> twilight.tech (india: no)
+[16:38:15] contacts crashed: database is locked
+[16:38:23] rewrite Trackk: ['130']
+[16:38:23] LLM 429 on openai/gpt-oss-120b, waiting 18s
+[16:38:41] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[16:39:16] rewrite Trackk: ['130']
+[16:39:20] rewrite Trackk: ['130']
+[16:39:20] LLM 429 on openai/gpt-oss-120b, waiting 24s
+[16:39:48] rewrite Trackk: ['130', 'team result 2-3 claimed as personal']
+[16:39:53] outreach crashed: database is locked
