@@ -1,89 +1,76 @@
-[23:28:58] radar: 9 new funding-looking articles
-[23:28:58] radar: processing 30 of 97 now, rest in the next runs
-[23:28:58] radar [1/30] AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoi
-[23:28:59]    -> Tacit Labs | Series A $48 Million | relevance 7/10 | new
-[23:28:59] radar [2/30] Chennai-Based Jewellery Startup Cleora Raises ₹2 Crore in Pre-Seed Funding - D2c Insider P
-[23:29:00]    -> Cleora: already have it
-[23:29:00] radar [3/30] AtomCrest raises ₹10 Cr pre-seed funding led by Speciale Invest, IIMA Ventures - ET Entrep
-[23:29:01]    -> AtomCrest: already have it
-[23:29:01] radar [4/30] Oolka Raises $45 Million in Series B Funding to Accelerate AI-Driven Personal Finance Solu
-[23:29:03]    -> Oolka: already have it
-[23:29:03] radar [5/30] Fintech startup TBX raises $30M in Series C round led by Unbound - YourStory.com
-[23:29:04]    -> TBX: already have it
-[23:29:04] radar [6/30] Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva - Indian
-[23:29:05]    -> Oolka: already have it
-[23:29:05] radar [7/30] Weekly Startup Funding News - TechStory
-[23:29:06]    -> not a single-company raise, skip
-[23:29:06] radar [8/30] InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues
-[23:29:08]    -> not a single-company raise, skip
-[23:29:08] radar [9/30] From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026
-[23:29:11]    -> not a single-company raise, skip
-[23:29:11] radar [10/30] Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit
-[23:29:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:29:29]    -> not a single-company raise, skip
-[23:29:29] radar [11/30] AtomCrest Raises Rs. 10 Cr for AI Energy Storage Inspection - https://www.mvapulse.com/
-[23:29:30]    -> AtomCrest: already have it
-[23:29:30] radar [12/30] Sell parents' land, never take money from Indian investors: Startup CEO on rejecting ₹3-cr
-[23:29:32]    -> not a single-company raise, skip
-[23:29:32] radar [13/30] Anadrone’s Rs 275-Cr Nellore project adds to India’s ammunition manufacturing push
-[23:29:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:29:49]    -> not a single-company raise, skip
-[23:29:49] radar [14/30] Northeast-led Red Vanda Partners’ Senhri Investment Fund’s Rs 100 Cr maiden scheme hits fi
-[23:29:51]    -> not a single-company raise, skip
-[23:29:51] radar [15/30] Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services
-[23:29:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:30:10]    -> Oolka: already have it
-[23:30:10] radar [16/30] Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint
-[23:30:14]    -> Frido: already have it
-[23:30:14] radar [17/30] Temasek Anchors HDFC AMC’s ₹2,500 Cr New-Age Sector Focused Fund
-[23:30:15] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:30:32]    -> not a single-company raise, skip
-[23:30:32] radar [18/30] Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation
-[23:30:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:30:51]    -> Ninjacart: already have it
-[23:30:51] radar [19/30] Peak XV Partners Sells Groww Shares Worth ₹2,313 Cr
-[23:30:54]    -> not a single-company raise, skip
-[23:30:54] radar [20/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
-[23:30:56] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:31:12]    -> not a single-company raise, skip
-[23:31:12] radar [21/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
-[23:31:16]    -> not a single-company raise, skip
-[23:31:16] radar [22/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
-[23:31:16] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:31:32]    -> Oolka: already have it
-[23:31:32] radar [23/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
-[23:31:34]    -> AtomCrest: already have it
-[23:31:34] radar [24/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
-[23:31:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:31:50]    -> not a single-company raise, skip
-[23:31:50] radar [25/30] GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners
-[23:31:53]    -> Curium: already have it
-[23:31:53] radar [26/30] Oolka raises $45M in Series B led by Bessemer Venture Partners
-[23:31:54] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:32:10]    -> Oolka: already have it
-[23:32:10] radar [27/30] India Inc's next challenge is finding investment opportunities, not funding: S&P
-[23:32:11]    -> not a single-company raise, skip
-[23:32:11] radar [28/30] Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms
-[23:32:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:32:30]    -> Curium: already have it
-[23:32:30] radar [29/30] Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr
-[23:32:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[23:32:48]    -> not a single-company raise, skip
-[23:32:48] radar [30/30] Basil raises Rs 60 Cr in Series A round led by Vertex Ventures
-[23:32:51]    -> Basil: already have it
-[23:32:52] radar: 1 relevant companies added
-[23:32:57] radar crashed: database is locked
-[23:33:03] domain ok: Twilight -> twilight.tech (india: no)
-[23:33:08] contacts crashed: database is locked
-[23:33:08] outreach: outside send window
-📊 **startup-hunter** 
-companies: {'contacted': 3, 'enriched': 3, 'new': 92, 'no_contacts': 27, 'skipped': 135}
-contacts: {'dry': 3, 'failed': 2, 'queued': 3}
-Traceback (most recent call last):
-  File "/home/runner/work/startup/startup/run.py", line 115, in <module>
-    {
-  File "/home/runner/work/startup/startup/run.py", line 105, in hourly
-    kv_set("summary_day", today)
-  File "/home/runner/work/startup/startup/hunter/core.py", line 82, in kv_set
-    con.execute("INSERT INTO kv(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", (k, str(v)))
-sqlite3.OperationalError: database is locked
+[13:00:25] radar: 9 new funding-looking articles
+[13:00:25] radar: processing 30 of 105 now, rest in the next runs
+[13:00:25] radar [1/30] Cybersecurity startup Formal raises $35 million Series A for AI security proxy - TechGig
+[13:00:27]    -> Formal: already have it
+[13:00:27] radar [2/30] Antwerp-based Beebop raises €18.4 million to ease power grid constraints and meet AI-drive
+[13:00:28]    -> Beebop | unknown €18.4 million | relevance 7/10 | new
+[13:00:28] radar [3/30] Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Sales
+[13:00:30]    -> Hercules: already have it
+[13:00:30] radar [4/30] Mumbai brothers-founded AgentPhone raises $4.5 million to give AI agents their own phone n
+[13:00:31]    -> AgentPhone: already have it
+[13:00:31] radar [5/30] Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launc
+[13:00:33]    -> ZFunds: already have it
+[13:00:33] radar [6/30] Fintech startup Oolka raises $45 million in funding - Inshorts
+[13:00:34]    -> Oolka: already have it
+[13:00:34] radar [7/30] Oolka Raises $45 Million Series B to Expand AI-Powered Credit and Personal Finance Platfor
+[13:00:37]    -> Oolka: already have it
+[13:00:37] radar [8/30] CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform
+[13:00:40]    -> not a single-company raise, skip
+[13:00:40] radar [9/30] How Basil grew to Rs 80 Cr revenue building a kids’ brand
+[13:00:43]    -> Basil: already have it
+[13:00:43] radar [10/30] From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026
+[13:00:45]    -> not a single-company raise, skip
+[13:00:45] radar [11/30] InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues
+[13:00:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:01:03]    -> not a single-company raise, skip
+[13:01:03] radar [12/30] Weekly Startup Funding News - TechStory
+[13:01:04]    -> not a single-company raise, skip
+[13:01:04] radar [13/30] Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva - Indian
+[13:01:05]    -> Oolka: already have it
+[13:01:05] radar [14/30] Fintech startup TBX raises $30M in Series C round led by Unbound - YourStory.com
+[13:01:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:01:21]    -> TBX: already have it
+[13:01:21] radar [15/30] Oolka Raises $45 Million in Series B Funding to Accelerate AI-Driven Personal Finance Solu
+[13:01:22]    -> Oolka: already have it
+[13:01:22] radar [16/30] AtomCrest raises ₹10 Cr pre-seed funding led by Speciale Invest, IIMA Ventures - ET Entrep
+[13:01:25]    -> AtomCrest: already have it
+[13:01:25] radar [17/30] Chennai-Based Jewellery Startup Cleora Raises ₹2 Crore in Pre-Seed Funding - D2c Insider P
+[13:01:26]    -> Cleora: already have it
+[13:01:26] radar [18/30] Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit
+[13:01:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:01:43]    -> not a single-company raise, skip
+[13:01:43] radar [19/30] AtomCrest Raises Rs. 10 Cr for AI Energy Storage Inspection - https://www.mvapulse.com/
+[13:01:45]    -> AtomCrest: already have it
+[13:01:45] radar [20/30] Sell parents' land, never take money from Indian investors: Startup CEO on rejecting ₹3-cr
+[13:01:46]    -> not a single-company raise, skip
+[13:01:46] radar [21/30] Anadrone’s Rs 275-Cr Nellore project adds to India’s ammunition manufacturing push
+[13:01:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:02:04]    -> not a single-company raise, skip
+[13:02:04] radar [22/30] Northeast-led Red Vanda Partners’ Senhri Investment Fund’s Rs 100 Cr maiden scheme hits fi
+[13:02:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:02:21]    -> not a single-company raise, skip
+[13:02:21] radar [23/30] Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services
+[13:02:24]    -> Oolka: already have it
+[13:02:24] radar [24/30] Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint
+[13:02:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:02:42]    -> Frido: already have it
+[13:02:42] radar [25/30] Temasek Anchors HDFC AMC’s ₹2,500 Cr New-Age Sector Focused Fund
+[13:02:46]    -> not a single-company raise, skip
+[13:02:46] radar [26/30] Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation
+[13:02:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:03:04]    -> Ninjacart: already have it
+[13:03:04] radar [27/30] Peak XV Partners Sells Groww Shares Worth ₹2,313 Cr
+[13:03:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:03:22]    -> not a single-company raise, skip
+[13:03:22] radar [28/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
+[13:03:25]    -> not a single-company raise, skip
+[13:03:25] radar [29/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
+[13:03:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[13:03:44]    -> not a single-company raise, skip
+[13:03:44] radar [30/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
+[13:03:45]    -> Oolka: already have it
+[13:03:46] radar: 1 relevant companies added
+[13:03:51] radar crashed: database is locked
+[13:03:55] domain ok: Twilight -> twilight.tech (india: no)
+[13:04:00] contacts crashed: database is locked
+[13:04:01] outreach: outside send window
