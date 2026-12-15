@@ -1,77 +1,118 @@
-[19:22:43] radar: 25 new funding-looking articles
-[19:22:43] radar: processing 30 of 120 now, rest in the next runs
-[19:22:43] radar [1/30] FreeFly Raises $2.2 Mn In Pre-Seed Funding Led By OTP Ventures, Centre Court Capital - BWD
-[19:22:45]    -> FreeFly | Pre-Seed $2.2 Mn | relevance 4/10 | skipped
-[19:22:45] radar [2/30] AtomCrest raises Rs. 10 crore in pre-seed funding led by Speciale Invest & IIMA Ventures -
-[19:22:46]    -> AtomCrest: already have it
-[19:22:46] radar [3/30] Munich’s Breathment raises €1.2 million in Seed funding for AI-powered lung rehabilitation
-[19:22:47]    -> Breathment | Seed €1.2 million | relevance 7/10 | skipped
-[19:22:47] radar [4/30] Ceres Raises $65 Million Series A For An AI Chip That Computes With Light - Forbes Middle 
-[19:22:48]    -> Ceres: already have it
-[19:22:48] radar [5/30] Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners - Entrac
-[19:22:49]    -> Curium: already have it
-[19:22:49] radar [6/30] Concept raises $18M to teach AI agents how to be good coworkers - TechCrunch
-[19:22:50]    -> Concept |  $18M | relevance 8/10 | new
-[19:22:50] radar [7/30] Why has Samay Raina invested in Trackk? Gen Z-focused investing platform raises $8 million
-[19:22:52]    -> Trackk: already have it
-[19:22:52] radar [8/30] Assuric raises £2M seed funding to help healthcare technology companies navigate safety an
-[19:22:54]    -> Assuric | seed £2M | relevance 6/10 | new
-[19:22:54] radar [9/30] NATO's First Bet in Bulgaria RXTX Raises €3.2M Pre-Seed From NATO Innovation Fund and Nova
-[19:22:55]    -> RXTX | Pre-Seed €3.2M | relevance 7/10 | skipped
-[19:22:55] radar [10/30] Constl Raises $60 Mn Equity Funding From 360 ONE Asset - BWDisrupt
-[19:22:56]    -> Constl | Equity Funding $60 Mn | relevance 0/10 | skipped
-[19:22:56] radar [11/30] Animoca subsidiary Minds raises $5 million for AI agent platform - Tech Observer Magazine
-[19:22:56] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:23:12]    -> Minds: already have it
-[19:23:12] radar [12/30] Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Un
-[19:23:14]    -> Raphe mPhibr | Series unknown Rs 200 Cr | relevance 7/10 | new
-[19:23:14] radar [13/30] FreeFly raises $2.2 mn pre-seed funding led by OTP Ventures, Centre Court Capital - ET Ent
-[19:23:14] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:23:30]    -> FreeFly: already have it
-[19:23:30] radar [14/30] Constl Raises $60 Million Led by 360 ONE Asset to Expand India’s AI-Ready Network Infrastr
-[19:23:31]    -> Constl: already have it
-[19:23:31] radar [15/30] Telecom infra builder for AI agents AgentPhone raises $4.5-M - Venture Intelligence News
-[19:23:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:23:48]    -> AgentPhone: already have it
-[19:23:48] radar [16/30] Travel tech startup Mehman.ai raises $100-K - Venture Intelligence News
-[19:23:49]    -> Mehman.ai | seed $100K | relevance 6/10 | new
-[19:23:49] radar [17/30] Curium raises $9 million to help brands appear in AI recommendations - Superpower Daily
-[19:23:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:24:06]    -> Curium: already have it
-[19:24:06] radar [18/30] Fibre Startup Constl Raises $60 Million Led By 360 ONE Asset - Bharat Fast
-[19:24:07]    -> Constl: already have it
-[19:24:07] radar [19/30] GroKalp H2CNT Raises $680,000 Seed Funding to Scale Carbon Nanotube Manufacturing for Batt
-[19:24:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:24:23]    -> GroKalp H2CNT: already have it
-[19:24:23] radar [20/30] Deeptech startup Sciverse bags two patents in microscopy, blood diagnostics
-[19:24:25]    -> not a single-company raise, skip
-[19:24:25] radar [21/30] Nabhdrishti Aerospace bags Rs 77 Cr to scale indigenous jet engine manufacturing
-[19:24:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:24:41]    -> Nabhdrishti Aerospace | pre-Series A Rs 77 crore | relevance 7/10 | new
-[19:24:41] radar [22/30] Constl raises $60M in equity from 360 One Asset
-[19:24:44]    -> Constl: already have it
-[19:24:44] radar [23/30] What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir
-[19:24:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:25:01]    -> not a single-company raise, skip
-[19:25:01] radar [24/30] Hyderabad-based Trefoil Packaging raises Rs 300 Cr
-[19:25:04]    -> Trefoil Packaging | Funding round Rs 300 crore | relevance 3/10 | skipped
-[19:25:04] radar [25/30] Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest
-[19:25:08]    -> Skillmatics | Funding round Rs 600 crore | relevance 3/10 | skipped
-[19:25:08] radar [26/30] InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues
-[19:25:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:25:25]    -> not a single-company raise, skip
-[19:25:25] radar [27/30] Weekly Startup Funding News - TechStory
-[19:25:26]    -> not a single-company raise, skip
-[19:25:26] radar [28/30] Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva - Indian
-[19:25:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:25:43]    -> Oolka: already have it
-[19:25:43] radar [29/30] Fintech startup TBX raises $30M in Series C round led by Unbound - YourStory.com
-[19:25:43]    -> TBX: already have it
-[19:25:43] radar [30/30] Oolka Raises $45 Million in Series B Funding to Accelerate AI-Driven Personal Finance Solu
-[19:25:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[19:26:00]    -> Oolka: already have it
-[19:26:00] radar: 5 relevant companies added
-[19:26:05] radar crashed: database is locked
-[19:26:15] domain ok: Twilight -> twilight.tech (india: no)
-[19:26:20] contacts crashed: database is locked
-[19:26:20] outreach: outside send window
+[16:51:29] radar: 54 new funding-looking articles
+[16:51:29] radar: processing 30 of 149 now, rest in the next runs
+[16:51:29] radar [1/30] Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional
+[16:51:29]    -> Zinco | Series A €23.28 million | relevance 7/10 | skipped
+[16:51:29] radar [2/30] Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures -
+[16:51:31]    -> OliveLabs | Seed None | relevance 7/10 | new
+[16:51:31] radar [3/30] Paris-based Calcore raises €31 million in Seed funding to bring AI data centres to where t
+[16:51:32]    -> Calcore | Seed €31 million | relevance 7/10 | new
+[16:51:32] radar [4/30] Y Combinator backed Kara raises $8.2M in seed funding - YourStory.com
+[16:51:33]    -> Kara | seed $8.2M | relevance 6/10 | new
+[16:51:33] radar [5/30] Saudi road safety startup Hazen.ai raises Series A led by IMPACT46 - Goa Chronicle
+[16:51:34]    -> Hazen.ai | Series A  | relevance 6/10 | new
+[16:51:34] radar [6/30] Irish semiconductor startup PulpoSemi raises $10.5M seed to bring power conversion into AI
+[16:51:34]    -> PulpoSemi | seed $10.5M | relevance 8/10 | new
+[16:51:34] radar [7/30] Healthtech compliance startup Assuric raises £2m seed round - UKTN
+[16:51:35]    -> Assuric: already have it
+[16:51:35] radar [8/30] Maritime Defense Firm Raises Seed Funding - Los Angeles Business Journal
+[16:51:36]    -> Maritime Defense Firm | Seed None | relevance 2/10 | skipped
+[16:51:36] radar [9/30] LatentWorlds Raises $31M in Seed Funding to Build Data Infrastructure for Physical AI - AI
+[16:51:37]    -> LatentWorlds: already have it
+[16:51:37] radar [10/30] FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital - Entra
+[16:51:38]    -> FreeFly: already have it
+[16:51:38] radar [11/30] Coronary IVL Developer ALITAMED Raises USD 1M in Seed Funding - Wowtale
+[16:51:38] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:51:54]    -> ALITAMED | Seed USD 1M | relevance 2/10 | skipped
+[16:51:54] radar [12/30] Marine Nuclear Startup Ocean Atomics Raises $75 Million Seed and Signs Research Pact With 
+[16:51:56]    -> Ocean Atomics | Seed $75 Million | relevance 5/10 | skipped
+[16:51:56] radar [13/30] Retail Data Startup CenterCheck Raises $2M Pre-Seed Round - Commercial Observer
+[16:51:56] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:52:11]    -> CenterCheck | Pre-Seed $2M | relevance 7/10 | new
+[16:52:11] radar [14/30] Fig founder’s Hercules raises $41M Series A led by General Catalyst to take on Salesforce 
+[16:52:13]    -> Hercules: already have it
+[16:52:13] radar [15/30] Hazen.ai Raises Series A Led by IMPACT46 to Take Saudi Road Safety AI Global - أراجيك - Ar
+[16:52:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:52:29]    -> Hazen.ai: already have it
+[16:52:29] radar [16/30] Ex-Tesla team’s UK startup Hubber raises €18.54 million for its powered-land platform for 
+[16:52:30]    -> Hubber |  €18.54 million | relevance 6/10 | new
+[16:52:30] radar [17/30] Obin AI raises funding for AI agents at financial institutions - Axios
+[16:52:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:52:46]    -> Obin AI |   | relevance 8/10 | new
+[16:52:46] radar [18/30] Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Techno
+[16:52:48]    -> Kara: already have it
+[16:52:48] radar [19/30] Agentic AI Compiler Hoid Raises $7.8M Seed to Cut the Gaps Between GPU Kernels - Wowtale
+[16:52:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:53:04]    -> Hoid: already have it
+[16:53:04] radar [20/30] Minneapolis sports tech startup raises $3M with backing from SportsEngine co-founder - The
+[16:53:05]    -> not a single-company raise, skip
+[16:53:05] radar [21/30] Seoul National University Tech Startup NBioCell Raises Pre-SeriesA for Oral Peptide Delive
+[16:53:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:53:22]    -> NBioCell | Pre-Series A  | relevance 2/10 | skipped
+[16:53:22] radar [22/30] Hercules startup raises $41 million in Series A round — TechCrunch - UA.NEWS
+[16:53:23]    -> not a single-company raise, skip
+[16:53:23] radar [23/30] ASTRM Raises $8.3 Mn Led By Elevation Capital To Build Defence AI - BW Disrupt
+[16:53:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:53:39]    -> ASTRM | unknown $8.3 Mn | relevance 7/10 | new
+[16:53:39] radar [24/30] ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence - Business Standa
+[16:53:40]    -> ASTRM: already have it
+[16:53:40] radar [25/30] Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform - Inc42
+[16:53:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:53:56]    -> ASTRM: already have it
+[16:53:56] radar [26/30] Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres - Inc42
+[16:53:57]    -> Constl: already have it
+[16:53:57] radar [27/30] Dessert brand Creme Castle raises $5 million to expand beyond north India - Business Stand
+[16:53:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:54:14]    -> Creme Castle | unknown $5 million | relevance 1/10 | skipped
+[16:54:14] radar [28/30] Constl Raises $60 Million Led by 360 ONE Asset to Expand India’s AI-Ready Network Infrastr
+[16:54:15]    -> Constl: already have it
+[16:54:15] radar [29/30] Vaani AI Raises $1 Million From Bajaj Finance To Develop Voice AI Infrastructure - CIOL
+[16:54:15] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:54:31]    -> Vaani AI | Seed $1 Million | relevance 8/10 | new
+[16:54:31] radar [30/30] Country Delight Raises $25 Million From Temasek Ahead of Next Equity Round - https://ascen
+[16:54:32]    -> Country Delight | Equity round $25 million | relevance 6/10 | new
+[16:54:33] radar: 11 relevant companies added
+[16:54:33] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:54:52] domain ok: Twilight -> twilight.tech (india: no)
+[16:54:52] contacts: Twilight skipped, no India presence
+[16:54:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:55:11] domain ok: FoodMarble -> foodmarble.com (india: no)
+[16:55:11] contacts: FoodMarble skipped, no India presence
+[16:55:11] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:55:28] domain rejected: Simplismart -> simplismart.com (The website simplismart.com is a pest control service for Phoenix, AZ, with no mention of AI, funding, or any connection to the AI startup Simplismart referenced in the news. It contains no Indian presence indicators such as .in domain, INR pricing, or India-focused content.)
+[16:55:29] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:55:45] domain ok: Simplismart -> simplismart.ai (india: no)
+[16:55:45] contacts: Simplismart skipped, no India presence
+[16:55:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:56:02] domain ok: Anubal Fusion -> anubalfusion.com (india: unknown)
+[16:56:25] contacts: Anubal Fusion (anubalfusion.com) -> []
+[16:56:29] domain ok: Ora -> ora.ai (india: no)
+[16:56:29] contacts: Ora skipped, no India presence
+[16:56:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:56:46] domain ok: Pangram -> pangram.com (india: no)
+[16:56:46] contacts: Pangram skipped, no India presence
+[16:56:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:57:03] domain rejected: Derive -> derive.com (The provided website information (title, description, text) is empty, so there is no evidence to confirm that derive.com is the same AI finance startup mentioned in the news. Without content, we cannot assess any India presence either.)
+[16:57:06] domain rejected: Derive -> derive.io (The news article describes Derive as a fintech AI finance start‑up that recently raised a seed round. The website derive.io presents a broader AI/ML consultancy focused on data science services, with no mention of financial products, fundraising, or fintech focus. The site uses a US phone number (+1) and lacks any India‑specific indicators (no .in domain, no Indian office or team references). These mismatches suggest the website belongs to a different organization.)
+[16:57:07] domain rejected: Derive -> tryderive.com (site unreachable)
+[16:57:07] contacts: no domain for Derive
+[16:57:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:57:23] domain rejected: HandyPanda -> handypanda.com (site unreachable)
+[16:57:24] domain ok: HandyPanda -> handypanda.in (india: yes)
+[16:57:31] contacts: HandyPanda (handypanda.in) -> ['abhishek@handypanda.in', 'shaurya@handypanda.in']
+[16:57:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:57:49] domain ok: Blunom -> blunom.ai (india: no)
+[16:57:49] contacts: Blunom skipped, no India presence
+[16:57:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:58:06] domain rejected: Count -> count.com (The provided website (count.com) contains no title, description, or text to verify its identity. Without any content linking it to the AI accounting startup mentioned in the news, we cannot confidently confirm it is the same company, nor can we determine any presence in India.)
+[16:58:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:58:22] domain rejected: Count -> count.ai (The news refers to Count, an AI-powered accounting fintech startup, while the website count.ai is a domain-for-sale listing with no information about accounting services, company team, or product. The site only advertises the premium .ai domain for purchase, lacking any indication it represents the startup mentioned in the news. No Indian office, .in domain, or India‑focused details are present.)
+[16:58:24] domain ok: Count -> getcount.com (india: no)
+[16:58:24] contacts: Count skipped, no India presence
+[16:58:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:58:46] rewrite Trackk: ['130']
+[16:58:50] rewrite Trackk: ['130']
+[16:58:54] rewrite Trackk: ['130']
+[16:58:54] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[16:59:15] rewrite Trackk: ['130']
+[16:59:15] send fail vedant@trackk.in: no clean draft for Trackk after 4 tries: ['130']
+[17:01:09] send fail abhishek@handypanda.in: Connection unexpectedly closed
