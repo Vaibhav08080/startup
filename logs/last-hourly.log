@@ -1,80 +1,22 @@
-[04:54:37] radar: 7 new funding-looking articles
-[04:54:37] radar: processing 30 of 144 now, rest in the next runs
-[04:54:37] radar [1/30] Egyptian Startup «Axis» Raises $34.5 Million in Series A Funding Round Led by EBRD - entAR
-[04:54:38]    -> Axis | Series A $34.5 million | relevance 2/10 | skipped
-[04:54:38] radar [2/30] Exclusive: Polyphron raises $82M to build AI bio’s ‘verification layer’ - Endpoints News
-[04:54:39]    -> Polyphron | None $82M | relevance 8/10 | new
-[04:54:39] radar [3/30] Exclusive: Ledger veterans raise $8m round for new cybersecurity startup - Sifted
-[04:54:41]    -> not a single-company raise, skip
-[04:54:41] radar [4/30] Egypt's Axis raises $34.5 million in Series A round - jawlah.co
-[04:54:42]    -> Axis: already have it
-[04:54:42] radar [5/30] Payment-Based Store Operations Platform Softment Raises Series A Bridge Funding from DAYLI
-[04:54:43]    -> Softment | Series A Bridge None | relevance 7/10 | new
-[04:54:43] radar [6/30] AI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million In Series B
-[04:54:44]    -> SuperDial | Series B $38.5 million | relevance 8/10 | new
-[04:54:44] radar [7/30] Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation
-[04:54:47]    -> not a single-company raise, skip
-[04:54:47] radar [8/30] Three former Sequoia investors raise $335M to make 20 bets on Indian founders
-[04:54:49]    -> Mettle Capital | Fundraise $335M | relevance 2/10 | skipped
-[04:54:49] radar [9/30] Mumbai Indians breaks the bank for Pathirana, IPL’s costliest buy at Rs 28 Cr
-[04:54:50]    -> not a single-company raise, skip
-[04:54:50] radar [10/30] Dynolt raises $5M in pre-Series A led by Transition VC
-[04:54:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:55:07]    -> Dynolt: already have it
-[04:55:07] radar [11/30] GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund
-[04:55:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:55:24]    -> not a single-company raise, skip
-[04:55:24] radar [12/30] Aktoria Robotics raises $6M in seed round led by Accel
-[04:55:26]    -> Aktoria Robotics: already have it
-[04:55:26] radar [13/30] Bihar plans Rs 500 Cr aerospace park in Bhagalpur with Paras Defence
-[04:55:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:55:44]    -> not a single-company raise, skip
-[04:55:44] radar [14/30] Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter
-[04:55:44] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:56:00]    -> VyomIC: already have it
-[04:56:00] radar [15/30] GrowthCap Ventures Launches ₹1,000 Cr Fund II To Back Deeptech, AI & Fintech Startups
-[04:56:03]    -> not a single-company raise, skip
-[04:56:03] radar [16/30] Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund
-[04:56:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:56:20]    -> Mettle Capital: already have it
-[04:56:20] radar [17/30] Probus Raises ₹65 Cr To Expand Beyond Insurance
-[04:56:23]    -> Probus: already have it
-[04:56:23] radar [18/30] Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing
-[04:56:24] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:56:40]    -> Dynolt: already have it
-[04:56:40] radar [19/30] Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection
-[04:56:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:56:58]    -> Aktoria Robotics: already have it
-[04:56:58] radar [20/30] GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, E
-[04:57:00]    -> GenWorks Health: already have it
-[04:57:00] radar [21/30] ixigo To Exit FreshBus With ₹14 Cr Stake Sale
-[04:57:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:57:18]    -> not a single-company raise, skip
-[04:57:18] radar [22/30] Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr
-[04:57:22]    -> humanizetech.ai: already have it
-[04:57:22] radar [23/30] Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform
-[04:57:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:57:41]    -> Kello: already have it
-[04:57:41] radar [24/30] Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr
-[04:57:42] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:57:58]    -> not a single-company raise, skip
-[04:57:58] radar [25/30] Indian Startup Funding: 7 Companies That Landed Big Investment Deals - Analytics Insight
-[04:57:59]    -> not a single-company raise, skip
-[04:57:59] radar [26/30] TVS Motor Company makes Rs 500 Cr bet on IPL champion RCB
-[04:58:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:58:16]    -> Times Cricket LLP | Strategic investment Rs 500 crore | relevance 2/10 | skipped
-[04:58:16] radar [27/30] Kitchen appliances brand Solara raises Rs 250 Cr in growth equity from Faering Capital
-[04:58:19]    -> Solara: already have it
-[04:58:19] radar [28/30] Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures
-[04:58:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:58:36]    -> Creme Castle: already have it
-[04:58:36] radar [29/30] ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech
-[04:58:36] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:58:53]    -> ASTRM Intelligence Labs | Funding round $8.3M | relevance 8/10 | new
-[04:58:53] radar [30/30] Country Delight raises $25M from existing investor Temasek
-[04:58:55]    -> Country Delight: already have it
-[04:58:56] radar: 4 relevant companies added
-[04:59:01] radar crashed: database is locked
-[04:59:04] domain ok: Cognition -> cognition.com (india: no)
-[04:59:09] contacts crashed: database is locked
-[04:59:09] outreach: outside send window
+[11:09:51] radar: 8 new funding-looking articles
+[11:09:51] radar: processing 30 of 123 now, rest in the next runs
+[11:09:51] radar [1/30] Aktoria Robotics raises $6M in seed round led by Accel - YourStory.com
+[11:09:51]    -> Aktoria Robotics: already have it
+[11:09:51] radar [2/30] Kello Raises $3.71 Million in Seed Round Led by Peak XV to Expand AI Recruitment Platform 
+[11:09:52]    -> Kello: already have it
+[11:09:52] radar [3/30] Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation - Analytics Indi
+[11:09:54]    -> Databricks |  $4 Bn | relevance 9/10 | new
+[11:09:54] radar [4/30] Aktoria Robotics Raises $6 Million to Expand Robot Training and Teleoperation Operations -
+[11:09:55]    -> Aktoria Robotics: already have it
+[11:09:55] radar [5/30] Startup News: VyomIC Raises $11.5M, SpaceRelays Gets ₹8.58 Cr - TICE News
+[11:09:57] radar crashed: 'list' object has no attribute 'get'
+[11:10:01] domain ok: Databricks -> databricks.com (india: no)
+[11:10:06] contacts crashed: database is locked
+[11:10:12] rewrite Trackk: ['130']
+[11:10:17] rewrite Trackk: ['130', 'team result 2-3 claimed as personal']
+[11:10:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[11:10:37] rewrite Trackk: ['130', 'team result 2-3 claimed as personal']
+[11:10:37] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[11:10:52] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[11:11:25] rewrite Trackk: ['130']
+[11:11:30] outreach crashed: database is locked
