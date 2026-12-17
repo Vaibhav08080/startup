@@ -1,22 +1,85 @@
-[11:09:51] radar: 8 new funding-looking articles
-[11:09:51] radar: processing 30 of 123 now, rest in the next runs
-[11:09:51] radar [1/30] Aktoria Robotics raises $6M in seed round led by Accel - YourStory.com
-[11:09:51]    -> Aktoria Robotics: already have it
-[11:09:51] radar [2/30] Kello Raises $3.71 Million in Seed Round Led by Peak XV to Expand AI Recruitment Platform 
-[11:09:52]    -> Kello: already have it
-[11:09:52] radar [3/30] Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation - Analytics Indi
-[11:09:54]    -> Databricks |  $4 Bn | relevance 9/10 | new
-[11:09:54] radar [4/30] Aktoria Robotics Raises $6 Million to Expand Robot Training and Teleoperation Operations -
-[11:09:55]    -> Aktoria Robotics: already have it
-[11:09:55] radar [5/30] Startup News: VyomIC Raises $11.5M, SpaceRelays Gets ₹8.58 Cr - TICE News
-[11:09:57] radar crashed: 'list' object has no attribute 'get'
-[11:10:01] domain ok: Databricks -> databricks.com (india: no)
-[11:10:06] contacts crashed: database is locked
-[11:10:12] rewrite Trackk: ['130']
-[11:10:17] rewrite Trackk: ['130', 'team result 2-3 claimed as personal']
-[11:10:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[11:10:37] rewrite Trackk: ['130', 'team result 2-3 claimed as personal']
-[11:10:37] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[11:10:52] LLM 429 on openai/gpt-oss-120b, waiting 30s
-[11:11:25] rewrite Trackk: ['130']
-[11:11:30] outreach crashed: database is locked
+[18:21:50] radar: 18 new funding-looking articles
+[18:21:50] radar: processing 30 of 138 now, rest in the next runs
+[18:21:50] radar [1/30] Nirvana co-founder raises $10M seed for insurer AI startup - Dealroom
+[18:21:51]    -> not a single-company raise, skip
+[18:21:51] radar [2/30] AI-powered men’s fashion startup Holy Drip in talks to raise seed round from Peak XV, Cred
+[18:21:52]    -> Holy Drip | seed  | relevance 5/10 | skipped
+[18:21:52] radar [3/30] Vietnamese telehealth startup TrueDoc raises $3.6m series A - Tech in Asia
+[18:21:53]    -> TrueDoc | Series A $3.6m | relevance 7/10 | skipped
+[18:21:53] radar [4/30] Cargo Drone Maker Unmannd Raises ₹47.65 Crore in Accel-Led Seed Round - Manufactur3D
+[18:21:55]    -> Unmannd: already have it
+[18:21:55] radar [5/30] SpaceRelays Raises Rs 8.58 Crore in Pre-Seed Funding Round Led by Campus Fund - SiliconInd
+[18:21:56]    -> SpaceRelays: already have it
+[18:21:56] radar [6/30] Plutas.ai Raises Rs 12.5 Crore Seed Funding Led by Next Bharat Ventures - https://ascendan
+[18:21:57]    -> Plutas.ai | Seed Rs 12.5 Crore | relevance 8/10 | new
+[18:21:57] radar [7/30] Dynolt Raises $5 Million in Pre-Series A Round Led by Transition VC - SiliconIndia
+[18:21:58]    -> Dynolt: already have it
+[18:21:58] radar [8/30] Perplexity hits $35 billion valuation as NVIDIA backs new funding round | Srinivas didn't 
+[18:22:00]    -> Perplexity | Funding round undisclosed | relevance 9/10 | new
+[18:22:00] radar [9/30] InCore Semiconductors Raises Series A Funding from ENRISSION India Capital and Peak XV - a
+[18:22:02]    -> InCore Semiconductors | Series A None | relevance 7/10 | new
+[18:22:02] radar [10/30] Lab-grown diamond startup Jewelbox raises $3.9 million led by Physis Capital - The Economi
+[18:22:03]    -> Jewelbox | unknown $3.9 million | relevance 2/10 | skipped
+[18:22:03] radar [11/30] Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures - Entrackr
+[18:22:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:22:19]    -> Plutas.ai: already have it
+[18:22:19] radar [12/30] InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV - Entrac
+[18:22:20]    -> InCore Semiconductors: already have it
+[18:22:20] radar [13/30] Jewelbox Raises $3.9 Million in Series A Round Led by Physis Capital to Expand Retail Netw
+[18:22:20] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:22:37]    -> Jewelbox: already have it
+[18:22:37] radar [14/30] Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation
+[18:22:40]    -> Drip Club | seed $9 Mn | relevance 6/10 | new
+[18:22:40] radar [15/30] Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr
+[18:22:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:22:58]    -> not a single-company raise, skip
+[18:22:58] radar [16/30] Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal
+[18:23:01]    -> not a single-company raise, skip
+[18:23:01] radar [17/30] Artha Venture Fund closes Fund II at Rs 619 Cr
+[18:23:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:23:18]    -> not a single-company raise, skip
+[18:23:18] radar [18/30] FincFriends raises Rs 393 Cr in debt
+[18:23:22]    -> FincFriends | debt Rs 393 crore | relevance 7/10 | new
+[18:23:22] radar [19/30] Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout
+[18:23:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:23:39]    -> not a single-company raise, skip
+[18:23:39] radar [20/30] Ex-Peak XV trio raise $335M for Mettle Capital;
+Meet the unicorns of 2026
+[18:23:43]    -> Mettle Capital: already have it
+[18:23:43] radar [21/30] D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network
+[18:23:44] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:24:01]    -> Jewelbox: already have it
+[18:24:01] radar [22/30] Startup News: VyomIC Raises $11.5M, SpaceRelays Gets ₹8.58 Cr - TICE News
+[18:24:02]    -> not a single-company raise, skip
+[18:24:02] radar [23/30] Aktoria Robotics Raises $6 Million to Expand Robot Training and Teleoperation Operations -
+[18:24:05]    -> Aktoria Robotics: already have it
+[18:24:05] radar [24/30] Country Delight raises $25M from existing investor Temasek
+[18:24:07]    -> Country Delight: already have it
+[18:24:07] radar [25/30] ixigo to acquire controlling stake in Yatra for up to Rs 1,408 crore
+[18:24:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:24:23]    -> not a single-company raise, skip
+[18:24:23] radar [26/30] Y Combinator backed Kara raises $8.2M in seed funding
+[18:24:26]    -> Kara: already have it
+[18:24:26] radar [27/30] InsurTech platform Probus raises Rs 65 Cr from Pentara Capital
+[18:24:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:24:42]    -> Probus: already have it
+[18:24:42] radar [28/30] Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina
+[18:24:48]    -> Skillmatics: already have it
+[18:24:48] radar [29/30] A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento
+[18:24:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:25:08]    -> not a single-company raise, skip
+[18:25:08] radar [30/30] Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr
+[18:25:11]    -> not a single-company raise, skip
+[18:25:12] radar: 5 relevant companies added
+[18:25:17] radar crashed: database is locked
+[18:25:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:25:35] domain ok: Databricks -> databricks.com (india: no)
+[18:25:40] contacts crashed: database is locked
+[18:25:46] rewrite Trackk: ['130', 'team result 8,000 claimed as personal']
+[18:25:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:26:01] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[18:26:35] rewrite Trackk: ['130']
+[18:26:41] rewrite Trackk: ['130', 'team result 2-3 claimed as personal']
+[18:26:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[18:27:00] rewrite Trackk: ['130']
+[18:27:05] outreach crashed: database is locked
