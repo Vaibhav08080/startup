@@ -1,80 +1,117 @@
-[04:14:37] radar: 5 new funding-looking articles
-[04:14:37] radar: processing 30 of 129 now, rest in the next runs
-[04:14:37] radar [1/30] Saudi robotics startup raises SAR 360,000, prepares for seed round - jawlah.co
-[04:14:39]    -> not a single-company raise, skip
-[04:14:39] radar [2/30] Jewelbox Raises $3.9 Million in Series A Funding - SiliconIndia
-[04:14:40]    -> Jewelbox: already have it
-[04:14:40] radar [3/30] Solid Raises $6M Seed to Expand AI Agents for Business Operations - Unite.AI
-[04:14:41]    -> Solid | Seed $6M | relevance 8/10 | new
-[04:14:41] radar [4/30] AI Recruiting Startup Kello Raises $3.71 Million Seed Round - HRTech Series
-[04:14:42]    -> Kello: already have it
-[04:14:42] radar [5/30] InCore Semiconductors Raises Series A Funding from ENRISSION India Capital and Peak XV - h
-[04:14:43]    -> InCore Semiconductors: already have it
-[04:14:43] radar [6/30] Nothing Joins Smartphone Price Hike Wave, Raises Rates By ₹2,000
-[04:14:46]    -> not a single-company raise, skip
-[04:14:46] radar [7/30] Peak XV Partners Offloads Honasa Consumers Shares Worth ₹1,636 Cr
-[04:14:49]    -> not a single-company raise, skip
-[04:14:49] radar [8/30] AI Recruiting Startup Kello Raises $3.7 Million Seed Round Led by Peak XV - NewsAffinity
-[04:14:50]    -> Kello: already have it
-[04:14:50] radar [9/30] Plutas.ai Raises ₹12.5 Crore to Scale Climate Insurance Technology - CIOL
-[04:14:51]    -> Plutas.ai: already have it
-[04:14:51] radar [10/30] Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout
-[04:14:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:15:09]    -> not a single-company raise, skip
-[04:15:09] radar [11/30] Ex-Peak XV trio raise $335M for Mettle Capital;
-Meet the unicorns of 2026
-[04:15:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:15:26]    -> Mettle Capital: already have it
-[04:15:26] radar [12/30] D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network
-[04:15:29]    -> Jewelbox: already have it
-[04:15:29] radar [13/30] Startup News: VyomIC Raises $11.5M, SpaceRelays Gets ₹8.58 Cr - TICE News
-[04:15:30]    -> not a single-company raise, skip
-[04:15:30] radar [14/30] Aktoria Robotics Raises $6 Million to Expand Robot Training and Teleoperation Operations -
-[04:15:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:15:46]    -> Aktoria Robotics: already have it
-[04:15:46] radar [15/30] Country Delight raises $25M from existing investor Temasek
-[04:15:48]    -> Country Delight: already have it
-[04:15:48] radar [16/30] ixigo to acquire controlling stake in Yatra for up to Rs 1,408 crore
-[04:15:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:16:05]    -> not a single-company raise, skip
-[04:16:05] radar [17/30] Y Combinator backed Kara raises $8.2M in seed funding
-[04:16:07]    -> Kara: already have it
-[04:16:07] radar [18/30] InsurTech platform Probus raises Rs 65 Cr from Pentara Capital
-[04:16:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:16:24]    -> Probus: already have it
-[04:16:24] radar [19/30] Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina
-[04:16:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:16:44]    -> Skillmatics: already have it
-[04:16:44] radar [20/30] A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento
-[04:16:47]    -> not a single-company raise, skip
-[04:16:47] radar [21/30] Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr
-[04:16:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:17:05]    -> not a single-company raise, skip
-[04:17:05] radar [22/30] NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr
-[04:17:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:17:22]    -> LTN Compute | Equity ₹218.6 Cr | relevance 8/10 | new
-[04:17:22] radar [23/30] ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr
-[04:17:25]    -> not a single-company raise, skip
-[04:17:25] radar [24/30] Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand
-[04:17:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:17:44]    -> Creme Castle: already have it
-[04:17:44] radar [25/30] The Severance Shortfall, Skillmatics Nets ₹600 Cr & More
-[04:17:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:18:01]    -> Skillmatics: already have it
-[04:18:01] radar [26/30] Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion
-[04:18:05]    -> SOLARA: already have it
-[04:18:05] radar [27/30] Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform
-[04:18:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:18:23]    -> ASTRM Intelligence Labs: already have it
-[04:18:23] radar [28/30] Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business
-[04:18:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[04:18:41]    -> Country Delight: already have it
-[04:18:41] radar [29/30] ZFunds Raises ₹50 Crore Series A to Expand AI Wealth Platform and Launch New Financial Pro
-[04:18:43]    -> ZFunds: already have it
-[04:18:43] radar [30/30] ASTRM Raises $8.3 Million For Battlefield AI - Bharat Fast
-[04:18:44]    -> ASTRM: already have it
-[04:18:45] radar: 2 relevant companies added
-[04:18:50] radar crashed: database is locked
-[04:18:53] domain ok: Databricks -> databricks.com (india: no)
-[04:18:58] contacts crashed: database is locked
-[04:18:59] outreach: outside send window
+[07:38:09] radar: 1 new funding-looking articles
+[07:38:09] radar: processing 30 of 108 now, rest in the next runs
+[07:38:09] radar [1/30] Egyptian fintech Axis raises $34.5m Series A funding to drive growth - - Disrupt Africa
+[07:38:10]    -> Axis: already have it
+[07:38:10] radar [2/30] ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr
+[07:38:13]    -> not a single-company raise, skip
+[07:38:13] radar [3/30] Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand
+[07:38:17]    -> Creme Castle: already have it
+[07:38:17] radar [4/30] The Severance Shortfall, Skillmatics Nets ₹600 Cr & More
+[07:38:20]    -> Skillmatics: already have it
+[07:38:20] radar [5/30] Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion
+[07:38:24]    -> SOLARA: already have it
+[07:38:24] radar [6/30] Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform
+[07:38:27]    -> ASTRM: already have it
+[07:38:27] radar [7/30] Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business
+[07:38:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:38:44]    -> Country Delight: already have it
+[07:38:44] radar [8/30] ZFunds Raises ₹50 Crore Series A to Expand AI Wealth Platform and Launch New Financial Pro
+[07:38:45]    -> not a single-company raise, skip
+[07:38:45] radar [9/30] ASTRM Raises $8.3 Million For Battlefield AI - Bharat Fast
+[07:38:46]    -> not a single-company raise, skip
+[07:38:46] radar [10/30] ASTRM Intelligence Labs Raises $8.3 Million Led by Elevation Capital - SiliconIndia
+[07:38:47]    -> ASTRM Intelligence Labs: already have it
+[07:38:47] radar [11/30] Profitable insurance broker Probus raises Rs 65 crore to expand beyond insurance - Indian 
+[07:38:47] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:39:03]    -> Probus: already have it
+[07:39:03] radar [12/30] Deftech startup ASTRM raises $8.3 million led by Elevation Capital - The Economic Times
+[07:39:05]    -> ASTRM: already have it
+[07:39:05] radar [13/30] Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X - ascendants.in
+[07:39:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:39:22]    -> Unmannd: already have it
+[07:39:22] radar [14/30] InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues
+[07:39:25]    -> not a single-company raise, skip
+[07:39:25] radar [15/30] Weekly Startup Funding News - TechStory
+[07:39:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:39:41]    -> not a single-company raise, skip
+[07:39:41] radar [16/30] Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva - Indian
+[07:39:42]    -> Oolka: already have it
+[07:39:42] radar [17/30] Fintech startup TBX raises $30M in Series C round led by Unbound - YourStory.com
+[07:39:43]    -> TBX: already have it
+[07:39:43] radar [18/30] Oolka Raises $45 Million in Series B Funding to Accelerate AI-Driven Personal Finance Solu
+[07:39:44]    -> Oolka: already have it
+[07:39:44] radar [19/30] AtomCrest raises ₹10 Cr pre-seed funding led by Speciale Invest, IIMA Ventures - ET Entrep
+[07:39:44] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:40:00]    -> AtomCrest: already have it
+[07:40:00] radar [20/30] Chennai-Based Jewellery Startup Cleora Raises ₹2 Crore in Pre-Seed Funding - D2c Insider P
+[07:40:01]    -> Cleora: already have it
+[07:40:01] radar [21/30] Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit
+[07:40:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:40:19]    -> not a single-company raise, skip
+[07:40:19] radar [22/30] AtomCrest Raises Rs. 10 Cr for AI Energy Storage Inspection - https://www.mvapulse.com/
+[07:40:20]    -> AtomCrest: already have it
+[07:40:20] radar [23/30] Sell parents' land, never take money from Indian investors: Startup CEO on rejecting ₹3-cr
+[07:40:20] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:40:36]    -> not a single-company raise, skip
+[07:40:36] radar [24/30] Anadrone’s Rs 275-Cr Nellore project adds to India’s ammunition manufacturing push
+[07:40:38]    -> not a single-company raise, skip
+[07:40:38] radar [25/30] Northeast-led Red Vanda Partners’ Senhri Investment Fund’s Rs 100 Cr maiden scheme hits fi
+[07:40:38] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:40:55]    -> not a single-company raise, skip
+[07:40:55] radar [26/30] Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services
+[07:40:58]    -> Oolka: already have it
+[07:40:58] radar [27/30] Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint
+[07:41:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:41:17]    -> Frido: already have it
+[07:41:17] radar [28/30] Temasek Anchors HDFC AMC’s ₹2,500 Cr New-Age Sector Focused Fund
+[07:41:20]    -> not a single-company raise, skip
+[07:41:20] radar [29/30] Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation
+[07:41:21] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:41:37]    -> Ninjacart: already have it
+[07:41:37] radar [30/30] Peak XV Partners Sells Groww Shares Worth ₹2,313 Cr
+[07:41:42]    -> Groww | Secondary Sale ₹2,313 Cr | relevance 8/10 | new
+[07:41:43] radar: 1 relevant companies added
+[07:41:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:42:00] domain ok: Databricks -> databricks.com (india: no)
+[07:42:00] contacts: Databricks skipped, no India presence
+[07:42:02] domain rejected: Perplexity -> perplexity.ai (site unreachable)
+[07:42:02] domain rejected: Perplexity -> perplexity.com (site unreachable)
+[07:42:03] domain rejected: Perplexity -> perplexity.io (site unreachable)
+[07:42:15] domain rejected: Perplexity -> getperplexity.com (site unreachable)
+[07:42:27] domain rejected: Perplexity -> tryperplexity.com (site unreachable)
+[07:42:27] contacts: no domain for Perplexity
+[07:42:30] domain rejected: Vertical -> vertical.com (The website vertical.com belongs to Vertical Communications, a communications solutions provider, not an AI engineering startup; the news refers to an AI engineering startup named Vertical. No India presence is indicated on the site.)
+[07:42:31] domain rejected: Vertical -> vertical.ai (The provided website (vertical.ai) contains no title, description, or text content, so there is no information to compare with the news article about the AI Engineering startup "Vertical" that raised $15M. Without any details, we cannot confirm that the site belongs to the same company, nor can we determine any India presence.)
+[07:42:32] domain rejected: Vertical -> vertical.io (site unreachable)
+[07:42:33] domain rejected: Vertical -> tryvertical.com (The news refers to an AI Engineering startup named "Vertical" that raised $15M. The domain tryvertical.com appears to be a generic trial or product landing page and does not clearly reference the same company, its funding round, or AI engineering focus. No explicit evidence links the site to the funded startup, and the site provides no clear indication of an Indian presence (e.g., .in domain, India‑specific pricing, or local office information).)
+[07:42:33] contacts: no domain for Vertical
+[07:42:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:42:51] domain ok: Cognition -> cognition.com (india: no)
+[07:42:51] contacts: Cognition skipped, no India presence
+[07:42:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:43:08] domain ok: Interlatent -> interlatent.com (india: no)
+[07:43:08] contacts: Interlatent skipped, no India presence
+[07:43:09] domain rejected: Magic -> magic.com (site unreachable)
+[07:43:10] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:43:26] domain ok: Magic -> magic.ai (india: unknown)
+[07:43:29] contacts: Magic (magic.ai) -> ['gaurav@magic.ai']
+[07:43:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:43:47] domain ok: Relsym -> relsym.com (india: yes)
+[07:43:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:44:07] contacts: Relsym (relsym.com) -> []
+[07:44:09] domain ok: Coram AI -> coram.ai (india: no)
+[07:44:09] contacts: Coram AI skipped, no India presence
+[07:44:09] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:44:26] domain ok: Aside -> aside.com (india: no)
+[07:44:26] contacts: Aside skipped, no India presence
+[07:44:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:44:44] domain rejected: Moving Tech Innovations -> movingtech.ai (The news describes Moving Tech Innovations as a Bengaluru‑based mobility platform for ride‑hailing/public transport, while the movingtech.ai site markets software for moving companies (house moving, logistics) with no mention of India, .in domain, or Indian customers. The business focus and target market differ, indicating they are unrelated entities.)
+[07:44:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:46:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:47:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:49:15] domain ok: Moving Tech Innovations -> movingtech.com (india: yes)
+[07:49:18] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:50:48] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:52:18] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:53:50] contacts: Moving Tech Innovations (movingtech.com) -> []
+[07:53:50] outreach: outside send window
