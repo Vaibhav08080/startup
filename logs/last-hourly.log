@@ -1,91 +1,73 @@
-[02:34:23] radar: 6 new funding-looking articles
-[02:34:23] radar: processing 30 of 97 now, rest in the next runs
-[02:34:23] radar [1/30] Palm oil waste-to-fuel startup Naysor raises undisclosed seed from Bluepoint - Dealroom
-[02:34:24]    -> Naysor | seed undisclosed | relevance 3/10 | skipped
-[02:34:24] radar [2/30] Valencell founder's new startup Quellios plans 2027 paid beta, pre-seed raise - Dealroom
-[02:34:26]    -> Quellios | pre-seed None | relevance 5/10 | skipped
-[02:34:26] radar [3/30] VyomIC raises $11.5 mn funding led by Rainmatter - ET Entrepreneur
-[02:34:27]    -> VyomIC: already have it
-[02:34:27] radar [4/30] InCore Semiconductors Raises Series A Funding From ENRISSION INDIA CAPITAL and Peak XV - S
-[02:34:28]    -> InCore Semiconductors: already have it
-[02:34:28] radar [5/30] Sugar.fit Raises $17 Million Led By Bertelsmann India Investments - Bharat Fast
-[02:34:30]    -> Sugar.fit: already have it
-[02:34:30] radar [6/30] WealthQ Raises Rs 22 Crore Seed Round Led By Chiratae Ventures - Bharat Fast
-[02:34:31]    -> WealthQ | Seed Rs 22 Crore | relevance 7/10 | new
-[02:34:31] radar [7/30] L Catterton leads Rs 330 Cr funding round in logistics co Prozo
-[02:34:32]    -> Prozo: already have it
-[02:34:32] radar [8/30] Blume Ventures closes Fund V at Rs 2,400 Cr
-[02:34:34]    -> not a single-company raise, skip
-[02:34:34] radar [9/30] CRED narrows operating loss to Rs 159 Cr in FY26
-[02:34:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:34:51]    -> not a single-company raise, skip
-[02:34:51] radar [10/30] OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,9
-[02:34:54]    -> not a single-company raise, skip
-[02:34:54] radar [11/30] Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP
-[02:34:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:35:11]    -> Times Cricket LLP: already have it
-[02:35:11] radar [12/30] Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments
-[02:35:11] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:35:28]    -> Sugar.fit: already have it
-[02:35:28] radar [13/30] Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care
-[02:35:30]    -> Sugar.fit: already have it
-[02:35:30] radar [14/30] Moody’s Cuts Ola Consumer’s Rating To Lowest Grade After $66 Mn Loan Default
-[02:35:31] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:35:47]    -> not a single-company raise, skip
-[02:35:47] radar [15/30] Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups
-[02:35:49]    -> not a single-company raise, skip
-[02:35:49] radar [16/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
-[02:35:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:36:07]    -> not a single-company raise, skip
-[02:36:07] radar [17/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
-[02:36:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:36:24]    -> Prozo: already have it
-[02:36:24] radar [18/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
-[02:36:26]    -> Times Cricket LLP: already have it
-[02:36:26] radar [19/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
-[02:36:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:36:42]    -> not a single-company raise, skip
-[02:36:42] radar [20/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
-[02:36:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:38:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:39:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:41:16]    -> not a single-company raise, skip
-[02:41:16] radar [21/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
-[02:41:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:42:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:44:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:45:50]    -> not a single-company raise, skip
-[02:45:50] radar [22/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
-[02:45:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:47:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:48:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:50:21]    -> Oolka: already have it
-[02:50:21] radar [23/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
-[02:50:21] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:51:52]    -> AtomCrest: already have it
-[02:51:52] radar [24/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
-[02:51:52] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:53:22] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:54:52] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:56:23]    -> Matters.AI: already have it
-[02:56:23] radar [25/30] GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners
-[02:56:24] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:57:54] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:59:24] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:00:55]    -> Curium: already have it
-[03:00:55] radar [26/30] Oolka raises $45M in Series B led by Bessemer Venture Partners
-[03:00:56] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:02:26] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:03:56] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:05:26]    -> Oolka: already have it
-[03:05:26] radar [27/30] India Inc's next challenge is finding investment opportunities, not funding: S&P
-[03:05:27] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:06:58]    -> not a single-company raise, skip
-[03:06:58] radar [28/30] Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms
-[03:06:59] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:08:29] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:10:00] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:11:30]    -> Curium: already have it
-[03:11:30] radar [29/30] Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr
-[03:11:32] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[03:13:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[05:53:17] radar: 0 new funding-looking articles
+[05:53:17] radar: processing 30 of 91 now, rest in the next runs
+[05:53:17] radar [1/30] L Catterton leads Rs 330 Cr funding round in logistics co Prozo
+[05:53:20]    -> Prozo: already have it
+[05:53:20] radar [2/30] Blume Ventures closes Fund V at Rs 2,400 Cr
+[05:53:22]    -> not a single-company raise, skip
+[05:53:22] radar [3/30] CRED narrows operating loss to Rs 159 Cr in FY26
+[05:53:24]    -> not a single-company raise, skip
+[05:53:24] radar [4/30] OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,9
+[05:53:27]    -> not a single-company raise, skip
+[05:53:27] radar [5/30] Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP
+[05:53:30]    -> Times Cricket LLP: already have it
+[05:53:30] radar [6/30] Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments
+[05:53:31]    -> Sugar.fit: already have it
+[05:53:31] radar [7/30] Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care
+[05:53:33] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:53:50]    -> Sugar.fit: already have it
+[05:53:50] radar [8/30] Moody’s Cuts Ola Consumer’s Rating To Lowest Grade After $66 Mn Loan Default
+[05:53:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:54:08]    -> not a single-company raise, skip
+[05:54:08] radar [9/30] Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups
+[05:54:11]    -> not a single-company raise, skip
+[05:54:11] radar [10/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
+[05:54:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:54:29]    -> not a single-company raise, skip
+[05:54:29] radar [11/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
+[05:54:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:54:47]    -> Prozo: already have it
+[05:54:47] radar [12/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
+[05:54:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[05:56:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[05:57:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[05:59:20]    -> Times Cricket LLP: already have it
+[05:59:20] radar [13/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
+[05:59:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:00:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:02:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:03:51]    -> Constl: already have it
+[06:03:51] radar [14/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
+[06:03:52] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:05:23] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:06:53] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:08:23]    -> not a single-company raise, skip
+[06:08:23] radar [15/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
+[06:08:25] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:09:56]    -> not a single-company raise, skip
+[06:09:56] radar [16/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
+[06:09:56] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:11:26] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:12:56] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:14:27]    -> Oolka: already have it
+[06:14:27] radar [17/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
+[06:14:27] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:15:57] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:17:27] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:18:58]    -> AtomCrest: already have it
+[06:18:58] radar [18/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
+[06:18:58] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:20:28] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:21:58] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:23:29]    -> Matters.AI: already have it
+[06:23:29] radar [19/30] GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners
+[06:23:30] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:25:02]    -> Curium: already have it
+[06:25:02] radar [20/30] Oolka raises $45M in Series B led by Bessemer Venture Partners
+[06:25:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:26:32] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:28:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:29:33]    -> Oolka: already have it
+[06:29:33] radar [21/30] India Inc's next challenge is finding investment opportunities, not funding: S&P
+[06:29:34] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:31:04] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:32:34] LLM 429 on openai/gpt-oss-120b, waiting 90s
