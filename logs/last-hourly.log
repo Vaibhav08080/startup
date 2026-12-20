@@ -1,97 +1,91 @@
-[16:13:56] radar: 4 new funding-looking articles
-[16:13:56] radar: processing 30 of 86 now, rest in the next runs
-[16:13:56] radar [1/30] Africa's Ledig raises pre-seed to launch onchain FX hedging on Base - Dealroom
-[16:13:57]    -> Ledig | pre-seed None | relevance 4/10 | skipped
-[16:13:57] radar [2/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
-[16:13:58]    -> Naysor: already have it
-[16:13:58] radar [3/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
-[16:13:58]    -> Savitar Enterprises: already have it
-[16:13:58] radar [4/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
-[16:13:59]    -> not a single-company raise, skip
-[16:13:59] radar [5/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
-[16:14:02]    -> not a single-company raise, skip
-[16:14:02] radar [6/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
-[16:14:05]    -> Prozo: already have it
-[16:14:05] radar [7/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
-[16:14:07]    -> Times Cricket LLP: already have it
-[16:14:07] radar [8/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
-[16:14:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:14:23]    -> Constl: already have it
-[16:14:23] radar [9/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
-[16:14:25]    -> not a single-company raise, skip
-[16:14:25] radar [10/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
-[16:14:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:14:43]    -> not a single-company raise, skip
-[16:14:43] radar [11/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
-[16:14:44]    -> Oolka: already have it
-[16:14:44] radar [12/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
-[16:14:44] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:15:00]    -> AtomCrest: already have it
-[16:15:00] radar [13/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
-[16:15:01]    -> not a single-company raise, skip
-[16:15:01] radar [14/30] GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners
-[16:15:03]    -> Curium: already have it
-[16:15:03] radar [15/30] Oolka raises $45M in Series B led by Bessemer Venture Partners
-[16:15:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:15:20]    -> Oolka: already have it
-[16:15:20] radar [16/30] India Inc's next challenge is finding investment opportunities, not funding: S&P
-[16:15:20] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:15:36]    -> not a single-company raise, skip
-[16:15:36] radar [17/30] Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms
-[16:15:39]    -> Curium: already have it
-[16:15:39] radar [18/30] Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr
-[16:15:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:15:56]    -> not a single-company raise, skip
-[16:15:56] radar [19/30] Basil raises Rs 60 Cr in Series A round led by Vertex Ventures
-[16:15:58] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:16:14]    -> Basil: already have it
-[16:16:14] radar [20/30] D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories
-[16:16:16]    -> Basil: already have it
-[16:16:16] radar [21/30] The Mega Funding Feast, 2026’s New Fund Launches & More
-[16:16:18] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:16:34]    -> not a single-company raise, skip
-[16:16:34] radar [22/30] PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27
-[16:16:36]    -> not a single-company raise, skip
-[16:16:36] radar [23/30] EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions
-[16:16:38] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:18:08] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:19:38] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:21:09]    -> EarthEn Energy: already have it
-[16:21:09] radar [24/30] PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr
-[16:21:10] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:22:40] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:24:11] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:25:41]    -> not a single-company raise, skip
-[16:25:41] radar [25/30] Isomorph raises $3.5 million to give employee-built AI apps some house rules - Digg
-[16:25:41] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:27:11] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:28:41] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:30:12]    -> Isomorph: already have it
-[16:30:12] radar [26/30] slice raises $100M led by Goodwater Capital and Neo Group
-[16:30:13] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:31:44]    -> slice: already have it
-[16:31:44] radar [27/30] Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing sma
-[16:31:44] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:33:14] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:34:44] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:36:15]    -> not a single-company raise, skip
-[16:36:15] radar [28/30] Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus
-[16:36:16] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:37:46] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:39:16] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:40:48]    -> not a single-company raise, skip
-[16:40:48] radar [29/30] Curefoods raises Rs 125 Cr in debt from BlackSoil Capital
-[16:40:48] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:42:18] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:43:48] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:45:19]    -> Curefoods: already have it
-[16:45:19] radar [30/30] Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually
-[16:45:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:46:51]    -> not a single-company raise, skip
-[16:46:51] radar: 0 relevant companies added
-[16:46:56] radar crashed: database is locked
-[16:46:57] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:48:27] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:49:57] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:51:28] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:52:58] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:34:14] radar: 2 new funding-looking articles
+[21:34:14] radar: processing 30 of 87 now, rest in the next runs
+[21:34:14] radar [1/30] Former Eucalyptus exec raises seed funding for legal AI start-up - AFR
+[21:34:15]    -> not a single-company raise, skip
+[21:34:15] radar [2/30] DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap
+[21:34:16]    -> not a single-company raise, skip
+[21:34:16] radar [3/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
+[21:34:19]    -> not a single-company raise, skip
+[21:34:19] radar [4/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
+[21:34:20]    -> Savitar Enterprises: already have it
+[21:34:20] radar [5/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
+[21:34:21]    -> Naysor: already have it
+[21:34:21] radar [6/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
+[21:34:23]    -> not a single-company raise, skip
+[21:34:23] radar [7/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
+[21:34:25]    -> Prozo: already have it
+[21:34:25] radar [8/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
+[21:34:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:34:42]    -> Times Cricket LLP: already have it
+[21:34:42] radar [9/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
+[21:34:42]    -> Constl: already have it
+[21:34:42] radar [10/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
+[21:34:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:35:01]    -> not a single-company raise, skip
+[21:35:01] radar [11/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
+[21:35:04]    -> not a single-company raise, skip
+[21:35:04] radar [12/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
+[21:35:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:35:20]    -> Oolka: already have it
+[21:35:20] radar [13/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
+[21:35:21]    -> AtomCrest: already have it
+[21:35:21] radar [14/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
+[21:35:21] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:35:37]    -> not a single-company raise, skip
+[21:35:37] radar [15/30] GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners
+[21:35:38]    -> Curium: already have it
+[21:35:38] radar [16/30] Oolka raises $45M in Series B led by Bessemer Venture Partners
+[21:35:39] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:35:54]    -> Oolka: already have it
+[21:35:54] radar [17/30] India Inc's next challenge is finding investment opportunities, not funding: S&P
+[21:35:55]    -> not a single-company raise, skip
+[21:35:55] radar [18/30] Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms
+[21:35:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[21:36:13]    -> Curium: already have it
+[21:36:13] radar [19/30] Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr
+[21:36:17]    -> not a single-company raise, skip
+[21:36:17] radar [20/30] Basil raises Rs 60 Cr in Series A round led by Vertex Ventures
+[21:36:17] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:37:47] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:39:17] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:40:48]    -> Basil: already have it
+[21:40:48] radar [21/30] D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories
+[21:40:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:42:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:43:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:45:21]    -> Basil: already have it
+[21:45:21] radar [22/30] The Mega Funding Feast, 2026’s New Fund Launches & More
+[21:45:23] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:46:53] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:48:23] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:49:53]    -> slice: already have it
+[21:49:53] radar [23/30] PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27
+[21:49:55] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:51:26]    -> not a single-company raise, skip
+[21:51:26] radar [24/30] EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions
+[21:51:27] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:52:57] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:54:27] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:55:59]    -> EarthEn Energy: already have it
+[21:55:59] radar [25/30] PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr
+[21:56:00] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:57:30] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[21:59:00] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:00:31]    -> not a single-company raise, skip
+[22:00:31] radar [26/30] Isomorph raises $3.5 million to give employee-built AI apps some house rules - Digg
+[22:00:31] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:02:01] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:03:31] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:05:02]    -> Isomorph: already have it
+[22:05:02] radar [27/30] slice raises $100M led by Goodwater Capital and Neo Group
+[22:05:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:06:33]    -> slice: already have it
+[22:06:33] radar [28/30] Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing sma
+[22:06:34] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:08:04] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:09:34] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:11:05]    -> not a single-company raise, skip
+[22:11:05] radar [29/30] Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus
+[22:11:05] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:12:36] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[22:14:06] LLM 429 on openai/gpt-oss-120b, waiting 90s
