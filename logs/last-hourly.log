@@ -1,83 +1,79 @@
-[16:53:50] radar: 24 new funding-looking articles
-[16:53:50] radar: processing 30 of 112 now, rest in the next runs
-[16:53:50] radar [1/30] Seed funding gets bigger as deeptech startups demand more capital - Livemint
-[16:53:50]    -> not a single-company raise, skip
-[16:53:50] radar [2/30] Mainrōse Raises Rs 15 Cr From Unilever Ventures In Seed Funding Round - BW Disrupt
-[16:53:51]    -> Mainrōse | Seed Rs 15 Cr | relevance 1/10 | skipped
-[16:53:51] radar [3/30] Healthcare startup Zoomedo raises pre-seed round led by Utkarsh Classes founders - Entrack
-[16:53:52]    -> Zoomedo: already have it
-[16:53:52] radar [4/30] Israeli biotech Elixrbio raises $15 million Seed to build a business around delaying gray 
-[16:53:53]    -> Elixrbio | Seed $15 million | relevance 1/10 | skipped
-[16:53:53] radar [5/30] Jaipur-Based Healthcare Startup Zoomedo Raises $350,000 in Pre-Seed Round Led by Utkarsh C
-[16:53:54]    -> Zoomedo: already have it
-[16:53:54] radar [6/30] Motai raises $110M in a seed round through equity and debt - LatamList
-[16:53:55]    -> Motai | seed $110M | relevance 0/10 | skipped
-[16:53:55] radar [7/30] BVIO Raises $22M Seed to Scale Violoop Production and Delivery - Unite.AI
-[16:53:56]    -> BVIO | Seed $22M | relevance 5/10 | skipped
-[16:53:56] radar [8/30] Traya raises ₹500 Cr series C funding from Verlinvest - ET Entrepreneur
-[16:53:56]    -> Traya | Series C ₹500 Cr | relevance 5/10 | skipped
-[16:53:56] radar [9/30] Yu Foods Raises Nearly $7 Mn In Funding Round Led By Capitar Ventures - BW Disrupt
-[16:53:57]    -> Yu Foods: already have it
-[16:53:57] radar [10/30] Traya Raises $54 Million from Verlinvest in Series C Round to Expand Offline Network - htt
-[16:53:57] LLM 429 on openai/gpt-oss-120b, waiting 17s
-[16:54:15]    -> Traya: already have it
-[16:54:15] radar [11/30] Metafin Raises Rs 150 Crore in Series B Funding Led by Lightrock - https://ascendants.in/
-[16:54:15] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:54:32]    -> Metafin | Series B Rs 150 Crore | relevance 6/10 | new
-[16:54:32] radar [12/30] Acko Cuts FY26 Loss 30% YoY To ₹226 Cr
-[16:54:34]    -> not a single-company raise, skip
-[16:54:34] radar [13/30] Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit
-[16:54:36]    -> not a single-company raise, skip
-[16:54:36] radar [14/30] A91 Partners Invests ₹250 Cr In Bergner India
-[16:54:38]    -> Bergner Impex (India) | Investment ₹250 Cr ($28.5 Mn) | relevance 2/10 | skipped
-[16:54:38] radar [15/30] Triton Investment Advisors Closes Second Fund At ₹275 Cr
-[16:54:40] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:54:56]    -> not a single-company raise, skip
-[16:54:56] radar [16/30] [Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest
-[16:54:58] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:55:14]    -> Traya: already have it
-[16:55:14] radar [17/30] Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr
-[16:55:17]    -> Acko | rights issue ₹550 Cr | relevance 8/10 | new
-[16:55:17] radar [18/30] Travelstack Q2 Profit Falls 84% To ₹5.8 Cr On Tax Base Effect, Revenue Rises 26% YoY
-[16:55:18] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:55:34]    -> not a single-company raise, skip
-[16:55:34] radar [19/30] Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue
-[16:55:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:55:52]    -> not a single-company raise, skip
-[16:55:52] radar [20/30] Scaler to invest Rs 3,000 Cr over 30 years in AI education, research
-[16:55:54]    -> not a single-company raise, skip
-[16:55:54] radar [21/30] Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock
-[16:55:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:56:11]    -> Metafin: already have it
-[16:56:11] radar [22/30] Hair health startup Traya raises Rs 500 Cr from Verlinvest
-[16:56:12] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:56:28]    -> Traya: already have it
-[16:56:28] radar [23/30] Triton Investment Advisors closes Fund II at Rs 275 Cr
-[16:56:31]    -> not a single-company raise, skip
-[16:56:31] radar [24/30] Bergner India raises Rs 250 Cr from A91 Partners
-[16:56:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[16:56:47] LLM 429 on openai/gpt-oss-120b, waiting 30s
-[16:57:18]    -> Bergner India | Funding round Rs 250 crore | relevance 2/10 | skipped
-[16:57:18] radar [25/30] Savitar Raises $45M, Eyes 1,000 India Hires for Utility AI - TechnoSports Media Group
-[16:57:19]    -> Savitar: already have it
-[16:57:19] radar [26/30] DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap
-[16:57:20]    -> not a single-company raise, skip
-[16:57:20] radar [27/30] Former Eucalyptus exec raises seed funding for legal AI start-up - AFR
-[16:57:21]    -> not a single-company raise, skip
-[16:57:21] radar [28/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
-[16:57:24]    -> not a single-company raise, skip
-[16:57:24] radar [29/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
-[16:57:25]    -> Savitar Enterprises: already have it
-[16:57:25] radar [30/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
-[16:57:26]    -> Naysor: already have it
-[16:57:26] radar: 2 relevant companies added
-[16:57:31] radar crashed: database is locked
-[16:57:32] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[16:59:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[17:00:33] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[17:02:04] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
-[17:02:09] contacts crashed: database is locked
-[17:02:12] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[17:03:42] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[17:05:12] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[17:06:50] outreach crashed: database is locked
+[00:42:03] radar: 7 new funding-looking articles
+[00:42:03] radar: processing 30 of 95 now, rest in the next runs
+[00:42:03] radar [1/30] AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-
+[00:42:03]    -> Petrichor | Pre-Seed €2.6 million | relevance 8/10 | new
+[00:42:03] radar [2/30] Healthcare Startup Zoomedo Raises $350,000 in Pre-Seed Funding Led by Utkarsh Classes Foun
+[00:42:04]    -> Zoomedo: already have it
+[00:42:04] radar [3/30] Folio Photonics raises another $16M as it builds out a high-volume manufacturing hub - Cra
+[00:42:05]    -> Folio Photonics | unknown $16M | relevance 3/10 | skipped
+[00:42:05] radar [4/30] Premium kitchenware maker Bergner India raises Rs 250 crore from A91 Partners - The Econom
+[00:42:06]    -> Bergner India: already have it
+[00:42:06] radar [5/30] Metafin Raises Rs 150 Crore in Series B Funding Led by Lightrock - https://ascendants.in/
+[00:42:07]    -> Metafin: already have it
+[00:42:07] radar [6/30] Zoomedo Raises $350,000 in Pre-Seed Healthcare Funding - Voice of Healthcare
+[00:42:08]    -> Zoomedo: already have it
+[00:42:08] radar [7/30] Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing
+[00:42:10]    -> Metafin: already have it
+[00:42:10] radar [8/30] Savitar Raises $45M, Eyes 1,000 India Hires for Utility AI - TechnoSports Media Group
+[00:42:11]    -> Savitar: already have it
+[00:42:11] radar [9/30] DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap
+[00:42:12]    -> junk name 'N/A', skip
+[00:42:12] radar [10/30] Former Eucalyptus exec raises seed funding for legal AI start-up - AFR
+[00:42:12] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:42:27]    -> not a single-company raise, skip
+[00:42:27] radar [11/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
+[00:42:28]    -> not a single-company raise, skip
+[00:42:28] radar [12/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
+[00:42:29]    -> Savitar Enterprises: already have it
+[00:42:29] radar [13/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
+[00:42:29] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:42:45]    -> Naysor: already have it
+[00:42:45] radar [14/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
+[00:42:48]    -> not a single-company raise, skip
+[00:42:48] radar [15/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
+[00:42:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:43:05]    -> Prozo: already have it
+[00:43:05] radar [16/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
+[00:43:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:43:22]    -> Times Cricket LLP: already have it
+[00:43:22] radar [17/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
+[00:43:23]    -> Constl: already have it
+[00:43:23] radar [18/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
+[00:43:24] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:43:40]    -> not a single-company raise, skip
+[00:43:40] radar [19/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
+[00:43:43]    -> not a single-company raise, skip
+[00:43:43] radar [20/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
+[00:43:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:43:58]    -> Oolka: already have it
+[00:43:58] radar [21/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
+[00:43:59]    -> AtomCrest: already have it
+[00:43:59] radar [22/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
+[00:43:59] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:44:15]    -> not a single-company raise, skip
+[00:44:15] radar [23/30] GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners
+[00:44:16]    -> Curium: already have it
+[00:44:16] radar [24/30] Oolka raises $45M in Series B led by Bessemer Venture Partners
+[00:44:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:44:33]    -> Oolka: already have it
+[00:44:33] radar [25/30] India Inc's next challenge is finding investment opportunities, not funding: S&P
+[00:44:33]    -> not a single-company raise, skip
+[00:44:33] radar [26/30] Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms
+[00:44:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:44:51]    -> Curium: already have it
+[00:44:51] radar [27/30] Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr
+[00:44:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:45:09]    -> not a single-company raise, skip
+[00:45:09] radar [28/30] Basil raises Rs 60 Cr in Series A round led by Vertex Ventures
+[00:45:10]    -> Basil: already have it
+[00:45:10] radar [29/30] D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories
+[00:45:11] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[00:45:27]    -> Basil: already have it
+[00:45:27] radar [30/30] The Mega Funding Feast, 2026’s New Fund Launches & More
+[00:45:29]    -> not a single-company raise, skip
+[00:45:30] radar: 1 relevant companies added
+[00:45:35] radar crashed: database is locked
+[00:45:37] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
+[00:45:38] domain ok: Desert Ant Labs -> desertant.ai (india: no)
+[00:45:43] contacts crashed: database is locked
+[00:45:43] outreach: outside send window
