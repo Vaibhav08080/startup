@@ -1,90 +1,94 @@
-[21:12:43] radar: 21 new funding-looking articles
-[21:12:43] radar: processing 30 of 122 now, rest in the next runs
-[21:12:43] radar [1/30] Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round - BioSpectru
-[21:12:43]    -> Zoomedo: already have it
-[21:12:43] radar [2/30] UAE Fintech Byzanlink Raises $4.7 Million in Seed Funding - CairoScene
-[21:12:44]    -> Byzanlink | Seed $4.7 million | relevance 7/10 | skipped
-[21:12:44] radar [3/30] Jaipur healthtech Zoomedo raises $350,000 pre-seed round, plans AI care assistant and surg
-[21:12:45]    -> Zoomedo: already have it
-[21:12:45] radar [4/30] Axis Pay raises $34.5m in Series A round led by the EBRD - Africa Business Communities
-[21:12:46]    -> Axis Pay | Series A $34.5m | relevance 4/10 | skipped
-[21:12:46] radar [5/30] Polyphron Raises $82M Series A to Simulate Human Tissue With AI - Wowtale
-[21:12:46]    -> Polyphron: already have it
-[21:12:46] radar [6/30] Earendil, Maker of the Open AI Harness Pi, Raises $25M Seed Round - Wowtale
-[21:12:47]    -> Earendil: already have it
-[21:12:47] radar [7/30] AI Agent Creator Pickle Raises $73 Million to Grow Korea Success - Bloomberg.com
-[21:12:48]    -> Pickle |  $73 Million | relevance 8/10 | skipped
-[21:12:48] radar [8/30] Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes - Startu
-[21:12:49]    -> Monash Diabetes Spinout | seed $2 million | relevance 5/10 | skipped
-[21:12:49] radar [9/30] Desert Ant Labs raises €21M seed to move routine AI work onto phones - MLQ.ai
-[21:12:49]    -> Desert Ant Labs: already have it
-[21:12:49] radar [10/30] Axis raises USD 34.5 million to take on Egypt’s telecom wallets - Techish Kenya
-[21:12:50]    -> Axis: already have it
-[21:12:50] radar [11/30] This Farm Startup Raises $4M Seed Round for Physical AI From Karachi - TechJuice
-[21:12:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:13:06]    -> This Farm Startup | Seed $4M | relevance 5/10 | skipped
-[21:13:06] radar [12/30] Travel startup funding to hit another low in 2026? - PhocusWire
-[21:13:07]    -> not a single-company raise, skip
-[21:13:07] radar [13/30] Year in review: New VC funds emerge amid exits, but India’s funding funnel remains uneven 
-[21:13:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:13:23]    -> not a single-company raise, skip
-[21:13:23] radar [14/30] Lymph Labs Raises ₹38 Cr from upGrad for AI Doctor Platform - Voice of Healthcare
-[21:13:24]    -> Lymph Labs: already have it
-[21:13:24] radar [15/30] Startup News Today: India Funding, IPOs & Global Tech - TICE News
-[21:13:24] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:13:39]    -> not a single-company raise, skip
-[21:13:39] radar [16/30] Hocco Raises Rs 460 Cr From Sofina to Expand Manufacturing and Cold Chain Network - https:
-[21:13:40]    -> Hocco: already have it
-[21:13:40] radar [17/30] Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor
-[21:13:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:13:57]    -> Bounce | Equity $27 Mn | relevance 7/10 | new
-[21:13:57] radar [18/30] After Record Funding, What’s Next For Indian AI Startups In 2027?
-[21:13:59]    -> not a single-company raise, skip
-[21:13:59] radar [19/30] OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing
-[21:13:59] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:14:16]    -> not a single-company raise, skip
-[21:14:16] radar [20/30] Bounce bags $27M from Sofina, Eicher Motors and others
-[21:14:17]    -> Bounce: already have it
-[21:14:17] radar [21/30] India tech funding holds steady at $11.9B as deal activity contracts: Tracxn
-[21:14:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:14:33]    -> not a single-company raise, skip
-[21:14:33] radar [22/30] Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina
-[21:14:35]    -> Hocco: already have it
-[21:14:35] radar [23/30] Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India
-[21:14:36] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:14:52]    -> HOCCO: already have it
-[21:14:52] radar [24/30] Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More
-[21:14:54]    -> not a single-company raise, skip
-[21:14:54] radar [25/30] Norwest Sells Amagi Shares Worth ₹77 Cr
-[21:14:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:15:11]    -> not a single-company raise, skip
-[21:15:11] radar [26/30] Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV
-[21:15:13]    -> not a single-company raise, skip
-[21:15:13] radar [27/30] {Funding Alert} Hair Health Startup Traya Raises Rs 500 Cr, Reports Rs 585 Cr Revenue - In
-[21:15:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:15:29]    -> not a single-company raise, skip
-[21:15:29] radar [28/30] Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital - The Economic Tim
-[21:15:30]    -> Nootie: already have it
-[21:15:30] radar [29/30] Zoomedo raises $350,000 pre-seed funding led by Utkarsh Classes founders - ET Entrepreneur
-[21:15:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:15:46]    -> Zoomedo: already have it
-[21:15:46] radar [30/30] Startup Raises $2M To Help Patients Navigate Healthcare with AI - MedCity News
-[21:15:47]    -> not a single-company raise, skip
-[21:15:48] radar: 1 relevant companies added
-[21:15:53] radar crashed: database is locked
-[21:15:54] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
-[21:15:55] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:16:10] domain ok: Desert Ant Labs -> desertant.ai (india: no)
-[21:16:15] contacts crashed: database is locked
-[21:16:16] outreach: outside send window
-📊 **startup-hunter** 
-companies: {'contacted': 3, 'enriched': 5, 'new': 147, 'no_contacts': 33, 'skipped': 210}
-contacts: {'dry': 3, 'failed': 4, 'queued': 4}
-Traceback (most recent call last):
-  File "/home/runner/work/startup/startup/run.py", line 115, in <module>
-    {
-  File "/home/runner/work/startup/startup/run.py", line 105, in hourly
-    kv_set("summary_day", today)
-  File "/home/runner/work/startup/startup/hunter/core.py", line 82, in kv_set
-    con.execute("INSERT INTO kv(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", (k, str(v)))
-sqlite3.OperationalError: database is locked
+[02:45:00] radar: 7 new funding-looking articles
+[02:45:00] radar: processing 30 of 112 now, rest in the next runs
+[02:45:00] radar [1/30] Serbia's Petrichor raises 2.6 mln euro in pre-seed round - SeeNews
+[02:45:01]    -> Petrichor: already have it
+[02:45:01] radar [2/30] AI Agent Startup Pickle Raises USD 73M and Passes 1 Million Monthly Users in Korea - Wowta
+[02:45:02]    -> Pickle: already have it
+[02:45:02] radar [3/30] Ledig Raises Pre-Seed Round to Bring Currency Hedging Onchain - Tech In Africa
+[02:45:03]    -> Ledig: already have it
+[02:45:03] radar [4/30] Curium raises $9M to get brands into AI answers, Inc42 reports - Digg
+[02:45:04]    -> Curium: already have it
+[02:45:04] radar [5/30] Farmevo raises $4 million for AI that analyzes farmland and forests - Superpower Daily
+[02:45:05]    -> Farmevo | unknown $4 million | relevance 7/10 | new
+[02:45:05] radar [6/30] Blume Ventures closes fifth flagship fund at $260 million, boosted by government-backed RD
+[02:45:06]    -> not a single-company raise, skip
+[02:45:06] radar [7/30] Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal
+[02:45:08]    -> not a single-company raise, skip
+[02:45:08] radar [8/30] India tech funding holds steady at $11.9B as deal activity contracts: Tracxn
+[02:45:11]    -> not a single-company raise, skip
+[02:45:11] radar [9/30] Bounce bags $27M from Sofina, Eicher Motors and others
+[02:45:11] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:45:27]    -> Bounce: already have it
+[02:45:27] radar [10/30] OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing
+[02:45:30]    -> not a single-company raise, skip
+[02:45:30] radar [11/30] After Record Funding, What’s Next For Indian AI Startups In 2027?
+[02:45:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:45:48]    -> not a single-company raise, skip
+[02:45:48] radar [12/30] Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina
+[02:45:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:46:04]    -> Hocco: already have it
+[02:46:04] radar [13/30] Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India
+[02:46:07]    -> HOCCO: already have it
+[02:46:07] radar [14/30] Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More
+[02:46:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:46:24]    -> not a single-company raise, skip
+[02:46:24] radar [15/30] Norwest Sells Amagi Shares Worth ₹77 Cr
+[02:46:27]    -> not a single-company raise, skip
+[02:46:27] radar [16/30] Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV
+[02:46:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:46:44]    -> not a single-company raise, skip
+[02:46:44] radar [17/30] {Funding Alert} Hair Health Startup Traya Raises Rs 500 Cr, Reports Rs 585 Cr Revenue - In
+[02:46:45]    -> Traya: already have it
+[02:46:45] radar [18/30] Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital - The Economic Tim
+[02:46:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:47:01]    -> Nootie: already have it
+[02:47:01] radar [19/30] Zoomedo raises $350,000 pre-seed funding led by Utkarsh Classes founders - ET Entrepreneur
+[02:47:03]    -> Zoomedo: already have it
+[02:47:03] radar [20/30] Startup Raises $2M To Help Patients Navigate Healthcare with AI - MedCity News
+[02:47:03]    -> not a single-company raise, skip
+[02:47:03] radar [21/30] Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing
+[02:47:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:47:21]    -> Metafin: already have it
+[02:47:21] radar [22/30] Zoomedo Raises $350,000 in Pre-Seed Healthcare Funding - Voice of Healthcare
+[02:47:22]    -> Zoomedo: already have it
+[02:47:22] radar [23/30] Metafin Raises Rs 150 Crore in Series B Funding Led by Lightrock - https://ascendants.in/
+[02:47:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[02:47:38]    -> Metafin: already have it
+[02:47:38] radar [24/30] Premium kitchenware maker Bergner India raises Rs 250 crore from A91 Partners - The Econom
+[02:47:39]    -> Bergner India: already have it
+[02:47:39] radar [25/30] Savitar Raises $45M, Eyes 1,000 India Hires for Utility AI - TechnoSports Media Group
+[02:47:39] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:49:09] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:50:39] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:52:10]    -> Savitar: already have it
+[02:52:10] radar [26/30] DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap
+[02:52:11] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:53:41] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:55:11] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:56:41]    -> not a single-company raise, skip
+[02:56:41] radar [27/30] Former Eucalyptus exec raises seed funding for legal AI start-up - AFR
+[02:56:41] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:58:12] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[02:59:42] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:01:12]    -> [Legal AI start‑up] | seed unknown | relevance 5/10 | skipped
+[03:01:12] radar [28/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
+[03:01:13] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:02:44]    -> not a single-company raise, skip
+[03:02:44] radar [29/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
+[03:02:44] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:04:14] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:05:44] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:07:15]    -> Savitar Enterprises: already have it
+[03:07:15] radar [30/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
+[03:07:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:08:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:10:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:11:46]    -> Naysor: already have it
+[03:11:46] radar: 1 relevant companies added
+[03:11:51] radar crashed: database is locked
+[03:11:52] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:13:22] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:14:52] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:16:23] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
+[03:16:28] contacts crashed: database is locked
+[03:16:28] outreach: outside send window
