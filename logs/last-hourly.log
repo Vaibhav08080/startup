@@ -1,85 +1,92 @@
-[15:37:33] radar: 18 new funding-looking articles
-[15:37:33] radar: processing 30 of 106 now, rest in the next runs
-[15:37:33] radar [1/30] Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round - BioSpectru
-[15:37:34]    -> Zoomedo: already have it
-[15:37:34] radar [2/30] Belgrade AI Start-Up Petrichor Raises €2.6 Million in Record Pre-Seed Round - www.trending
-[15:37:35]    -> Petrichor: already have it
-[15:37:35] radar [3/30] Earendil, an AI Start-Up Built by Austrian Developers, Raises $25 Million - www.trendingto
-[15:37:36]    -> Earendil: already have it
-[15:37:36] radar [4/30] BionIT Labs Raises €6.7M in Series A Funding - FinSMEs
-[15:37:36]    -> BionIT Labs | Series A €6.7M | relevance 0/10 | skipped
-[15:37:36] radar [5/30] Earendil Launches Pi Roam and Raises $25 Million in Seed Funding - TOKENPOST
-[15:37:37]    -> Earendil: already have it
-[15:37:37] radar [6/30] San Francisco Robot Startup Raises $1.5B At $20.6B Valuation - Forbes Middle East
-[15:37:38]    -> San Francisco Robot Startup |  $1.5B | relevance 7/10 | new
-[15:37:38] radar [7/30] Kiwi legal tech Dispute Buddy banks $680,000 Seed raise as it hits $1 million in sales - S
-[15:37:39]    -> Dispute Buddy | Seed $680,000 | relevance 6/10 | skipped
-[15:37:39] radar [8/30] Mainrōse Raises Rs 15 Cr In Seed Funding Led By Unilever Ventures - https://ascendants.in/
-[15:37:40]    -> Mainrōse: already have it
-[15:37:40] radar [9/30] Cooling Deep Tech Startup SinSunGo Raises USD 1.3M Pre-SeriesA, Named a Credit Guarantee F
-[15:37:41]    -> SinSunGo | Pre-Series A USD 1.3M | relevance 3/10 | skipped
-[15:37:41] radar [10/30] Korean AI Agent Startup Pickle Raises $73M in Funding - Emergent
-[15:37:41]    -> Pickle: already have it
-[15:37:41] radar [11/30] Sugar.Fit raises $16 million from Bertelsmann, eyes nationwide expansion - CNBC TV18
-[15:37:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:37:57]    -> Sugar.Fit: already have it
-[15:37:57] radar [12/30] Entravel Group raises $19M, rebrands as Arkteran - PhocusWire
-[15:37:58]    -> Arkteran |  $19M | relevance 7/10 | new
-[15:37:58] radar [13/30] Rewards card Yonder raises £38.6 million to build AI tools and add partners - PhocusWire
-[15:37:58] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:38:14]    -> Yonder | unknown £38.6 million | relevance 7/10 | new
-[15:38:14] radar [14/30] VyomIC raises $11.5 million to build indigenous satellite navigation system targeting 5-cm
-[15:38:15]    -> VyomIC: already have it
-[15:38:15] radar [15/30] Ather Revs Up In 2026, The AI Funding Boom & More
-[15:38:17] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:38:33]    -> not a single-company raise, skip
-[15:38:33] radar [16/30] How a YC-backed founder built a Flightradar24 for Indian trains in a day
-[15:38:34]    -> not a single-company raise, skip
-[15:38:34] radar [17/30] Atomberg Innovation raises Rs 81.99 Cr in Series A funding round
-[15:38:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:38:51]    -> Atomberg Innovation | Series A Rs 81.99 crore | relevance 6/10 | new
-[15:38:51] radar [18/30] Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce
-[15:38:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:39:07]    -> Bounce: already have it
-[15:39:07] radar [19/30] Traya Raises Rs 500 Crore Series C Funding From Verlinvest - Know Startup
-[15:39:07]    -> Traya: already have it
-[15:39:07] radar [20/30] Traya closes Rs 500 crore deal with Verlinvest at Rs 3,200 crore valuation - The Economic 
-[15:39:08]    -> Traya: already have it
-[15:39:08] radar [21/30] Retailhub Raises $1.2M Seed to Tackle Empty Grocery Shelves Across the GCC - Arageek
-[15:39:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:39:24]    -> Retailhub: already have it
-[15:39:24] radar [22/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
-[15:39:25]    -> not a single-company raise, skip
-[15:39:25] radar [23/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
-[15:39:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:39:41]    -> Savitar Enterprises: already have it
-[15:39:41] radar [24/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
-[15:39:42]    -> Naysor: already have it
-[15:39:42] radar [25/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
-[15:39:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:39:59]    -> not a single-company raise, skip
-[15:39:59] radar [26/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
-[15:40:01]    -> Prozo: already have it
-[15:40:01] radar [27/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
-[15:40:03] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[15:40:19]    -> Times Cricket LLP: already have it
-[15:40:19] radar [28/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
-[15:40:20]    -> Constl: already have it
-[15:40:20] radar [29/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
-[15:40:23]    -> not a single-company raise, skip
-[15:40:23] radar [30/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
-[15:40:25] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:41:55] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:43:25] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:44:56]    -> not a single-company raise, skip
-[15:44:56] radar: 4 relevant companies added
-[15:45:01] radar crashed: database is locked
-[15:45:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:46:32] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:48:02] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:49:33] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
-[15:49:38] contacts crashed: database is locked
-[15:49:40] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:51:10] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:52:40] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[15:54:18] outreach crashed: database is locked
+[23:09:50] radar: 14 new funding-looking articles
+[23:09:50] radar: processing 30 of 103 now, rest in the next runs
+[23:09:50] radar [1/30] Mainrōse Raises Rs 15 Crore in Seed Funding Led by Unilever Ventures - Indian Startup Time
+[23:09:51]    -> Mainrōse: already have it
+[23:09:51] radar [2/30] Finnish communications startup Lyyli AI raises pre-seed funding to grow sales - ArcticStar
+[23:09:52]    -> Lyyli AI | pre-seed None | relevance 5/10 | skipped
+[23:09:52] radar [3/30] Defense AI Startup NewType Industries Raises Pre-SeriesA Funding from Strong Ventures - Wo
+[23:09:52]    -> NewType Industries | Pre-Series A None | relevance 6/10 | new
+[23:09:52] radar [4/30] ‘Architect Labs’, founded by Nepali youth, raises $24 million in seed funding - TechPana
+[23:09:53]    -> Architect Labs | seed $24 million | relevance 6/10 | new
+[23:09:53] radar [5/30] Byzanlink Raises $4.7M Seed to Let Agentic AI Run Onchain Portfolios on Owners’ Terms - Ar
+[23:09:54]    -> Byzanlink: already have it
+[23:09:54] radar [6/30] UAE’s Sooner Raises $20M Seed to Help Dubai Renters Buy Homes With 10% Down - Arageek
+[23:09:55]    -> Sooner: already have it
+[23:09:55] radar [7/30] Bokra raises USD 7.4m to take its Islamic savings app to Nigeria - Techish Kenya
+[23:09:55]    -> Bokra | raise USD 7.4m | relevance 7/10 | skipped
+[23:09:55] radar [8/30] Just 10 investors account for 39% of AI mentions in Indian startup funding - Business Stan
+[23:09:56]    -> not a single-company raise, skip
+[23:09:56] radar [9/30] Plutas.ai raises Rs 12.5 crore to expand weather-linked insurance - The Times of India
+[23:09:57]    -> Plutas.ai: already have it
+[23:09:57] radar [10/30] Zouk Raises ₹135 Cr To Expand Offline Presence
+[23:10:00]    -> Zouk | Series C ₹135 Cr ($14.5 Mn) | relevance 2/10 | skipped
+[23:10:00] radar [11/30] Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme
+[23:10:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:10:17]    -> not a single-company raise, skip
+[23:10:17] radar [12/30] Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge
+[23:10:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:10:34]    -> not a single-company raise, skip
+[23:10:34] radar [13/30] Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing
+[23:10:37]    -> Five Lasercut | Funding round ₹20 Cr ($2.2 Mn) | relevance 2/10 | skipped
+[23:10:37] radar [14/30] India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore
+[23:10:37] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:10:53]    -> not a single-company raise, skip
+[23:10:53] radar [15/30] Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce
+[23:10:54] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:11:10]    -> Bounce: already have it
+[23:11:10] radar [16/30] Traya Raises Rs 500 Crore Series C Funding From Verlinvest - Know Startup
+[23:11:11]    -> Traya: already have it
+[23:11:11] radar [17/30] Traya closes Rs 500 crore deal with Verlinvest at Rs 3,200 crore valuation - The Economic 
+[23:11:12]    -> Traya: already have it
+[23:11:12] radar [18/30] Retailhub Raises $1.2M Seed to Tackle Empty Grocery Shelves Across the GCC - Arageek
+[23:11:12] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:11:28]    -> Retailhub: already have it
+[23:11:28] radar [19/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
+[23:11:29]    -> not a single-company raise, skip
+[23:11:29] radar [20/30] Savitar Enterprises raises $45 million from RMB Capitalworks, to hire 1,000 in India - The
+[23:11:30]    -> Savitar Enterprises: already have it
+[23:11:30] radar [21/30] Climate Tech Startup Naysor, Which Turns Palm Oil Byproducts into Fuel, Raises Seed Fundin
+[23:11:30] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:11:46]    -> Naysor: already have it
+[23:11:46] radar [22/30] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
+[23:11:48]    -> not a single-company raise, skip
+[23:11:48] radar [23/30] Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
+[23:11:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:12:06]    -> Prozo: already have it
+[23:12:06] radar [24/30] Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
+[23:12:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:12:22]    -> Times Cricket LLP: already have it
+[23:12:22] radar [25/30] Constl Raises $60 Mn From 360 ONE Asset for AI Fibre - TechnoSports Media Group
+[23:12:23]    -> Constl: already have it
+[23:12:23] radar [26/30] Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%
+[23:12:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:12:41]    -> not a single-company raise, skip
+[23:12:41] radar [27/30] Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr
+[23:12:44]    -> not a single-company raise, skip
+[23:12:44] radar [28/30] Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Ind
+[23:12:44] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[23:13:00]    -> Oolka: already have it
+[23:13:00] radar [29/30] Deeptech startup AtomCrest raises Rs 10 crore to catch material defects before they cost m
+[23:13:01]    -> AtomCrest: already have it
+[23:13:01] radar [30/30] FITPASS bets on preventive healthcare, OnFinance AI eyes global expansion, Matters.AI rais
+[23:13:02]    -> not a single-company raise, skip
+[23:13:02] radar: 2 relevant companies added
+[23:13:07] radar crashed: database is locked
+[23:13:08] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
+[23:13:09] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[23:14:39] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[23:16:09] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[23:17:39] domain ok: Desert Ant Labs -> desertant.ai (india: no)
+[23:17:44] contacts crashed: database is locked
+[23:17:45] outreach: outside send window
+📊 **startup-hunter** 
+companies: {'contacted': 3, 'enriched': 5, 'new': 154, 'no_contacts': 33, 'skipped': 219}
+contacts: {'dry': 3, 'failed': 4, 'queued': 4}
+Traceback (most recent call last):
+  File "/home/runner/work/startup/startup/run.py", line 115, in <module>
+    {
+  File "/home/runner/work/startup/startup/run.py", line 105, in hourly
+    kv_set("summary_day", today)
+  File "/home/runner/work/startup/startup/hunter/core.py", line 82, in kv_set
+    con.execute("INSERT INTO kv(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", (k, str(v)))
+sqlite3.OperationalError: database is locked
