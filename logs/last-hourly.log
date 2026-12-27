@@ -1,85 +1,78 @@
-[02:17:20] radar: 2 new funding-looking articles
-[02:17:20] radar: processing 30 of 111 now, rest in the next runs
-[02:17:20] radar [1/30] Atomberg Innovation raises Rs 82 crore ahead of its AC compressor JV with Voltas - Indian 
-[02:17:21]    -> Atomberg Innovation: already have it
-[02:17:21] radar [2/30] Yu Foods Raises $7 Mn From Capitar Ventures - Inc42
-[02:17:22]    -> Yu Foods: already have it
-[02:17:22] radar [3/30] India's Technology Startups Raise $11.9 Billion in 2026 as Funding Deals Decline 38% - Sil
-[02:17:23]    -> not a single-company raise, skip
-[02:17:23] radar [4/30] Metafin Raises ₹150 Crore to Bridge Rural India's Solar Financing Gap - CIOL
-[02:17:23]    -> Metafin: already have it
-[02:17:23] radar [5/30] Zouk Raises ₹135 Cr To Expand Offline Presence - Inc42
-[02:17:25]    -> Zouk: already have it
-[02:17:25] radar [6/30] India Tech Funding Hits $11.9 Billion as AI Funding Surges - Techgenyz
-[02:17:25]    -> not a single-company raise, skip
-[02:17:25] radar [7/30] Rs 1,214 Crore RDI Fund Backs 23 Deeptech Firms - Bharat Fast
-[02:17:26]    -> not a single-company raise, skip
-[02:17:26] radar [8/30] Longshot Capital Launches Rs 700 Crore AI Fund With Roman Saini, Sumit Jain - Bharat Fast
-[02:17:27]    -> not a single-company raise, skip
-[02:17:27] radar [9/30] Dalpha raises $35M to build social world models that predict human behavior - news.lavx.hu
-[02:17:28]    -> Dalpha: already have it
-[02:17:28] radar [10/30] Ice cream brand Hocco raises Rs 460 crore from Sofina - The Economic Times
-[02:17:29]    -> Hocco: already have it
-[02:17:29] radar [11/30] Bounce Raises $27 Mn In Funding Round Led By Sofina - BW Disrupt
-[02:17:29] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:17:45]    -> Bounce: already have it
-[02:17:45] radar [12/30] Five Lasercut Raises Rs 20 Cr In Funding Round Led By Negen Capital - BW Disrupt
-[02:17:46]    -> Five Lasercut: already have it
-[02:17:46] radar [13/30] Farmevo Seed Funding Boosts Physical AI Startup Growth - NewzTodays
-[02:17:46] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:18:01]    -> Farmevo: already have it
-[02:18:01] radar [14/30] Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities
-[02:18:04]    -> not a single-company raise, skip
-[02:18:04] radar [15/30] Dynolt Raises $5M After 1 Lakh EV Chargers in 18 Months - shattered.io
-[02:18:04] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:18:20]    -> Dynolt: already have it
-[02:18:20] radar [16/30] Who is Dhravya Shah? 19-year-old Mumbai entrepreneur raised ₹23 crore for his startup, hol
-[02:18:21]    -> junk name 'Unknown', skip
-[02:18:21] radar [17/30] Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital - The Economic Tim
-[02:18:21] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:18:37]    -> Nootie: already have it
-[02:18:37] radar [18/30] Traya Raises Rs 500 Cr In Series C Round Led By Verlinvest - BW Disrupt
-[02:18:37] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:20:07] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:21:37] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:23:08]    -> Traya: already have it
-[02:23:08] radar [19/30] upGrad Makes First Venture Investment, Pumps Rs 38 Crore Into AI Healthcare Startup Lymph 
-[02:23:08] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:24:38] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:26:08] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:27:39]    -> Lymph Labs: already have it
-[02:27:39] radar [20/30] Plutas.ai raises Rs 12.5 crore to expand weather-linked insurance - The Times of India
-[02:27:39] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:29:09] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:30:39] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:32:10]    -> Plutas.ai: already have it
-[02:32:10] radar [21/30] Traya raises ₹500 Cr series C funding from Verlinvest - ET Entrepreneur
-[02:32:10] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:33:41]    -> Traya: already have it
-[02:33:41] radar [22/30] India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore
-[02:33:42] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:35:12] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:36:42] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:38:13]    -> not a single-company raise, skip
-[02:38:13] radar [23/30] Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce
-[02:38:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:39:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:41:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:42:46]    -> Bounce: already have it
-[02:42:46] radar [24/30] Traya Raises Rs 500 Crore Series C Funding From Verlinvest - Know Startup
-[02:42:46] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:44:16] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:45:46] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:47:18]    -> not a single-company raise, skip
-[02:47:18] radar [25/30] Traya closes Rs 500 crore deal with Verlinvest at Rs 3,200 crore valuation - The Economic 
-[02:47:18] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:48:48]    -> Traya: already have it
-[02:48:48] radar [26/30] Retailhub Raises $1.2M Seed to Tackle Empty Grocery Shelves Across the GCC - Arageek
-[02:48:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:50:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:51:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:53:20]    -> Retailhub: already have it
-[02:53:20] radar [27/30] Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra
-[02:53:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:54:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:56:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:06:01] radar: 1 new funding-looking articles
+[06:06:01] radar: processing 30 of 112 now, rest in the next runs
+[06:06:01] radar [1/30] Plutas.ai Raises ₹12.5 Crore From Suzuki-Backed Next Bharat Ventures - Sahyadri Startups
+[06:06:02]    -> Plutas.ai: already have it
+[06:06:02] radar [2/30] Yu Foods Raises $7 Mn From Capitar Ventures - Inc42
+[06:06:03]    -> not a single-company raise, skip
+[06:06:03] radar [3/30] Atomberg Innovation raises Rs 82 crore ahead of its AC compressor JV with Voltas - Indian 
+[06:06:04]    -> Atomberg Innovation: already have it
+[06:06:04] radar [4/30] India's Technology Startups Raise $11.9 Billion in 2026 as Funding Deals Decline 38% - Sil
+[06:06:04]    -> not a single-company raise, skip
+[06:06:04] radar [5/30] Metafin Raises ₹150 Crore to Bridge Rural India's Solar Financing Gap - CIOL
+[06:06:06]    -> Metafin: already have it
+[06:06:06] radar [6/30] Zouk Raises ₹135 Cr To Expand Offline Presence - Inc42
+[06:06:07]    -> Zouk: already have it
+[06:06:07] radar [7/30] India Tech Funding Hits $11.9 Billion as AI Funding Surges - Techgenyz
+[06:06:07]    -> not a single-company raise, skip
+[06:06:07] radar [8/30] Rs 1,214 Crore RDI Fund Backs 23 Deeptech Firms - Bharat Fast
+[06:06:08]    -> not a single-company raise, skip
+[06:06:08] radar [9/30] Longshot Capital Launches Rs 700 Crore AI Fund With Roman Saini, Sumit Jain - Bharat Fast
+[06:06:09]    -> not a single-company raise, skip
+[06:06:09] radar [10/30] Dalpha raises $35M to build social world models that predict human behavior - news.lavx.hu
+[06:06:10]    -> Dalpha: already have it
+[06:06:10] radar [11/30] Ice cream brand Hocco raises Rs 460 crore from Sofina - The Economic Times
+[06:06:10] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[06:06:26]    -> Hocco: already have it
+[06:06:26] radar [12/30] Bounce Raises $27 Mn In Funding Round Led By Sofina - BW Disrupt
+[06:06:27]    -> Bounce: already have it
+[06:06:27] radar [13/30] Five Lasercut Raises Rs 20 Cr In Funding Round Led By Negen Capital - BW Disrupt
+[06:06:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[06:06:43]    -> Five Lasercut: already have it
+[06:06:43] radar [14/30] Farmevo Seed Funding Boosts Physical AI Startup Growth - NewzTodays
+[06:06:43] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:08:13] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:09:43] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:11:14]    -> not a single-company raise, skip
+[06:11:14] radar [15/30] Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities
+[06:11:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:12:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:14:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:15:46]    -> not a single-company raise, skip
+[06:15:46] radar [16/30] Dynolt Raises $5M After 1 Lakh EV Chargers in 18 Months - shattered.io
+[06:15:46] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:17:16] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:18:46] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:20:17]    -> Dynolt: already have it
+[06:20:17] radar [17/30] Who is Dhravya Shah? 19-year-old Mumbai entrepreneur raised ₹23 crore for his startup, hol
+[06:20:17] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:21:48]    -> not a single-company raise, skip
+[06:21:48] radar [18/30] Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital - The Economic Tim
+[06:21:48] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:23:18] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:24:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:26:19]    -> Nootie: already have it
+[06:26:19] radar [19/30] Traya Raises Rs 500 Cr In Series C Round Led By Verlinvest - BW Disrupt
+[06:26:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:27:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:29:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:30:51]    -> Traya: already have it
+[06:30:51] radar [20/30] upGrad Makes First Venture Investment, Pumps Rs 38 Crore Into AI Healthcare Startup Lymph 
+[06:30:51] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:32:21] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:33:51] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:35:22]    -> Lymph Labs: already have it
+[06:35:22] radar [21/30] Plutas.ai raises Rs 12.5 crore to expand weather-linked insurance - The Times of India
+[06:35:22] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:36:53]    -> Plutas.ai: already have it
+[06:36:53] radar [22/30] Traya raises ₹500 Cr series C funding from Verlinvest - ET Entrepreneur
+[06:36:53] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:38:23] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:39:54] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:41:24]    -> Traya: already have it
+[06:41:24] radar [23/30] India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore
+[06:41:26] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:42:56] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:44:26] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[06:45:57]    -> not a single-company raise, skip
+[06:45:57] radar [24/30] Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce
+[06:45:58] LLM 429 on openai/gpt-oss-120b, waiting 90s
