@@ -1,89 +1,77 @@
-[22:38:17] radar: 27 new funding-looking articles
-[22:38:17] radar: processing 30 of 150 now, rest in the next runs
-[22:38:17] radar [1/30] Raising seed round Nordics 2027: data and investors - Causo.ai
-[22:38:18]    -> Causo.ai | seed  | relevance 0/10 | skipped
-[22:38:18] radar [2/30] Music collaboration startup Transient Lab raises $97,800 seed - Dealroom
-[22:38:19]    -> Transient Lab | seed $97,800 | relevance 6/10 | new
-[22:38:19] radar [3/30] NetRanks raises $1.2M seed to track brands in AI search - Dealroom
-[22:38:19]    -> NetRanks | seed $1.2M | relevance 8/10 | new
-[22:38:19] radar [4/30] Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI T
-[22:38:20]    -> Robbyant: already have it
-[22:38:20] radar [5/30] KleeNest Raises $2.4 Mn to Accelerate Homecare Business Growth - Entrepreneur India
-[22:38:21]    -> KleeNest: already have it
-[22:38:21] radar [6/30] Agtech Startup Agmo Raises About USD 3M in Series A Funding to Expand SeamOS Overseas - Wo
-[22:38:22]    -> Agmo | Series A USD 3M | relevance 5/10 | skipped
-[22:38:22] radar [7/30] Atomberg’s B2B engineering arm raises Rs 82 crore from Mirae Asset, Jungle Ventures - The 
-[22:38:23]    -> Atomberg | Series A Rs 82 crore | relevance 7/10 | new
-[22:38:23] radar [8/30] AGMO Raises 4 Billion Won in Series A, Sets Sights on Overseas Expansion - 코리아스타트업포스트
-[22:38:24]    -> AGMO: already have it
-[22:38:24] radar [9/30] Epicure Robotics Raises $1M Pre-Seed, Targets 1,000 Kiosks - Know Startup
-[22:38:25]    -> Epicure Robotics: already have it
-[22:38:25] radar [10/30] Maimai Technology Raises $33.6 Million to Build Vertical AI Models for Farming - Venturebu
-[22:38:26]    -> Maimai Technology | None $33.6 Million | relevance 6/10 | new
-[22:38:26] radar [11/30] Elephantech Raises ¥11.1B Series F for AI Server Circuit Board Tech - Wowtale
-[22:38:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:38:42]    -> Elephantech | Series F ¥11.1B | relevance 6/10 | new
-[22:38:42] radar [12/30] UNMANND Raises $5 Million to Advance Autonomous Defence Drones - OECD AI Policy Observator
-[22:38:43]    -> UNMANND: already have it
-[22:38:43] radar [13/30] Pakistani-Founded Farmevo Raises $4 Million Seed Funding - Digital Pakistan
-[22:38:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:38:59]    -> Farmevo: already have it
-[22:38:59] radar [14/30] Uppercase Raises Rs 29.06 Cr in Ongoing Series B Funding Round - BW Disrupt
-[22:39:00]    -> Uppercase: already have it
-[22:39:00] radar [15/30] Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor - Inc42
-[22:39:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:39:16]    -> Bounce: already have it
-[22:39:16] radar [16/30] India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments - BW D
-[22:39:16]    -> not a single-company raise, skip
-[22:39:16] radar [17/30] Traya Raises $53.4 Million in Series C Funding from Verlinvest to Expand Treatment Network
-[22:39:16] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:39:33]    -> Traya: already have it
-[22:39:33] radar [18/30] Key facts: SBI cap bill referred; raises 100 billion rupees; proposes five-year chief term
-[22:39:33]    -> not a single-company raise, skip
-[22:39:33] radar [19/30] Key facts: Kohl's raises 2026 outlook, forecasts $4.30-$4.50 EPS; gets “Speculative Buy” -
-[22:39:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:39:49]    -> not a single-company raise, skip
-[22:39:49] radar [20/30] Moritz: AI Startups Face 2027 Funding Squeeze - shattered.io
-[22:39:50]    -> not a single-company raise, skip
-[22:39:50] radar [21/30] Who Is Funding Olbrain Labs? Inside The Startup's ₹2.74 Crore Angel Raise - Sahyadri Start
-[22:39:50] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:40:06]    -> Olbrain Labs | Angel ₹2.74 Crore | relevance 6/10 | new
-[22:40:06] radar [22/30] Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implem
-[22:40:07]    -> not a single-company raise, skip
-[22:40:07] radar [23/30] DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel - digital termi
-[22:40:07] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:40:23]    -> UNMANND: already have it
-[22:40:23] radar [24/30] Puchkaman Raises Rs 1.85 Crore Seed Round - Bharat Fast
-[22:40:23]    -> Puchkaman: already have it
-[22:40:23] radar [25/30] Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits
-[22:40:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:40:42]    -> not a single-company raise, skip
-[22:40:42] radar [26/30] FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
-[22:40:45]    -> not a single-company raise, skip
-[22:40:45] radar [27/30] Chiratae-Backed Minus Zero Winds Down After Five Years
-[22:40:47]    -> not a single-company raise, skip
-[22:40:47] radar [28/30] Year Of Hiring Reset, UNMANND Nets $5 Mn & More
-[22:40:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:41:04]    -> UNMANND: already have it
-[22:41:04] radar [29/30] Robbyant Series A: $840M, 6B Yuan, 20+ Investors - shattered.io
-[22:41:05]    -> not a single-company raise, skip
-[22:41:05] radar [30/30] China's Robbyant Raises $840 Million in Series A to Develop Robot AI - Asia Business Outlo
-[22:41:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[22:41:21]    -> Robbyant: already have it
-[22:41:21] radar: 6 relevant companies added
-[22:41:26] radar crashed: database is locked
-[22:41:28] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
-[22:41:29] domain ok: Desert Ant Labs -> desertant.ai (india: no)
-[22:41:34] contacts crashed: database is locked
-[22:41:35] outreach: outside send window
-📊 **startup-hunter** 
-companies: {'contacted': 3, 'enriched': 5, 'new': 172, 'no_contacts': 33, 'skipped': 233}
-contacts: {'dry': 3, 'failed': 4, 'queued': 4}
-Traceback (most recent call last):
-  File "/home/runner/work/startup/startup/run.py", line 115, in <module>
-    {
-  File "/home/runner/work/startup/startup/run.py", line 105, in hourly
-    kv_set("summary_day", today)
-  File "/home/runner/work/startup/startup/hunter/core.py", line 82, in kv_set
-    con.execute("INSERT INTO kv(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", (k, str(v)))
-sqlite3.OperationalError: database is locked
+[04:57:35] radar: 6 new funding-looking articles
+[04:57:35] radar: processing 30 of 150 now, rest in the next runs
+[04:57:35] radar [1/30] Nepali startup company Docsumo raises 26.3 million in 'seed funding' - TechPana
+[04:57:36]    -> Docsumo: already have it
+[04:57:36] radar [2/30] Miftah Raises Pre-Seed Round to Revolutionize Syrian Real Estate Market - Arageek
+[04:57:37]    -> Miftah | Pre-Seed None | relevance 2/10 | skipped
+[04:57:37] radar [3/30] KleeNest Raises $2.4 Million Led by Sharrp Ventures to Expand Plant-Based Homecare Busines
+[04:57:38]    -> KleeNest: already have it
+[04:57:38] radar [4/30] Devonian Health Group Inc. (GSD) Reports $1.6M Quarterly Loss; Raises $2.4M After Quarter-
+[04:57:39]    -> Devonian Health Group Inc. |  $2.4M | relevance 2/10 | skipped
+[04:57:39] radar [5/30] Infrastructure Capital Nasdaq Option Income ETF raises monthly dividend by 0.9% to $1.10/s
+[04:57:40]    -> not a single-company raise, skip
+[04:57:40] radar [6/30] Ant Group-backed Robbyant raises $840m in Series A funding at valuation above $2.8bn - Tek
+[04:57:41]    -> Robbyant: already have it
+[04:57:41] radar [7/30] Chiratae-Backed Minus Zero Winds Down After Five Years
+[04:57:43]    -> not a single-company raise, skip
+[04:57:43] radar [8/30] FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
+[04:57:46]    -> not a single-company raise, skip
+[04:57:46] radar [9/30] Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits
+[04:57:48]    -> not a single-company raise, skip
+[04:57:48] radar [10/30] Puchkaman Raises Rs 1.85 Crore Seed Round - Bharat Fast
+[04:57:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[04:58:03] LLM 429 on openai/gpt-oss-120b, waiting 30s
+[04:58:34]    -> Puchkaman: already have it
+[04:58:34] radar [11/30] DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel - digital termi
+[04:58:35]    -> UNMANND: already have it
+[04:58:35] radar [12/30] Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implem
+[04:58:36]    -> not a single-company raise, skip
+[04:58:36] radar [13/30] Year Of Hiring Reset, UNMANND Nets $5 Mn & More
+[04:58:38]    -> UNMANND: already have it
+[04:58:38] radar [14/30] Robbyant Series A: $840M, 6B Yuan, 20+ Investors - shattered.io
+[04:58:39]    -> Robbyant: already have it
+[04:58:39] radar [15/30] China's Robbyant Raises $840 Million in Series A to Develop Robot AI - Asia Business Outlo
+[04:58:40]    -> Robbyant: already have it
+[04:58:40] radar [16/30] Vegan bags maker Zouk raises Rs 135 crore in funding from Tata Capital, other investors - 
+[04:58:41]    -> Zouk: already have it
+[04:58:41] radar [17/30] Bounce Raises $27M In Equity Funding From Eicher And Sofina - Electronics For You BUSINESS
+[04:58:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[04:58:57]    -> Bounce: already have it
+[04:58:57] radar [18/30] India Startup Funding Hits $11.9B Across 1,623 Rounds - shattered.io
+[04:58:58]    -> not a single-company raise, skip
+[04:58:58] radar [19/30] D2C lifestyle brand Zouk raises Rs 75 crore from Tata Capital in new funding round - The E
+[04:58:59]    -> Zouk: already have it
+[04:58:59] radar [20/30] Ant Group-founded robotics firm RobbyAnt raises $840M Series A - MLQ.ai
+[04:58:59] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[04:59:15]    -> RobbyAnt: already have it
+[04:59:15] radar [21/30] NewType Industries raises funding for AI that supports artillery commanders - Superpower D
+[04:59:15]    -> NewType Industries: already have it
+[04:59:15] radar [22/30] Burger Index Raises $4M Seed Led by Vision Ventures to Organise Online Food Data - Arageek
+[04:59:15] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[04:59:31]    -> Burger Index: already have it
+[04:59:31] radar [23/30] AI Startups Raise US$446 Million in Five Funding Deals in December 2026 - Analytics Insigh
+[04:59:32]    -> not a single-company raise, skip
+[04:59:32] radar [24/30] India's fintech sector raised $2.65 billion in 2026, but 2027 shifts focus to AI and profi
+[04:59:32] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[04:59:48]    -> not a single-company raise, skip
+[04:59:48] radar [25/30] UNMANND Funding: $5 Million Seed From Accel and Speciale Invest for Counter-Drone Defence 
+[04:59:49]    -> UNMANND: already have it
+[04:59:49] radar [26/30] Five Lasercut Raises Rs 20 Crore in Funding Round Led by Negen Capital - Indian Startup Ti
+[04:59:49] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:00:05]    -> Five Lasercut: already have it
+[05:00:05] radar [27/30] Exclusive: Traya In Talks To Raise Around ₹300 Cr From Verlinvest - Inc42
+[05:00:06]    -> Traya: already have it
+[05:00:06] radar [28/30] {Funding Alert} D2C Lifestyle Brand Zouk Raises Rs 75 Cr from Tata Capital - Indian Retail
+[05:00:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:00:22]    -> Zouk: already have it
+[05:00:22] radar [29/30] Defence tech startup UNMANND raises $5 million to put its FURY drone interceptor into serv
+[05:00:23]    -> UNMANND: already have it
+[05:00:23] radar [30/30] UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest - SiliconIndia
+[05:00:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[05:00:39]    -> UNMANND: already have it
+[05:00:39] radar: 0 relevant companies added
+[05:00:44] radar crashed: database is locked
+[05:00:46] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
+[05:00:47] domain ok: Desert Ant Labs -> desertant.ai (india: no)
+[05:00:52] contacts crashed: database is locked
+[05:00:52] outreach: outside send window
