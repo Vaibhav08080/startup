@@ -1,85 +1,92 @@
-[02:13:55] radar: 9 new funding-looking articles
-[02:13:55] radar: processing 30 of 150 now, rest in the next runs
-[02:13:55] radar [1/30] UNMANND raises $5 million seed round funding by Accel - ET Entrepreneur
-[02:13:56]    -> UNMANND: already have it
-[02:13:56] radar [2/30] Ant Group’s Robot-Brain Firm Robbyant Raises CNY 6 Billion Series A - Wowtale
-[02:13:57]    -> Robbyant: already have it
-[02:13:57] radar [3/30] Rerun Raises $36 Million Series A for Robotics and Physical AI Data Tools - Ventureburn
-[02:13:57]    -> Rerun | Series A $36 Million | relevance 8/10 | new
-[02:13:57] radar [4/30] PropsMadness Raises About $1.6 Million Seed to Take Player Analytics Beyond US Sports - Ne
-[02:13:58]    -> PropsMadness: already have it
-[02:13:58] radar [5/30] UNMANND Raises $5 Million Seed Led by Accel - TechnoSports Media Group
-[02:13:58]    -> UNMANND: already have it
-[02:13:58] radar [6/30] Professional Diversity Network Raises $2 Million Through Share Offering to 14 Investors - 
-[02:13:59]    -> Professional Diversity Network | Share Offering $2 Million | relevance 6/10 | new
-[02:13:59] radar [7/30] Ministry of Finance and Economic Affairs Raises Cash Balance Target to ISK 50B - TradingVi
-[02:14:00]    -> not a single-company raise, skip
-[02:14:00] radar [8/30] Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026: Experts - I
-[02:14:00]    -> not a single-company raise, skip
-[02:14:00] radar [9/30] CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar
-[02:14:03]    -> not a single-company raise, skip
-[02:14:03] radar [10/30] Honasa buys 26% stake more in Couch Commerce for Rs 85 cr
-[02:14:05]    -> not a single-company raise, skip
-[02:14:05] radar [11/30] Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control
-[02:14:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:14:23]    -> not a single-company raise, skip
-[02:14:23] radar [12/30] Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026
-[02:14:25]    -> not a single-company raise, skip
-[02:14:25] radar [13/30] Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers
-[02:14:25] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:14:41]    -> not a single-company raise, skip
-[02:14:41] radar [14/30] Key facts: Lennar EPS falls to $3.44; Berkshire raises stake to 12.5% - TradingView
-[02:14:42]    -> not a single-company raise, skip
-[02:14:42] radar [15/30] Ant Group-backed Robbyant raises $840m in Series A funding at valuation above $2.8bn - Tek
-[02:14:42] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:14:58]    -> Robbyant: already have it
-[02:14:58] radar [16/30] Infrastructure Capital Nasdaq Option Income ETF raises monthly dividend by 0.9% to $1.10/s
-[02:14:59]    -> not a single-company raise, skip
-[02:14:59] radar [17/30] Chiratae-Backed Minus Zero Winds Down After Five Years
-[02:15:00] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:15:15]    -> not a single-company raise, skip
-[02:15:15] radar [18/30] FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
-[02:15:18]    -> not a single-company raise, skip
-[02:15:18] radar [19/30] Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits
-[02:15:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:15:35]    -> not a single-company raise, skip
-[02:15:35] radar [20/30] Puchkaman Raises Rs 1.85 Crore Seed Round - Bharat Fast
-[02:15:35]    -> Puchkaman: already have it
-[02:15:35] radar [21/30] DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel - digital termi
-[02:15:35] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:15:51]    -> UNMANND: already have it
-[02:15:51] radar [22/30] Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implem
-[02:15:52]    -> not a single-company raise, skip
-[02:15:52] radar [23/30] Year Of Hiring Reset, UNMANND Nets $5 Mn & More
-[02:15:54] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:16:09]    -> UNMANND: already have it
-[02:16:09] radar [24/30] Robbyant Series A: $840M, 6B Yuan, 20+ Investors - shattered.io
-[02:16:10]    -> not a single-company raise, skip
-[02:16:10] radar [25/30] China's Robbyant Raises $840 Million in Series A to Develop Robot AI - Asia Business Outlo
-[02:16:10] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:16:26]    -> Robbyant: already have it
-[02:16:26] radar [26/30] Vegan bags maker Zouk raises Rs 135 crore in funding from Tata Capital, other investors - 
-[02:16:26]    -> Zouk: already have it
-[02:16:26] radar [27/30] Bounce Raises $27M In Equity Funding From Eicher And Sofina - Electronics For You BUSINESS
-[02:16:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[02:16:42]    -> Bounce: already have it
-[02:16:42] radar [28/30] India Startup Funding Hits $11.9B Across 1,623 Rounds - shattered.io
-[02:16:43]    -> not a single-company raise, skip
-[02:16:43] radar [29/30] D2C lifestyle brand Zouk raises Rs 75 crore from Tata Capital in new funding round - The E
-[02:16:43] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:18:13] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:19:43] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:21:14]    -> Zouk: already have it
-[02:21:14] radar [30/30] Ant Group-founded robotics firm RobbyAnt raises $840M Series A - MLQ.ai
-[02:21:14] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:22:44] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:24:14] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:25:45]    -> RobbyAnt: already have it
-[02:25:46] radar: 2 relevant companies added
-[02:25:51] radar crashed: database is locked
-[02:25:51] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:27:21] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:28:51] LLM 429 on openai/gpt-oss-120b, waiting 90s
-[02:30:23] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
-[02:30:28] contacts crashed: database is locked
-[02:30:28] outreach: outside send window
+[07:09:25] radar: 5 new funding-looking articles
+[07:09:25] radar: processing 30 of 150 now, rest in the next runs
+[07:09:25] radar [1/30] Raising a seed round for a cybersecurity startup in 2027 - Causo.ai
+[07:09:26]    -> Causo.ai: already have it
+[07:09:26] radar [2/30] Specialty chemicals startup Scimplify in talks to raise $100 million from UK climate inves
+[07:09:27]    -> Scimplify | None $100 million | relevance 2/10 | skipped
+[07:09:27] radar [3/30] Tunable Biosystems Raises Pre-Seed Funding Led by Kakao Ventures and Others - 매일경제
+[07:09:27]    -> Tunable Biosystems: already have it
+[07:09:27] radar [4/30] Swoop Raises $7.3M, Builds Super App To Compete In Nigeria's Food Delivery Market - Tech B
+[07:09:29]    -> Swoop | None $7.3M | relevance 6/10 | skipped
+[07:09:29] radar [5/30] Instant meals maker Yu Foods raises $7 million as it targets Rs 180 crore revenue this fis
+[07:09:29]    -> Yu Foods: already have it
+[07:09:29] radar [6/30] CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar
+[07:09:31]    -> not a single-company raise, skip
+[07:09:31] radar [7/30] Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026: Experts - I
+[07:09:32]    -> not a single-company raise, skip
+[07:09:32] radar [8/30] Ministry of Finance and Economic Affairs Raises Cash Balance Target to ISK 50B - TradingVi
+[07:09:33]    -> not a single-company raise, skip
+[07:09:33] radar [9/30] Honasa buys 26% stake more in Couch Commerce for Rs 85 cr
+[07:09:34]    -> not a single-company raise, skip
+[07:09:34] radar [10/30] Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control
+[07:09:36] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:09:52]    -> not a single-company raise, skip
+[07:09:52] radar [11/30] Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026
+[07:09:54]    -> not a single-company raise, skip
+[07:09:54] radar [12/30] Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers
+[07:09:56] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:10:11]    -> not a single-company raise, skip
+[07:10:11] radar [13/30] Key facts: Lennar EPS falls to $3.44; Berkshire raises stake to 12.5% - TradingView
+[07:10:12]    -> not a single-company raise, skip
+[07:10:12] radar [14/30] Ant Group-backed Robbyant raises $840m in Series A funding at valuation above $2.8bn - Tek
+[07:10:13]    -> Robbyant: already have it
+[07:10:13] radar [15/30] Infrastructure Capital Nasdaq Option Income ETF raises monthly dividend by 0.9% to $1.10/s
+[07:10:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:10:29]    -> not a single-company raise, skip
+[07:10:29] radar [16/30] Chiratae-Backed Minus Zero Winds Down After Five Years
+[07:10:31]    -> not a single-company raise, skip
+[07:10:31] radar [17/30] FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
+[07:10:34] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:10:49]    -> not a single-company raise, skip
+[07:10:49] radar [18/30] Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits
+[07:10:52]    -> not a single-company raise, skip
+[07:10:52] radar [19/30] Puchkaman Raises Rs 1.85 Crore Seed Round - Bharat Fast
+[07:10:52] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[07:11:07]    -> Puchkaman: already have it
+[07:11:07] radar [20/30] DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel - digital termi
+[07:11:09]    -> UNMANND: already have it
+[07:11:09] radar [21/30] Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implem
+[07:11:09] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:12:39] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:14:09] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:15:40]    -> not a single-company raise, skip
+[07:15:40] radar [22/30] Year Of Hiring Reset, UNMANND Nets $5 Mn & More
+[07:15:41] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:17:11] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:18:41] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:20:12]    -> UNMANND: already have it
+[07:20:12] radar [23/30] Robbyant Series A: $840M, 6B Yuan, 20+ Investors - shattered.io
+[07:20:12] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:21:42] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:23:12] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:24:43]    -> Robbyant: already have it
+[07:24:43] radar [24/30] China's Robbyant Raises $840 Million in Series A to Develop Robot AI - Asia Business Outlo
+[07:24:43] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:26:14]    -> Robbyant: already have it
+[07:26:14] radar [25/30] Vegan bags maker Zouk raises Rs 135 crore in funding from Tata Capital, other investors - 
+[07:26:14] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:27:44] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:29:14] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:30:45]    -> Zouk: already have it
+[07:30:45] radar [26/30] Bounce Raises $27M In Equity Funding From Eicher And Sofina - Electronics For You BUSINESS
+[07:30:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:32:15] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:33:45] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:35:16]    -> Bounce: already have it
+[07:35:16] radar [27/30] India Startup Funding Hits $11.9B Across 1,623 Rounds - shattered.io
+[07:35:16] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:36:46] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:38:17] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:39:48]    -> not a single-company raise, skip
+[07:39:48] radar [28/30] D2C lifestyle brand Zouk raises Rs 75 crore from Tata Capital in new funding round - The E
+[07:39:48] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:41:19]    -> Zouk: already have it
+[07:41:19] radar [29/30] Ant Group-founded robotics firm RobbyAnt raises $840M Series A - MLQ.ai
+[07:41:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:42:49] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:44:19] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:45:50]    -> RobbyAnt: already have it
+[07:45:50] radar [30/30] NewType Industries raises funding for AI that supports artillery commanders - Superpower D
+[07:45:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:47:20] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[07:48:50] LLM 429 on openai/gpt-oss-120b, waiting 90s
