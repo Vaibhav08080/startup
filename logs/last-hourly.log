@@ -1,90 +1,80 @@
-[21:14:57] radar: 11 new funding-looking articles
-[21:14:57] radar: processing 30 of 150 now, rest in the next runs
-[21:14:57] radar [1/30] Ant Group-backed Robbyant raises $840 mn series A funding - ET Entrepreneur
-[21:14:58]    -> Robbyant: already have it
-[21:14:58] radar [2/30] Bengaluru-based defence tech startup UNMANND raises $5 million - Deccan Herald
-[21:14:58]    -> UNMANND: already have it
-[21:14:58] radar [3/30] Claro Raises $1.5M Pre-Seed to Take Its Mobile Car Wash Beyond Riyadh - Arageek
-[21:14:59]    -> Claro | Pre-Seed $1.5M | relevance 3/10 | skipped
-[21:14:59] radar [4/30] Aniai Raises $15 Million Series A to Mass-Produce AI Cooking Robots for Burger Chains - Ne
-[21:15:00]    -> Aniai: already have it
-[21:15:00] radar [5/30] Ant Group-founded AI firm Robbyant raises $840 million in funding round - BusinessLine
-[21:15:01]    -> Robbyant: already have it
-[21:15:01] radar [6/30] Moneyboxx Finance Raises Rs 168.6 Crore In December, Adds ICICI Bank And SIDBI As Lenders 
-[21:15:02]    -> Moneyboxx Finance: already have it
-[21:15:02] radar [7/30] NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr
-[21:15:04]    -> not a single-company raise, skip
-[21:15:04] radar [8/30] SaaS Funding Slumps 60% YoY To $520 Mn In 2026
-[21:15:06]    -> Rocketlane | late stage $60 Mn | relevance 8/10 | new
-[21:15:06] radar [9/30] Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres
-[21:15:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:15:24]    -> not a single-company raise, skip
-[21:15:24] radar [10/30] UPI transactions hit record high of Rs 32.4 lakh crore in December 2026
-[21:15:26]    -> not a single-company raise, skip
-[21:15:26] radar [11/30] Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec
-[21:15:28] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:15:43]    -> not a single-company raise, skip
-[21:15:43] radar [12/30] From 3one4 To Antler: Who Backed The Most Startups In 2026
-[21:15:46]    -> not a single-company raise, skip
-[21:15:46] radar [13/30] Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26
-[21:15:48] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:16:04]    -> not a single-company raise, skip
-[21:16:04] radar [14/30] Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs
-[21:16:06] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:16:21]    -> not a single-company raise, skip
-[21:16:21] radar [15/30] Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks
-[21:16:24]    -> not a single-company raise, skip
-[21:16:24] radar [16/30] Instant meals maker Yu Foods raises $7 million as it targets Rs 180 crore revenue this fis
-[21:16:25]    -> Yu Foods: already have it
-[21:16:25] radar [17/30] CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar
-[21:16:27] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:16:43]    -> not a single-company raise, skip
-[21:16:43] radar [18/30] Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026: Experts - I
-[21:16:44]    -> not a single-company raise, skip
-[21:16:44] radar [19/30] Ministry of Finance and Economic Affairs Raises Cash Balance Target to ISK 50B - TradingVi
-[21:16:44]    -> not a single-company raise, skip
-[21:16:44] radar [20/30] Honasa buys 26% stake more in Couch Commerce for Rs 85 cr
-[21:16:45] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:17:01]    -> not a single-company raise, skip
-[21:17:01] radar [21/30] Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control
-[21:17:03]    -> not a single-company raise, skip
-[21:17:03] radar [22/30] Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026
-[21:17:05] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:17:20]    -> not a single-company raise, skip
-[21:17:20] radar [23/30] Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers
-[21:17:22] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:17:38]    -> not a single-company raise, skip
-[21:17:38] radar [24/30] Key facts: Lennar EPS falls to $3.44; Berkshire raises stake to 12.5% - TradingView
-[21:17:38]    -> not a single-company raise, skip
-[21:17:38] radar [25/30] Ant Group-backed Robbyant raises $840m in Series A funding at valuation above $2.8bn - Tek
-[21:17:39]    -> Robbyant: already have it
-[21:17:39] radar [26/30] Infrastructure Capital Nasdaq Option Income ETF raises monthly dividend by 0.9% to $1.10/s
-[21:17:39]    -> not a single-company raise, skip
-[21:17:39] radar [27/30] Chiratae-Backed Minus Zero Winds Down After Five Years
-[21:17:41] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:17:57]    -> not a single-company raise, skip
-[21:17:57] radar [28/30] FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
-[21:17:59] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:18:14]    -> not a single-company raise, skip
-[21:18:14] radar [29/30] Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits
-[21:18:17]    -> not a single-company raise, skip
-[21:18:17] radar [30/30] Puchkaman Raises Rs 1.85 Crore Seed Round - Bharat Fast
-[21:18:17]    -> Puchkaman: already have it
-[21:18:18] radar: 1 relevant companies added
-[21:18:23] radar crashed: database is locked
-[21:18:25] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
-[21:18:26] LLM 429 on openai/gpt-oss-120b, waiting 15s
-[21:18:41] domain ok: Desert Ant Labs -> desertant.ai (india: no)
-[21:18:46] contacts crashed: database is locked
-[21:18:46] outreach: outside send window
-📊 **startup-hunter** 
-companies: {'contacted': 3, 'enriched': 5, 'new': 184, 'no_contacts': 33, 'skipped': 247}
-contacts: {'dry': 3, 'failed': 4, 'queued': 4}
-Traceback (most recent call last):
-  File "/home/runner/work/startup/startup/run.py", line 115, in <module>
-    {
-  File "/home/runner/work/startup/startup/run.py", line 105, in hourly
-    kv_set("summary_day", today)
-  File "/home/runner/work/startup/startup/hunter/core.py", line 82, in kv_set
-    con.execute("INSERT INTO kv(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v", (k, str(v)))
-sqlite3.OperationalError: database is locked
+[03:40:10] radar: 5 new funding-looking articles
+[03:40:10] radar: processing 30 of 150 now, rest in the next runs
+[03:40:10] radar [1/30] Saudi Arabia Startup Funding 2026: $1.97B Raised - Arageek
+[03:40:11]    -> not a single-company raise, skip
+[03:40:11] radar [2/30] From 3one4 To Antler: Who Backed The Most Startups In 2026 - Inc42
+[03:40:11]    -> not a single-company raise, skip
+[03:40:11] radar [3/30] Tradomate Raises $2.5 Mn To Build Broking Business - Inc42
+[03:40:12]    -> Tradomate: already have it
+[03:40:12] radar [4/30] EZBeat raises Rs. 50 lakh in academic grants from MIT, Emergent Ventures - Indian Pharma P
+[03:40:13]    -> EZBeat | grant Rs. 50 lakh | relevance 5/10 | skipped
+[03:40:13] radar [5/30] RosaicLabs Raises $150M to Develop AI Data Centre CPUs - Ventureburn
+[03:40:14]    -> RosaicLabs | unknown $150M | relevance 8/10 | new
+[03:40:14] radar [6/30] Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec
+[03:40:15]    -> not a single-company raise, skip
+[03:40:15] radar [7/30] UPI transactions hit record high of Rs 32.4 lakh crore in December 2026
+[03:40:17]    -> not a single-company raise, skip
+[03:40:17] radar [8/30] Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres
+[03:40:18]    -> not a single-company raise, skip
+[03:40:18] radar [9/30] From 3one4 To Antler: Who Backed The Most Startups In 2026
+[03:40:21]    -> not a single-company raise, skip
+[03:40:21] radar [10/30] Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26
+[03:40:23] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:40:39]    -> not a single-company raise, skip
+[03:40:39] radar [11/30] Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs
+[03:40:41]    -> not a single-company raise, skip
+[03:40:41] radar [12/30] Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks
+[03:40:43] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:40:59]    -> not a single-company raise, skip
+[03:40:59] radar [13/30] Instant meals maker Yu Foods raises $7 million as it targets Rs 180 crore revenue this fis
+[03:41:00]    -> Yu Foods: already have it
+[03:41:00] radar [14/30] CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar
+[03:41:01] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:41:17]    -> not a single-company raise, skip
+[03:41:17] radar [15/30] Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026: Experts - I
+[03:41:18]    -> not a single-company raise, skip
+[03:41:18] radar [16/30] Ministry of Finance and Economic Affairs Raises Cash Balance Target to ISK 50B - TradingVi
+[03:41:18]    -> not a single-company raise, skip
+[03:41:18] radar [17/30] Honasa buys 26% stake more in Couch Commerce for Rs 85 cr
+[03:41:19] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:41:35]    -> not a single-company raise, skip
+[03:41:35] radar [18/30] Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control
+[03:41:37]    -> not a single-company raise, skip
+[03:41:37] radar [19/30] Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026
+[03:41:39] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:41:54]    -> not a single-company raise, skip
+[03:41:54] radar [20/30] Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers
+[03:41:57]    -> not a single-company raise, skip
+[03:41:57] radar [21/30] Key facts: Lennar EPS falls to $3.44; Berkshire raises stake to 12.5% - TradingView
+[03:41:57] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:42:12]    -> not a single-company raise, skip
+[03:42:12] radar [22/30] Ant Group-backed Robbyant raises $840m in Series A funding at valuation above $2.8bn - Tek
+[03:42:13]    -> Robbyant: already have it
+[03:42:13] radar [23/30] Infrastructure Capital Nasdaq Option Income ETF raises monthly dividend by 0.9% to $1.10/s
+[03:42:13] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:42:29]    -> not a single-company raise, skip
+[03:42:29] radar [24/30] Chiratae-Backed Minus Zero Winds Down After Five Years
+[03:42:31]    -> not a single-company raise, skip
+[03:42:31] radar [25/30] FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
+[03:42:33] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:42:48]    -> not a single-company raise, skip
+[03:42:48] radar [26/30] Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits
+[03:42:51]    -> not a single-company raise, skip
+[03:42:51] radar [27/30] Puchkaman Raises Rs 1.85 Crore Seed Round - Bharat Fast
+[03:42:51] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:43:07]    -> Puchkaman: already have it
+[03:43:07] radar [28/30] DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel - digital termi
+[03:43:08]    -> UNMANND: already have it
+[03:43:08] radar [29/30] Telangana Secures Rs 1,600 Crore Central Incentive Under SASCI Scheme for AgriStack Implem
+[03:43:08] LLM 429 on openai/gpt-oss-120b, waiting 15s
+[03:43:24]    -> not a single-company raise, skip
+[03:43:24] radar [30/30] Year Of Hiring Reset, UNMANND Nets $5 Mn & More
+[03:43:26]    -> UNMANND: already have it
+[03:43:27] radar: 1 relevant companies added
+[03:43:32] radar crashed: database is locked
+[03:43:33] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:45:03] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:46:33] LLM 429 on openai/gpt-oss-120b, waiting 90s
+[03:48:04] domain rejected: Desert Ant Labs -> desertantlabs.com (site unreachable)
+[03:48:09] contacts crashed: database is locked
+[03:48:10] outreach: outside send window
